@@ -1,0 +1,17 @@
+TITLE: Discovery with your AI | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Stories
+
+DESCRIPTION:
+Keeping the architecture up to date from what you already have
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Every architecture team has the same problem: the facts are already somewhere else, in the CMDB, in HR, in the code. Pieter wants Protea's model to keep up on its own.
+EA Explorer takes deliveries from those systems. Each one is previewed before anyone accepts it, so nothing slips in unseen.
+Documents can be read by an AI engine, and what it found arrives as a delivery too.
+For what nobody owns, Protea's own AI reads repositories, wikis and recordings, and proposes what it found, each finding with where it came from.
+A person always reviews before anything reaches the model, so it keeps up with the organisation without losing its trust.
+A model that keeps up, without anyone retyping. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

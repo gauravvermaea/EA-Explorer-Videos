@@ -1,0 +1,16 @@
+TITLE: EA Explorer for developers | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Roles
+
+DESCRIPTION:
+The architecture, available to every other system
+
+More: https://gauravvermaea.github.io/EA-Explorer/roles/developer.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Meet Daniel, a developer in Protea's integration team. Other systems need the architecture data: the service catalogue, the reporting team, the CMDB. Daniel wants to connect them once, and forget about it.
+A live feed gives Power BI and Excel the model's data, always current.
+Other systems get their own credentials, limited to what they need, and every call they make is recorded.
+And AI assistants connect through the same front door, with the same rules.
+Connect once, trust it every day. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

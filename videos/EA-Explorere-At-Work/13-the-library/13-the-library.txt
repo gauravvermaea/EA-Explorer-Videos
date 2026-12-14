@@ -1,0 +1,16 @@
+TITLE: Never start from a blank page | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Stories
+
+DESCRIPTION:
+Reference models, industry packs and the library
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Good architects borrow before they build. Fatima wants every Protea team to start from what is already proven, not from a blank page.
+The library holds reference models for ten industries, and the TOGAF reference models for government and digital business.
+The reference library points to the TOGAF Standard and its guides, and holds Protea's own standards too.
+Start from a reference, place Protea against it, and what is missing or duplicated shows at once.
+Start from what is proven, and spend your time on what is different. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

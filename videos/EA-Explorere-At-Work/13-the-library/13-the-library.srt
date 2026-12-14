@@ -1,0 +1,55 @@
+1
+00:00:00,600 --> 00:00:02,980
+Good architects borrow before they build.
+
+2
+00:00:02,980 --> 00:00:06,450
+Fatima wants every Protea team to start from what is already
+
+3
+00:00:06,450 --> 00:00:08,190
+proven, not from a blank page.
+
+4
+00:00:09,190 --> 00:00:12,280
+The library holds reference models for ten industries,
+
+5
+00:00:12,280 --> 00:00:15,540
+and the TOGAF reference models for government and digital
+
+6
+00:00:15,540 --> 00:00:16,060
+business.
+
+7
+00:00:17,460 --> 00:00:20,750
+The reference library points to the TOGAF Standard and its
+
+8
+00:00:20,750 --> 00:00:23,290
+guides, and holds Protea's own standards too.
+
+9
+00:00:24,690 --> 00:00:27,470
+Start from a reference, place Protea against it,
+
+10
+00:00:27,470 --> 00:00:30,250
+and what is missing or duplicated shows at once.
+
+11
+00:00:31,850 --> 00:00:35,220
+Start from what is proven, and spend your time on what is
+
+12
+00:00:35,220 --> 00:00:35,810
+different.
+
+13
+00:00:35,810 --> 00:00:39,230
+EA Explorer: less copying between spreadsheets and slides,
+
+14
+00:00:39,230 --> 00:00:40,820
+and more real architecture.

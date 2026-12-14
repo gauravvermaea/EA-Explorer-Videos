@@ -1,0 +1,47 @@
+1
+00:00:00,600 --> 00:00:03,860
+Meet Ayesha, who extends and tests EA Explorer itself.
+
+2
+00:00:03,860 --> 00:00:06,760
+Every change she makes has to work for everyone,
+
+3
+00:00:06,760 --> 00:00:09,850
+so she needs to know quickly when something breaks.
+
+4
+00:00:10,850 --> 00:00:13,860
+She starts with the platform's own health, every part of it.
+
+5
+00:00:15,260 --> 00:00:18,740
+Routine work runs from the command centre, on a schedule,
+
+6
+00:00:18,740 --> 00:00:20,210
+with every run recorded.
+
+7
+00:00:21,610 --> 00:00:24,850
+And the self-test walks through the whole application,
+
+8
+00:00:24,850 --> 00:00:28,200
+screen by screen, so a broken change is found by Ayesha,
+
+9
+00:00:28,200 --> 00:00:29,040
+not by a user.
+
+10
+00:00:30,640 --> 00:00:33,830
+Change fast, without breaking what people rely on.
+
+11
+00:00:33,830 --> 00:00:37,540
+EA Explorer: less copying between spreadsheets and slides,
+
+12
+00:00:37,540 --> 00:00:39,270
+and more real architecture.

@@ -1,0 +1,16 @@
+TITLE: EA Explorer for platform developers | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Roles
+
+DESCRIPTION:
+Change the platform with confidence
+
+More: https://gauravvermaea.github.io/EA-Explorer/roles/platform-developer.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Meet Ayesha, who extends and tests EA Explorer itself. Every change she makes has to work for everyone, so she needs to know quickly when something breaks.
+She starts with the platform's own health, every part of it.
+Routine work runs from the command centre, on a schedule, with every run recorded.
+And the self-test walks through the whole application, screen by screen, so a broken change is found by Ayesha, not by a user.
+Change fast, without breaking what people rely on. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

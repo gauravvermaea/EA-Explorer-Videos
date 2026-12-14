@@ -1,0 +1,59 @@
+1
+00:00:00,600 --> 00:00:03,250
+Meet Kagiso, Protea's system administrator.
+
+2
+00:00:03,250 --> 00:00:07,060
+He has many systems to run, and he cannot babysit any of them.
+
+3
+00:00:07,060 --> 00:00:10,570
+He needs EA Explorer to tell him when something is wrong,
+
+4
+00:00:10,570 --> 00:00:12,480
+and to recover when it matters.
+
+5
+00:00:13,480 --> 00:00:17,160
+One page tells Kagiso whether every part of the platform is
+
+6
+00:00:17,160 --> 00:00:17,660
+healthy.
+
+7
+00:00:19,060 --> 00:00:22,080
+People get their access from the groups they are already in,
+
+8
+00:00:22,080 --> 00:00:25,060
+so joiners and leavers are handled where he already handles
+
+9
+00:00:25,060 --> 00:00:25,310
+them.
+
+10
+00:00:26,710 --> 00:00:29,720
+Backups run every night, and he can prove they restore.
+
+11
+00:00:31,120 --> 00:00:33,650
+And if something goes wrong at two in the morning,
+
+12
+00:00:33,650 --> 00:00:35,630
+an alert finds him before the users do.
+
+13
+00:00:37,230 --> 00:00:40,050
+Quiet nights, and proof that the data is safe.
+
+14
+00:00:40,050 --> 00:00:43,720
+EA Explorer: your whole architecture practice, in one place.
+
+15
+00:00:43,720 --> 00:00:46,300
+Open source, and built for the whole team.

@@ -1,0 +1,17 @@
+TITLE: EA Explorer for system administrators | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Roles
+
+DESCRIPTION:
+A platform that looks after itself, and tells you when it can't
+
+More: https://gauravvermaea.github.io/EA-Explorer/roles/system-admin.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Meet Kagiso, Protea's system administrator. He has many systems to run, and he cannot babysit any of them. He needs EA Explorer to tell him when something is wrong, and to recover when it matters.
+One page tells Kagiso whether every part of the platform is healthy.
+People get their access from the groups they are already in, so joiners and leavers are handled where he already handles them.
+Backups run every night, and he can prove they restore.
+And if something goes wrong at two in the morning, an alert finds him before the users do.
+Quiet nights, and proof that the data is safe. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

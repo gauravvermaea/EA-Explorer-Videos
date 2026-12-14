@@ -1,0 +1,883 @@
+1
+00:00:00,600 --> 00:00:02,660
+Northwind Insurance has a problem!
+
+2
+00:00:02,660 --> 00:00:06,350
+Claims take too long: they pass through an old claims portal,
+
+3
+00:00:06,350 --> 00:00:10,100
+a policy ledger and a payments hub that were never designed to
+
+4
+00:00:10,100 --> 00:00:10,950
+work together.
+
+5
+00:00:10,950 --> 00:00:13,010
+The board wants claims modernised.
+
+6
+00:00:13,010 --> 00:00:16,340
+This is the story of the six people who make it happen,
+
+7
+00:00:16,340 --> 00:00:17,240
+in EA Explorer.
+
+8
+00:00:18,440 --> 00:00:19,290
+Meet the team.
+
+9
+00:00:19,290 --> 00:00:23,040
+Lerato is the IT administrator: she keeps the platform running
+
+10
+00:00:23,040 --> 00:00:25,220
+and gives everyone the right access.
+
+11
+00:00:25,220 --> 00:00:27,150
+Anil is the model administrator:
+
+12
+00:00:27,150 --> 00:00:30,850
+he owns the architecture model, the picture of what Northwind
+
+13
+00:00:30,850 --> 00:00:31,510
+runs today.
+
+14
+00:00:31,510 --> 00:00:34,540
+Priya is the project lead, and she has to deliver.
+
+15
+00:00:34,540 --> 00:00:36,590
+Sipho is the enterprise architect,
+
+16
+00:00:36,590 --> 00:00:38,590
+who works out what has to change.
+
+17
+00:00:38,590 --> 00:00:41,130
+Johan approves for the architecture board,
+
+18
+00:00:41,130 --> 00:00:43,430
+and signs off only what he can defend.
+
+19
+00:00:43,430 --> 00:00:47,060
+And Thandi, head of claims, is the one who needs it to work.
+
+20
+00:00:48,260 --> 00:00:48,790
+Part one.
+
+21
+00:00:48,790 --> 00:00:52,430
+Before anyone can work, Lerato makes sure the right people can
+
+22
+00:00:52,430 --> 00:00:55,540
+get in, each with exactly the access their job needs,
+
+23
+00:00:55,540 --> 00:00:56,540
+and nothing more.
+
+24
+00:00:57,440 --> 00:01:00,530
+Lerato starts where every installation is run from:
+
+25
+00:01:00,530 --> 00:01:01,320
+System admin.
+
+26
+00:01:01,320 --> 00:01:04,840
+Today she is setting up the team for claims modernisation.
+
+27
+00:01:05,940 --> 00:01:09,430
+Everyone in the story already has an account from Northwind's
+
+28
+00:01:09,430 --> 00:01:10,230
+own directory.
+
+29
+00:01:10,230 --> 00:01:12,060
+Lerato checks they are all here.
+
+30
+00:01:13,160 --> 00:01:16,410
+People get their roles from the groups they are already in,
+
+31
+00:01:16,410 --> 00:01:18,220
+so nobody has to be set up twice,
+
+32
+00:01:18,220 --> 00:01:20,530
+and nobody keeps access when they move on.
+
+33
+00:01:21,630 --> 00:01:23,370
+One list shows who can do what.
+
+34
+00:01:23,370 --> 00:01:26,080
+When the auditors ask, the answer is right here.
+
+35
+00:01:27,180 --> 00:01:30,770
+Sipho records his TOGAF skills: data architect, level three.
+
+36
+00:01:30,770 --> 00:01:34,180
+It helps Priya know who to put on which part of the work.
+
+37
+00:01:35,420 --> 00:01:39,040
+And across the organisation, the skills repository shows who
+
+38
+00:01:39,040 --> 00:01:42,480
+has which architecture role, before a project runs short.
+
+39
+00:01:43,880 --> 00:01:44,450
+Part two.
+
+40
+00:01:44,450 --> 00:01:46,860
+You cannot change what you cannot see.
+
+41
+00:01:46,860 --> 00:01:50,100
+Anil's job is to capture what Northwind runs today,
+
+42
+00:01:50,100 --> 00:01:53,720
+so that every decision later rests on facts, not guesses.
+
+43
+00:01:54,620 --> 00:01:57,150
+Anil opens Northwind's current-state model.
+
+44
+00:01:57,150 --> 00:02:00,620
+This is the single picture of what the business runs today.
+
+45
+00:02:01,720 --> 00:02:05,160
+Underneath is the metamodel: the kinds of things Northwind
+
+46
+00:02:05,160 --> 00:02:07,110
+records, and how they may relate.
+
+47
+00:02:07,110 --> 00:02:10,370
+It keeps everyone describing the business the same way.
+
+48
+00:02:11,470 --> 00:02:13,190
+Some facts only Anil knows.
+
+49
+00:02:13,190 --> 00:02:16,490
+He adds the claims portal himself, in a simple form.
+
+50
+00:02:17,590 --> 00:02:19,820
+Most facts already live elsewhere.
+
+51
+00:02:19,820 --> 00:02:23,700
+Northwind's CMDB exports its applications as a spreadsheet;
+
+52
+00:02:23,700 --> 00:02:27,240
+Anil takes the delivery in, checks it, and accepts it.
+
+53
+00:02:27,240 --> 00:02:28,030
+No retyping!
+
+54
+00:02:29,130 --> 00:02:32,490
+Now the applications and how they connect sit side by side,
+
+55
+00:02:32,490 --> 00:02:33,860
+ready to be worked with.
+
+56
+00:02:34,960 --> 00:02:38,350
+The same facts as a graph: what depends on what, at a glance.
+
+57
+00:02:39,700 --> 00:02:42,620
+And as a drawing in draw.io, kept with the model,
+
+58
+00:02:42,620 --> 00:02:45,420
+so the picture never drifts away from the data.
+
+59
+00:02:46,520 --> 00:02:49,880
+Fifty-eight standard viewpoints are drawn straight from the
+
+60
+00:02:49,880 --> 00:02:52,560
+model, so Anil never redraws a diagram by hand.
+
+61
+00:02:53,660 --> 00:02:55,300
+Can people trust the model?
+
+62
+00:02:55,300 --> 00:02:59,000
+Quality scores, failing checks and duplicates tell Anil where
+
+63
+00:02:59,000 --> 00:02:59,660
+to tidy up.
+
+64
+00:03:01,910 --> 00:03:04,780
+And the reports, and a live feed for Power BI,
+
+65
+00:03:04,780 --> 00:03:07,470
+answer the questions managers actually ask.
+
+66
+00:03:08,570 --> 00:03:11,890
+Meanwhile the fraud team wants their new fraud checker in the
+
+67
+00:03:11,890 --> 00:03:12,220
+model.
+
+68
+00:03:12,220 --> 00:03:14,070
+They work in a draft of their own,
+
+69
+00:03:14,070 --> 00:03:17,280
+and send it for merge, rather than touching the real thing.
+
+70
+00:03:21,330 --> 00:03:24,170
+Anil reviews exactly what changes, and accepts.
+
+71
+00:03:24,170 --> 00:03:27,740
+The fraud checker is now part of Northwind's current state,
+
+72
+00:03:27,740 --> 00:03:30,400
+and the history shows who added it and when.
+
+73
+00:03:31,500 --> 00:03:33,330
+The draft catches up with the model,
+
+74
+00:03:33,330 --> 00:03:35,630
+so the next change starts from today's truth.
+
+75
+00:03:37,890 --> 00:03:40,270
+From model admin, Anil sees every model,
+
+76
+00:03:40,270 --> 00:03:43,550
+how they are related, and the wizards that do the heavy
+
+77
+00:03:43,550 --> 00:03:44,020
+lifting.
+
+78
+00:03:45,420 --> 00:03:46,090
+Part three.
+
+79
+00:03:46,090 --> 00:03:49,540
+With the facts in place, Priya starts the project the way
+
+80
+00:03:49,540 --> 00:03:52,150
+Northwind's board expects: a clear charter,
+
+81
+00:03:52,150 --> 00:03:54,930
+the right people, and a plan everyone can see.
+
+82
+00:03:55,830 --> 00:03:58,140
+Priya does not start from a blank page.
+
+83
+00:03:58,140 --> 00:04:00,450
+Lerato shows her the project templates,
+
+84
+00:04:00,450 --> 00:04:03,650
+principles and libraries Northwind has already agreed.
+
+85
+00:04:04,750 --> 00:04:07,350
+A guided wizard sets the project up in steps,
+
+86
+00:04:07,350 --> 00:04:09,780
+so nothing the board expects is forgotten.
+
+87
+00:04:10,880 --> 00:04:13,650
+Claims modernisation is built on the current state,
+
+88
+00:04:13,650 --> 00:04:16,310
+with the draft as its target: where Northwind is,
+
+89
+00:04:16,310 --> 00:04:17,660
+and where it wants to be.
+
+90
+00:04:18,760 --> 00:04:22,300
+It is a big change, so Priya chooses a full TOGAF cycle.
+
+91
+00:04:23,400 --> 00:04:25,870
+She brings in Sipho, Johan and Thandi,
+
+92
+00:04:25,870 --> 00:04:28,540
+and names Johan as the one who signs off.
+
+93
+00:04:28,540 --> 00:04:31,080
+Everyone knows their part from day one.
+
+94
+00:04:50,580 --> 00:04:54,020
+The charter says why the project exists and what success looks
+
+95
+00:04:54,020 --> 00:04:56,130
+like, in words the board signed up to.
+
+96
+00:04:57,230 --> 00:05:00,630
+Then the plan: phase dates, the architecture board as a
+
+97
+00:05:00,630 --> 00:05:03,530
+milestone, and a status report anyone can read.
+
+98
+00:05:16,650 --> 00:05:19,050
+Thandi has a question that must be answered:
+
+99
+00:05:19,050 --> 00:05:20,630
+do we keep the policy ledger?
+
+100
+00:05:20,630 --> 00:05:23,900
+It goes on the list, with the board meeting where it will be
+
+101
+00:05:23,900 --> 00:05:24,340
+decided.
+
+102
+00:05:39,870 --> 00:05:41,790
+Principles keep the team honest.
+
+103
+00:05:41,790 --> 00:05:43,530
+One claims record, not three.
+
+104
+00:05:53,960 --> 00:05:56,470
+And the stakeholders: who cares about this change,
+
+105
+00:05:56,470 --> 00:05:58,280
+and what each of them needs from it.
+
+106
+00:06:14,880 --> 00:06:16,510
+Is the current state right?
+
+107
+00:06:16,510 --> 00:06:18,570
+Rather than chase people by email,
+
+108
+00:06:18,570 --> 00:06:20,680
+Priya asks Sipho in a short survey.
+
+109
+00:06:29,780 --> 00:06:31,530
+Sipho answers where he works.
+
+110
+00:06:32,950 --> 00:06:35,220
+And Priya has her answer, on the record.
+
+111
+00:06:36,620 --> 00:06:37,210
+Part four.
+
+112
+00:06:37,210 --> 00:06:39,060
+Sipho is new to this programme.
+
+113
+00:06:39,060 --> 00:06:42,450
+Before he changes anything, he wants to know what already
+
+114
+00:06:42,450 --> 00:06:45,890
+exists, what has been decided, and what the gap is between
+
+115
+00:06:45,890 --> 00:06:47,140
+today and the target.
+
+116
+00:06:48,040 --> 00:06:51,590
+Sipho starts from his own work: the projects and models he is
+
+117
+00:06:51,590 --> 00:06:52,050
+part of.
+
+118
+00:06:53,150 --> 00:06:56,140
+Claims modernisation is there, with the whole team in it.
+
+119
+00:06:57,240 --> 00:06:59,290
+Has anyone modelled claims before?
+
+120
+00:06:59,290 --> 00:07:01,940
+One search looks across every model at once.
+
+121
+00:07:03,040 --> 00:07:06,730
+The libraries hold proven models and past projects to reuse,
+
+122
+00:07:06,730 --> 00:07:10,170
+so Sipho does not reinvent what Northwind already knows.
+
+123
+00:07:11,280 --> 00:07:13,200
+The TOGAF guides are one click away,
+
+124
+00:07:13,200 --> 00:07:15,020
+when he wants to check the method.
+
+125
+00:07:17,590 --> 00:07:21,090
+The enterprise repository shows what the architecture board
+
+126
+00:07:21,090 --> 00:07:24,410
+has already decided, so new work does not contradict old
+
+127
+00:07:24,410 --> 00:07:25,120
+commitments.
+
+128
+00:07:26,220 --> 00:07:29,400
+Then the question that matters: what exactly is the gap
+
+129
+00:07:29,400 --> 00:07:31,070
+between today and the target?
+
+130
+00:07:31,070 --> 00:07:33,100
+EA Explorer lists every difference.
+
+131
+00:07:34,200 --> 00:07:37,580
+The enterprise's principles, governance and maturity show the
+
+132
+00:07:37,580 --> 00:07:40,080
+standards this change will be judged against.
+
+133
+00:07:41,180 --> 00:07:44,320
+And on any page, F1 explains what he is looking at.
+
+134
+00:07:45,420 --> 00:07:47,660
+Some facts nobody has written down.
+
+135
+00:07:47,660 --> 00:07:51,510
+A discovery project lets Northwind's own AI read the sources
+
+136
+00:07:51,510 --> 00:07:54,710
+and propose what it finds, for a person to review.
+
+137
+00:07:55,810 --> 00:07:58,390
+Any AI assistant can work in EA Explorer,
+
+138
+00:07:58,390 --> 00:08:01,460
+with the same permissions as the person using it,
+
+139
+00:08:01,460 --> 00:08:03,720
+and every action it takes is logged.
+
+140
+00:08:05,430 --> 00:08:06,070
+Part five.
+
+141
+00:08:06,070 --> 00:08:09,340
+A project is only as safe as the platform under it.
+
+142
+00:08:09,340 --> 00:08:12,410
+Lerato makes sure EA Explorer itself is healthy,
+
+143
+00:08:12,410 --> 00:08:15,870
+backed up, and ready for the day something goes wrong.
+
+144
+00:08:16,770 --> 00:08:20,280
+Lerato's morning check: is every part of the platform healthy?
+
+145
+00:08:21,380 --> 00:08:23,770
+The estate shows how the pieces fit together,
+
+146
+00:08:23,770 --> 00:08:25,850
+the picture she gives her own auditors.
+
+147
+00:08:26,950 --> 00:08:30,360
+Backups run every night, and a second site keeps a copy,
+
+148
+00:08:30,360 --> 00:08:33,100
+so a bad day stays a bad day, not a disaster.
+
+149
+00:08:34,200 --> 00:08:37,380
+Routine jobs run on a schedule from the command centre,
+
+150
+00:08:37,380 --> 00:08:39,470
+and everything that ran is recorded.
+
+151
+00:08:40,870 --> 00:08:41,440
+Part six.
+
+152
+00:08:41,440 --> 00:08:44,270
+Technology alone will not convince the board.
+
+153
+00:08:44,270 --> 00:08:46,410
+Sipho builds the business picture:
+
+154
+00:08:46,410 --> 00:08:50,000
+how Northwind creates value, what a claim feels like to a
+
+155
+00:08:50,000 --> 00:08:52,640
+customer, and how sure the plan really is.
+
+156
+00:08:53,540 --> 00:08:55,320
+Sipho starts with the business.
+
+157
+00:08:55,320 --> 00:08:58,470
+The business model canvas for claims says who Northwind
+
+158
+00:08:58,470 --> 00:09:00,590
+serves, and how it earns their trust.
+
+159
+00:09:01,910 --> 00:09:05,040
+Then the customer's side: making a claim, step by step,
+
+160
+00:09:05,040 --> 00:09:06,470
+and where it hurts today.
+
+161
+00:09:14,460 --> 00:09:17,330
+A tracking sheet lists the applications to retire,
+
+162
+00:09:17,330 --> 00:09:19,570
+so nothing is switched off by surprise.
+
+163
+00:09:27,330 --> 00:09:30,450
+The gaps between today and the target become the work the
+
+164
+00:09:30,450 --> 00:09:31,330
+project must do.
+
+165
+00:09:32,430 --> 00:09:33,210
+Build or buy?
+
+166
+00:09:33,210 --> 00:09:36,710
+Scenarios compare the options, and scenario planning tests
+
+167
+00:09:36,710 --> 00:09:39,130
+them against futures nobody can predict.
+
+168
+00:09:40,230 --> 00:09:43,420
+And Monte Carlo answers the question every board asks:
+
+169
+00:09:43,420 --> 00:09:45,310
+how sure are we of this roadmap?
+
+170
+00:09:59,670 --> 00:10:02,180
+Priya records the decision, and its risks,
+
+171
+00:10:02,180 --> 00:10:03,490
+in the governance log.
+
+172
+00:10:03,490 --> 00:10:06,960
+Months from now, anyone can see what was decided, and why.
+
+173
+00:10:08,920 --> 00:10:09,580
+Part seven.
+
+174
+00:10:09,580 --> 00:10:13,010
+Now the architecture vision has to be approved, properly.
+
+175
+00:10:13,010 --> 00:10:16,680
+The rules are simple: the person who writes it cannot approve
+
+176
+00:10:16,680 --> 00:10:16,860
+it.
+
+177
+00:10:17,760 --> 00:10:21,390
+Phase A of TOGAF: Sipho writes the architecture vision and
+
+178
+00:10:21,390 --> 00:10:22,830
+adds it to the project.
+
+179
+00:10:25,120 --> 00:10:27,270
+And sends it to Johan for approval.
+
+180
+00:10:28,370 --> 00:10:30,890
+Notice Sipho cannot approve his own work.
+
+181
+00:10:30,890 --> 00:10:32,110
+Only the signer can.
+
+182
+00:10:33,210 --> 00:10:36,190
+Johan reads it and says no: the costs are missing.
+
+183
+00:10:36,190 --> 00:10:38,640
+A rejection with a reason, on the record.
+
+184
+00:10:39,740 --> 00:10:42,080
+Sipho adds the costs and sends it again.
+
+185
+00:10:42,080 --> 00:10:45,230
+The first version is kept, so the history is complete.
+
+186
+00:10:46,330 --> 00:10:47,780
+This time, Johan approves!
+
+187
+00:10:47,780 --> 00:10:49,850
+The board has a vision it can defend.
+
+188
+00:10:50,980 --> 00:10:52,460
+Priya closes phase A.
+
+189
+00:10:52,460 --> 00:10:53,930
+The project moves on.
+
+190
+00:10:55,030 --> 00:10:58,890
+Nobody has to chase anyone: approvals and tasks arrive as
+
+191
+00:10:58,890 --> 00:10:59,840
+notifications.
+
+192
+00:11:01,910 --> 00:11:04,410
+Thandi has a question about the platform,
+
+193
+00:11:04,410 --> 00:11:07,330
+so she asks the service desk inside EA Explorer.
+
+194
+00:11:08,430 --> 00:11:10,460
+And Lerato picks it up from her queue.
+
+195
+00:11:11,560 --> 00:11:14,000
+Priya marks claims modernisation complete.
+
+196
+00:11:15,750 --> 00:11:16,360
+Part eight.
+
+197
+00:11:16,360 --> 00:11:18,740
+Thandi wants to see what her team will get.
+
+198
+00:11:18,740 --> 00:11:21,220
+And Anil makes sure all of this work is safe,
+
+199
+00:11:21,220 --> 00:11:22,330
+even from a mistake.
+
+200
+00:11:23,230 --> 00:11:25,100
+Thandi reads the project report,
+
+201
+00:11:25,100 --> 00:11:27,330
+and takes it to her own team in Excel.
+
+202
+00:11:28,430 --> 00:11:31,050
+Her question about the policy ledger was answered,
+
+203
+00:11:31,050 --> 00:11:33,050
+at the board meeting the team planned.
+
+204
+00:11:34,150 --> 00:11:35,940
+And there is the approved vision:
+
+205
+00:11:35,940 --> 00:11:37,950
+what will change for claims, and why.
+
+206
+00:11:39,050 --> 00:11:42,430
+Everything she needs to know about the platform is in its own
+
+207
+00:11:42,430 --> 00:11:43,210
+documentation.
+
+208
+00:11:44,310 --> 00:11:46,140
+Finally, Anil protects the work:
+
+209
+00:11:46,140 --> 00:11:48,990
+he commits what is pending and backs the model up.
+
+210
+00:11:50,730 --> 00:11:53,980
+And then, the worst happens: an application is added by
+
+211
+00:11:53,980 --> 00:11:54,450
+mistake.
+
+212
+00:12:01,990 --> 00:12:04,230
+Anil puts the backup back over the model.
+
+213
+00:12:08,610 --> 00:12:12,030
+The mistake is gone, and Northwind's applications are still
+
+214
+00:12:12,030 --> 00:12:12,380
+there.
+
+215
+00:12:12,380 --> 00:12:13,130
+Nothing lost!
+
+216
+00:12:15,870 --> 00:12:19,090
+From a question to an approved architecture vision,
+
+217
+00:12:19,090 --> 00:12:22,940
+with every decision recorded, and nothing lost when a mistake
+
+218
+00:12:22,940 --> 00:12:23,450
+is made.
+
+219
+00:12:23,450 --> 00:12:25,530
+That is EA Explorer: open source,
+
+220
+00:12:25,530 --> 00:12:27,360
+and built for the whole team.
+
+221
+00:12:27,360 --> 00:12:28,500
+Find it on GitHub.

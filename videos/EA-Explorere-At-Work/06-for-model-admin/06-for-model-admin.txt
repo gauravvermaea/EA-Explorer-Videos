@@ -1,0 +1,17 @@
+TITLE: EA Explorer for model administrators | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Roles
+
+DESCRIPTION:
+Keep the architecture model one everyone can trust
+
+More: https://gauravvermaea.github.io/EA-Explorer/roles/model-admin.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Meet Pieter, who looks after Protea's architecture model. If people stop trusting the model, they go back to their own spreadsheets. Pieter's job is to keep that from happening.
+Model admin shows Pieter every model, and the wizards that do the heavy lifting.
+He decides what Protea records and how things may relate, so everyone describes the business the same way.
+Quality scores tell him where the model is weak: missing owners, broken links, duplicates. He fixes the worst first.
+And when a team wants to try a big change, they work in a draft of their own, and Pieter decides what comes back.
+A model people trust, because someone keeps it that way. EA Explorer: open-source enterprise architecture, ready when you are.

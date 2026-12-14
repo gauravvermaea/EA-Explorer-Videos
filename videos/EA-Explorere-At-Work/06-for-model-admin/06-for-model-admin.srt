@@ -1,0 +1,67 @@
+1
+00:00:00,600 --> 00:00:03,900
+Meet Pieter, who looks after Protea's architecture model.
+
+2
+00:00:03,900 --> 00:00:05,880
+If people stop trusting the model,
+
+3
+00:00:05,880 --> 00:00:08,140
+they go back to their own spreadsheets.
+
+4
+00:00:08,140 --> 00:00:10,690
+Pieter's job is to keep that from happening.
+
+5
+00:00:11,690 --> 00:00:13,870
+Model admin shows Pieter every model,
+
+6
+00:00:13,870 --> 00:00:16,350
+and the wizards that do the heavy lifting.
+
+7
+00:00:17,750 --> 00:00:21,060
+He decides what Protea records and how things may relate,
+
+8
+00:00:21,060 --> 00:00:23,840
+so everyone describes the business the same way.
+
+9
+00:00:25,240 --> 00:00:28,130
+Quality scores tell him where the model is weak:
+
+10
+00:00:28,130 --> 00:00:30,600
+missing owners, broken links, duplicates.
+
+11
+00:00:30,600 --> 00:00:32,100
+He fixes the worst first.
+
+12
+00:00:33,500 --> 00:00:35,800
+And when a team wants to try a big change,
+
+13
+00:00:35,800 --> 00:00:37,670
+they work in a draft of their own,
+
+14
+00:00:37,670 --> 00:00:39,590
+and Pieter decides what comes back.
+
+15
+00:00:41,190 --> 00:00:44,600
+A model people trust, because someone keeps it that way.
+
+16
+00:00:44,600 --> 00:00:47,590
+EA Explorer: open-source enterprise architecture,
+
+17
+00:00:47,590 --> 00:00:48,750
+ready when you are.

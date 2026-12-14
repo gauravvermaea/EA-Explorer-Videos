@@ -1,0 +1,71 @@
+1
+00:00:00,600 --> 00:00:03,600
+Some decisions have to be made before the facts are in.
+
+2
+00:00:03,600 --> 00:00:06,940
+Zanele's board wants to know which claims platform will still
+
+3
+00:00:06,940 --> 00:00:10,270
+be right in five years, and whether the programme will really
+
+4
+00:00:10,270 --> 00:00:11,090
+finish on time.
+
+5
+00:00:12,090 --> 00:00:15,140
+She starts in the project, where the options and the plan
+
+6
+00:00:15,140 --> 00:00:15,830
+already live.
+
+7
+00:00:17,230 --> 00:00:20,570
+Her AI asks the hard questions: which forces matter,
+
+8
+00:00:20,570 --> 00:00:24,480
+which futures they lead to, and how each option fares in each
+
+9
+00:00:24,480 --> 00:00:24,740
+one.
+
+10
+00:00:26,140 --> 00:00:29,290
+EA Explorer does the working, the same way every time,
+
+11
+00:00:29,290 --> 00:00:31,850
+and shows it: the option that holds up best,
+
+12
+00:00:31,850 --> 00:00:33,890
+and the one she would least regret.
+
+13
+00:00:35,290 --> 00:00:38,440
+Then Monte Carlo runs the plan ten thousand times.
+
+14
+00:00:38,440 --> 00:00:40,830
+Not just a date, but how likely it is,
+
+15
+00:00:40,830 --> 00:00:42,790
+and which work drives the risk.
+
+16
+00:00:44,390 --> 00:00:47,770
+A decision the board can commit to with its eyes open.
+
+17
+00:00:47,770 --> 00:00:51,410
+EA Explorer: less copying between spreadsheets and slides,
+
+18
+00:00:51,410 --> 00:00:53,100
+and more real architecture.

@@ -1,0 +1,17 @@
+TITLE: Deciding under uncertainty | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Stories
+
+DESCRIPTION:
+Scenario planning and Monte Carlo with your AI
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Some decisions have to be made before the facts are in. Zanele's board wants to know which claims platform will still be right in five years, and whether the programme will really finish on time.
+She starts in the project, where the options and the plan already live.
+Her AI asks the hard questions: which forces matter, which futures they lead to, and how each option fares in each one.
+EA Explorer does the working, the same way every time, and shows it: the option that holds up best, and the one she would least regret.
+Then Monte Carlo runs the plan ten thousand times. Not just a date, but how likely it is, and which work drives the risk.
+A decision the board can commit to with its eyes open. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

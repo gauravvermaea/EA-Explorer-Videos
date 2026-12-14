@@ -1,0 +1,16 @@
+TITLE: EA Explorer for industry modellers | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Roles
+
+DESCRIPTION:
+Start from what the industry already knows
+
+More: https://gauravvermaea.github.io/EA-Explorer/roles/industry-modeller.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Meet Fatima, an industry specialist. She knows insurance inside out, and she wants Protea to build on proven reference models instead of starting from scratch.
+The library holds reference models for ten industries, insurance among them.
+Fatima shapes the model's types to fit the way insurers really work.
+Then Protea's own capabilities are placed against the reference, and what is missing or duplicated shows at once.
+Proven industry knowledge, made Protea's own. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

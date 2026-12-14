@@ -1,0 +1,47 @@
+1
+00:00:00,600 --> 00:00:02,750
+Meet Fatima, an industry specialist.
+
+2
+00:00:02,750 --> 00:00:06,390
+She knows insurance inside out, and she wants Protea to build
+
+3
+00:00:06,390 --> 00:00:09,960
+on proven reference models instead of starting from scratch.
+
+4
+00:00:10,960 --> 00:00:14,120
+The library holds reference models for ten industries,
+
+5
+00:00:14,120 --> 00:00:15,340
+insurance among them.
+
+6
+00:00:16,740 --> 00:00:20,200
+Fatima shapes the model's types to fit the way insurers really
+
+7
+00:00:20,200 --> 00:00:20,480
+work.
+
+8
+00:00:21,880 --> 00:00:24,900
+Then Protea's own capabilities are placed against the
+
+9
+00:00:24,900 --> 00:00:28,270
+reference, and what is missing or duplicated shows at once.
+
+10
+00:00:29,870 --> 00:00:32,730
+Proven industry knowledge, made Protea's own.
+
+11
+00:00:32,730 --> 00:00:36,410
+EA Explorer: less copying between spreadsheets and slides,
+
+12
+00:00:36,410 --> 00:00:38,130
+and more real architecture.

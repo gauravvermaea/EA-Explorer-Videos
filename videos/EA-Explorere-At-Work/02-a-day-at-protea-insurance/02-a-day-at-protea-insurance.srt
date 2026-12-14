@@ -1,0 +1,135 @@
+1
+00:00:00,600 --> 00:00:02,710
+Monday morning at Protea Insurance.
+
+2
+00:00:02,710 --> 00:00:06,070
+The board has one question: should we build or buy a new
+
+3
+00:00:06,070 --> 00:00:07,040
+claims platform?
+
+4
+00:00:07,040 --> 00:00:10,710
+Zanele, the lead architect, has a week to give them an answer
+
+5
+00:00:10,710 --> 00:00:11,610
+they can trust.
+
+6
+00:00:11,610 --> 00:00:12,630
+Let's follow her!
+
+7
+00:00:13,630 --> 00:00:15,840
+Zanele does not start in a slide deck.
+
+8
+00:00:15,840 --> 00:00:18,100
+She starts with a project, so the work,
+
+9
+00:00:18,100 --> 00:00:20,770
+the people and the decision live in one place.
+
+10
+00:00:22,170 --> 00:00:25,440
+First the charter: the question, the sponsor, the scope,
+
+11
+00:00:25,440 --> 00:00:27,360
+and how success will be measured.
+
+12
+00:00:27,360 --> 00:00:29,520
+The sponsor approves it before lunch,
+
+13
+00:00:29,520 --> 00:00:31,740
+so nobody argues about the goal later.
+
+14
+00:00:33,140 --> 00:00:34,020
+Then the people.
+
+15
+00:00:34,020 --> 00:00:37,070
+Each stakeholder's worry is written in their own words,
+
+16
+00:00:37,070 --> 00:00:40,380
+and each worry becomes a question the project has to answer.
+
+17
+00:00:41,780 --> 00:00:44,500
+Her colleague records what Protea runs today:
+
+18
+00:00:44,500 --> 00:00:47,820
+the claims applications, who owns them, what they cost.
+
+19
+00:00:47,820 --> 00:00:50,350
+His changes stay private until he is sure,
+
+20
+00:00:50,350 --> 00:00:51,620
+then he commits them.
+
+21
+00:00:53,020 --> 00:00:55,290
+Now the gap between today and the target,
+
+22
+00:00:55,290 --> 00:00:58,620
+every difference listed, each one ready to become a piece of
+
+23
+00:00:58,620 --> 00:00:58,900
+work.
+
+24
+00:01:00,300 --> 00:01:01,090
+Build or buy?
+
+25
+00:01:01,090 --> 00:01:03,350
+Both options are scored side by side,
+
+26
+00:01:03,350 --> 00:01:05,860
+and the reasons are kept with the scores.
+
+27
+00:01:07,260 --> 00:01:10,550
+The decision goes to the architecture board as a record:
+
+28
+00:01:10,550 --> 00:01:12,490
+the options, the choice, and why.
+
+29
+00:01:13,890 --> 00:01:15,960
+By Friday, the board has its answer,
+
+30
+00:01:15,960 --> 00:01:19,410
+and anyone can read the whole story next week, or next year.
+
+31
+00:01:21,010 --> 00:01:24,710
+One week, one question, and an answer the board can stand
+
+32
+00:01:24,710 --> 00:01:25,170
+behind.
+
+33
+00:01:25,170 --> 00:01:28,930
+EA Explorer: less copying between spreadsheets and slides,
+
+34
+00:01:28,930 --> 00:01:30,680
+and more real architecture.

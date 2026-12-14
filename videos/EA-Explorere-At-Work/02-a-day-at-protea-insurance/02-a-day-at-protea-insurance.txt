@@ -1,0 +1,21 @@
+TITLE: A day at Protea Insurance | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Stories
+
+DESCRIPTION:
+From a question on Monday to a decision the board can sign
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Monday morning at Protea Insurance. The board has one question: should we build or buy a new claims platform? Zanele, the lead architect, has a week to give them an answer they can trust. Let's follow her!
+Zanele does not start in a slide deck. She starts with a project, so the work, the people and the decision live in one place.
+First the charter: the question, the sponsor, the scope, and how success will be measured. The sponsor approves it before lunch, so nobody argues about the goal later.
+Then the people. Each stakeholder's worry is written in their own words, and each worry becomes a question the project has to answer.
+Her colleague records what Protea runs today: the claims applications, who owns them, what they cost. His changes stay private until he is sure, then he commits them.
+Now the gap between today and the target, every difference listed, each one ready to become a piece of work.
+Build or buy? Both options are scored side by side, and the reasons are kept with the scores.
+The decision goes to the architecture board as a record: the options, the choice, and why.
+By Friday, the board has its answer, and anyone can read the whole story next week, or next year.
+One week, one question, and an answer the board can stand behind. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

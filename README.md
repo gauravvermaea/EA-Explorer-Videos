@@ -16,9 +16,6 @@ Each "How do I" and "At work" video has its own folder with the `.mp4`, its subt
 transcript (`.txt`).
 
 To download everything: **Code > Download ZIP**, or `git clone https://github.com/gauravvermaea/EA-Explorer-Videos.git`.
-Then open **index.html** in a browser: every video in tabs (Start here, Guides, EA Explorer at work, How do I),
-with a search box, played from the files themselves, so nothing is fetched from the internet. After adding videos,
-`python make-page.py` writes the page again.
 
 ## Links
 

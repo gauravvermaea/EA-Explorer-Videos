@@ -1,0 +1,63 @@
+1
+00:00:00,600 --> 00:00:03,860
+Meet Thabo, who runs Protea's architecture office.
+
+2
+00:00:03,860 --> 00:00:07,840
+Every project has to start the same way and end with a proper
+
+3
+00:00:07,840 --> 00:00:08,420
+sign-off.
+
+4
+00:00:08,420 --> 00:00:11,490
+His job is to make that easy, not bureaucratic.
+
+5
+00:00:12,490 --> 00:00:16,120
+From project admin, Thabo sees every project and the templates
+
+6
+00:00:16,120 --> 00:00:17,050
+they start from.
+
+7
+00:00:18,450 --> 00:00:20,420
+Each project starts with a charter,
+
+8
+00:00:20,420 --> 00:00:22,960
+so the goal is agreed before the work begins.
+
+9
+00:00:24,360 --> 00:00:27,270
+The stakeholders are listed with what they care about,
+
+10
+00:00:27,270 --> 00:00:29,110
+so nobody is surprised at the end.
+
+11
+00:00:30,510 --> 00:00:33,440
+And sign-off is built in: the right person approves,
+
+12
+00:00:33,440 --> 00:00:36,760
+the reasons are kept, and the project can prove it was done
+
+13
+00:00:36,760 --> 00:00:37,270
+properly.
+
+14
+00:00:38,870 --> 00:00:42,480
+Every project started the same way, and finished with proof.
+
+15
+00:00:42,480 --> 00:00:45,970
+EA Explorer: less copying between spreadsheets and slides,
+
+16
+00:00:45,970 --> 00:00:47,600
+and more real architecture.

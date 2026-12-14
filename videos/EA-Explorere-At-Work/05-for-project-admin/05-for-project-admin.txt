@@ -1,0 +1,17 @@
+TITLE: EA Explorer for project administrators | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Roles
+
+DESCRIPTION:
+Projects set up right, so they finish right
+
+More: https://gauravvermaea.github.io/EA-Explorer/roles/project-admin.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Meet Thabo, who runs Protea's architecture office. Every project has to start the same way and end with a proper sign-off. His job is to make that easy, not bureaucratic.
+From project admin, Thabo sees every project and the templates they start from.
+Each project starts with a charter, so the goal is agreed before the work begins.
+The stakeholders are listed with what they care about, so nobody is surprised at the end.
+And sign-off is built in: the right person approves, the reasons are kept, and the project can prove it was done properly.
+Every project started the same way, and finished with proof. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

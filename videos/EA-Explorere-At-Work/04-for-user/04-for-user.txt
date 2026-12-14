@@ -1,0 +1,17 @@
+TITLE: EA Explorer for architects | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Roles
+
+DESCRIPTION:
+Spend your time on architecture, not on spreadsheets
+
+More: https://gauravvermaea.github.io/EA-Explorer/roles/user.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Meet Ravi, a solution architect at Protea. He is redesigning how claims are paid, and he needs to know what exists today before he changes anything. Let's see his day.
+Ravi's models are where he left them, with the ones he works on at the top.
+He updates what he knows about the payments applications. His changes are his alone until he commits them, so he can work without breaking anyone else's view.
+He draws the view he needs for tomorrow's review, straight from the data, so it is right the first time.
+And when he is happy, he commits his changes with a note on why. Everyone can see what changed, who changed it, and when.
+Less copying between tools, more time for real design. EA Explorer: open-source enterprise architecture, ready when you are.

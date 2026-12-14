@@ -1,0 +1,71 @@
+1
+00:00:00,600 --> 00:00:03,160
+Meet Ravi, a solution architect at Protea.
+
+2
+00:00:03,160 --> 00:00:05,480
+He is redesigning how claims are paid,
+
+3
+00:00:05,480 --> 00:00:08,890
+and he needs to know what exists today before he changes
+
+4
+00:00:08,890 --> 00:00:09,440
+anything.
+
+5
+00:00:09,440 --> 00:00:10,540
+Let's see his day.
+
+6
+00:00:11,540 --> 00:00:13,460
+Ravi's models are where he left them,
+
+7
+00:00:13,460 --> 00:00:15,380
+with the ones he works on at the top.
+
+8
+00:00:16,780 --> 00:00:19,940
+He updates what he knows about the payments applications.
+
+9
+00:00:19,940 --> 00:00:22,600
+His changes are his alone until he commits them,
+
+10
+00:00:22,600 --> 00:00:25,430
+so he can work without breaking anyone else's view.
+
+11
+00:00:26,830 --> 00:00:29,460
+He draws the view he needs for tomorrow's review,
+
+12
+00:00:29,460 --> 00:00:32,360
+straight from the data, so it is right the first time.
+
+13
+00:00:33,760 --> 00:00:37,170
+And when he is happy, he commits his changes with a note on
+
+14
+00:00:37,170 --> 00:00:37,410
+why.
+
+15
+00:00:37,410 --> 00:00:40,650
+Everyone can see what changed, who changed it, and when.
+
+16
+00:00:42,250 --> 00:00:45,770
+Less copying between tools, more time for real design.
+
+17
+00:00:45,770 --> 00:00:48,960
+EA Explorer: open-source enterprise architecture,
+
+18
+00:00:48,960 --> 00:00:50,200
+ready when you are.

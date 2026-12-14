@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:03,310
+Meet Naledi, Protea's chief information officer.
+
+2
+00:00:03,310 --> 00:00:06,200
+She does not have time to read architecture models.
+
+3
+00:00:06,200 --> 00:00:09,480
+She needs to know three things: are our projects on track,
+
+4
+00:00:09,480 --> 00:00:12,250
+where are the risks, and what are we spending on.
+
+5
+00:00:12,250 --> 00:00:13,720
+Here is how she finds out.
+
+6
+00:00:14,720 --> 00:00:16,980
+Naledi opens EA Explorer once a week.
+
+7
+00:00:16,980 --> 00:00:20,100
+Everything her teams are working on is right there.
+
+8
+00:00:21,500 --> 00:00:25,070
+The project report tells her where the claims transformation
+
+9
+00:00:25,070 --> 00:00:27,740
+stands: what was decided, what is signed off,
+
+10
+00:00:27,740 --> 00:00:29,110
+and what is still open.
+
+11
+00:00:29,110 --> 00:00:30,590
+No status meeting needed.
+
+12
+00:00:31,990 --> 00:00:35,080
+When the board asks what Protea spends on applications,
+
+13
+00:00:35,080 --> 00:00:37,110
+or which systems are out of support,
+
+14
+00:00:37,110 --> 00:00:39,020
+the answer is already in a report.
+
+15
+00:00:40,420 --> 00:00:42,890
+And when a decision needs her, it comes to her.
+
+16
+00:00:42,890 --> 00:00:44,470
+She is never the last to know.
+
+17
+00:00:46,070 --> 00:00:48,060
+Answers in minutes, not meetings.
+
+18
+00:00:48,060 --> 00:00:51,550
+That's EA Explorer: from the first question to the board's
+
+19
+00:00:51,550 --> 00:00:53,180
+decision, all in one place.

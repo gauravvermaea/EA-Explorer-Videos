@@ -1,0 +1,17 @@
+TITLE: EA Explorer for executives | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Roles
+
+DESCRIPTION:
+The big picture, without chasing anyone for it
+
+More: https://gauravvermaea.github.io/EA-Explorer/roles/executive.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Meet Naledi, Protea's chief information officer. She does not have time to read architecture models. She needs to know three things: are our projects on track, where are the risks, and what are we spending on. Here is how she finds out.
+Naledi opens EA Explorer once a week. Everything her teams are working on is right there.
+The project report tells her where the claims transformation stands: what was decided, what is signed off, and what is still open. No status meeting needed.
+When the board asks what Protea spends on applications, or which systems are out of support, the answer is already in a report.
+And when a decision needs her, it comes to her. She is never the last to know.
+Answers in minutes, not meetings. That's EA Explorer: from the first question to the board's decision, all in one place.

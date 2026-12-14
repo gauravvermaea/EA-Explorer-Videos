@@ -1,0 +1,19 @@
+TITLE: EA Explorer in two minutes | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, story, Stories
+
+DESCRIPTION:
+The open-source enterprise architecture platform for the whole team
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Every organisation changes, all the time. The hard part is knowing what you have, deciding what to change, and proving the decision was sound. That is what EA Explorer is for. Let's take two minutes!
+It starts here: one place for the whole architecture team, from the architect to the board.
+At its heart is a repository you can trust. This is Protea Insurance: what it does, the applications it runs, and how they connect.
+Every picture is drawn from that data, so a diagram is never out of date the moment someone changes something.
+And ready-made reports answer the questions people really ask: what does this cost, what is at risk, what is out of support?
+Change happens in projects that follow the TOGAF method, so every decision has a charter behind it, the right people around it, and a sign-off at the end.
+And you can bring your own AI. It works as you, with your permissions, and nothing changes until you say yes.
+Know what you have, decide what to change, and prove it was the right call. EA Explorer. Architecture you can trust, and decisions you can defend.

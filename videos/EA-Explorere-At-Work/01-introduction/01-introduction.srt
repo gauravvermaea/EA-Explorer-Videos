@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,120
+Every organisation changes, all the time.
+
+2
+00:00:03,120 --> 00:00:05,530
+The hard part is knowing what you have,
+
+3
+00:00:05,530 --> 00:00:09,220
+deciding what to change, and proving the decision was sound.
+
+4
+00:00:09,220 --> 00:00:11,190
+That is what EA Explorer is for.
+
+5
+00:00:11,190 --> 00:00:12,610
+Let's take two minutes!
+
+6
+00:00:13,610 --> 00:00:16,900
+It starts here: one place for the whole architecture team,
+
+7
+00:00:16,900 --> 00:00:18,710
+from the architect to the board.
+
+8
+00:00:20,110 --> 00:00:22,790
+At its heart is a repository you can trust.
+
+9
+00:00:22,790 --> 00:00:25,210
+This is Protea Insurance: what it does,
+
+10
+00:00:25,210 --> 00:00:28,140
+the applications it runs, and how they connect.
+
+11
+00:00:29,540 --> 00:00:31,650
+Every picture is drawn from that data,
+
+12
+00:00:31,650 --> 00:00:34,990
+so a diagram is never out of date the moment someone changes
+
+13
+00:00:34,990 --> 00:00:35,550
+something.
+
+14
+00:00:36,950 --> 00:00:40,290
+And ready-made reports answer the questions people really ask:
+
+15
+00:00:40,290 --> 00:00:43,580
+what does this cost, what is at risk, what is out of support?
+
+16
+00:00:44,980 --> 00:00:48,170
+Change happens in projects that follow the TOGAF method,
+
+17
+00:00:48,170 --> 00:00:50,560
+so every decision has a charter behind it,
+
+18
+00:00:50,560 --> 00:00:53,640
+the right people around it, and a sign-off at the end.
+
+19
+00:00:55,040 --> 00:00:56,760
+And you can bring your own AI.
+
+20
+00:00:56,760 --> 00:00:58,990
+It works as you, with your permissions,
+
+21
+00:00:58,990 --> 00:01:01,160
+and nothing changes until you say yes.
+
+22
+00:01:02,760 --> 00:01:05,220
+Know what you have, decide what to change,
+
+23
+00:01:05,220 --> 00:01:07,090
+and prove it was the right call.
+
+24
+00:01:07,090 --> 00:01:07,790
+EA Explorer.
+
+25
+00:01:07,790 --> 00:01:11,130
+Architecture you can trust, and decisions you can defend.

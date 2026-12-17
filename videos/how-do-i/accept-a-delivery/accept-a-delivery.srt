@@ -1,0 +1,119 @@
+1
+00:00:00,600 --> 00:00:03,920
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,920 --> 00:00:05,650
+needs to accept a delivery.
+
+3
+00:00:05,650 --> 00:00:06,860
+Why does it matter?
+
+4
+00:00:06,860 --> 00:00:09,480
+A delivery is a file another system sent:
+
+5
+00:00:09,480 --> 00:00:13,120
+the application inventory, the server list, the HR teams.
+
+6
+00:00:14,120 --> 00:00:16,660
+It waits until a person has looked at it,
+
+7
+00:00:16,660 --> 00:00:20,490
+because automated data can be wrong in ways a machine does not
+
+8
+00:00:20,490 --> 00:00:23,830
+notice: a renamed column, a test file sent by mistake,
+
+9
+00:00:23,830 --> 00:00:25,190
+half the rows missing.
+
+10
+00:00:25,190 --> 00:00:28,160
+Accepting it is your statement that it is right.
+
+11
+00:00:28,160 --> 00:00:31,190
+In TOGAF terms: Supports the content of phases B,
+
+12
+00:00:31,190 --> 00:00:33,230
+C and D (baseline architectures),
+
+13
+00:00:33,230 --> 00:00:36,880
+keeping the Architecture Landscape current from the systems
+
+14
+00:00:36,880 --> 00:00:38,180
+that already know it.
+
+15
+00:00:38,180 --> 00:00:41,950
+Pieter needs Committer, Model Sub Admin or Model Admin on the
+
+16
+00:00:41,950 --> 00:00:42,320
+model.
+
+17
+00:00:42,320 --> 00:00:46,090
+The goal: data another system sent becomes part of the model,
+
+18
+00:00:46,090 --> 00:00:47,080
+under your name.
+
+19
+00:00:47,080 --> 00:00:48,380
+Let's do it together.
+
+20
+00:00:49,780 --> 00:00:52,310
+First, we open the model, Import and export,
+
+21
+00:00:52,310 --> 00:00:54,260
+then Deliveries, and the delivery.
+
+22
+00:00:57,170 --> 00:01:00,650
+Next, we check the new, changed, kept and problem rows.
+
+23
+00:01:02,050 --> 00:01:04,010
+And finally, we press Accept.
+
+24
+00:01:05,610 --> 00:01:06,600
+And there it is.
+
+25
+00:01:06,600 --> 00:01:09,780
+Data another system sent becomes part of the model,
+
+26
+00:01:09,780 --> 00:01:10,770
+under your name.
+
+27
+00:01:10,770 --> 00:01:14,380
+Every field on this screen is explained on this task's own
+
+28
+00:01:14,380 --> 00:01:15,620
+page on the website.
+
+29
+00:01:15,620 --> 00:01:18,670
+EA Explorer: open-source enterprise architecture,
+
+30
+00:01:18,670 --> 00:01:19,850
+ready when you are.

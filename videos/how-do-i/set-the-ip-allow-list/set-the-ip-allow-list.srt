@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:02,970
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,970 --> 00:00:06,090
+needs to set who may reach EA Explorer by address.
+
+3
+00:00:06,090 --> 00:00:07,270
+Why does it matter?
+
+4
+00:00:07,270 --> 00:00:10,950
+The allow list limits which addresses can reach the site or
+
+5
+00:00:10,950 --> 00:00:14,380
+its sensitive parts, adding a network layer to sign-in.
+
+6
+00:00:15,380 --> 00:00:17,870
+In TOGAF terms: Outside the method:
+
+7
+00:00:17,870 --> 00:00:21,280
+this protects the repository and who reaches it.
+
+8
+00:00:21,280 --> 00:00:24,550
+Kagiso needs the Super Admin or IT Admin role.
+
+9
+00:00:24,550 --> 00:00:28,100
+The goal: only trusted networks reach EA Explorer.
+
+10
+00:00:28,100 --> 00:00:29,600
+Let's do it together.
+
+11
+00:00:31,000 --> 00:00:33,990
+First, we open System Admin, then Security.
+
+12
+00:00:37,090 --> 00:00:40,860
+Next, we add the addresses or ranges allowed; check that yours
+
+13
+00:00:40,860 --> 00:00:41,220
+is in.
+
+14
+00:00:42,620 --> 00:00:44,470
+And finally, we press Save.
+
+15
+00:00:46,070 --> 00:00:47,120
+And there it is.
+
+16
+00:00:47,120 --> 00:00:49,760
+Only trusted networks reach EA Explorer.
+
+17
+00:00:49,760 --> 00:00:53,570
+Every field on this screen is explained on this task's own
+
+18
+00:00:53,570 --> 00:00:54,890
+page on the website.
+
+19
+00:00:54,890 --> 00:00:58,710
+EA Explorer: less copying between spreadsheets and slides,
+
+20
+00:00:58,710 --> 00:01:00,480
+and more real architecture.

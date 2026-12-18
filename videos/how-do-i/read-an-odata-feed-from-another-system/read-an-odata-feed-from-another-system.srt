@@ -1,0 +1,107 @@
+1
+00:00:00,600 --> 00:00:03,670
+Daniel, a developer in Protea's integration team,
+
+2
+00:00:03,670 --> 00:00:06,690
+needs to read an OData feed from another system.
+
+3
+00:00:06,690 --> 00:00:07,880
+Why does it matter?
+
+4
+00:00:07,880 --> 00:00:10,640
+If a system already publishes an OData feed,
+
+5
+00:00:10,640 --> 00:00:14,530
+EA Explorer can read it on a schedule and propose what changed
+
+6
+00:00:14,530 --> 00:00:16,850
+as a delivery, with no file handling.
+
+7
+00:00:17,850 --> 00:00:20,880
+In TOGAF terms: Supports the content of phases B,
+
+8
+00:00:20,880 --> 00:00:22,920
+C and D (baseline architectures),
+
+9
+00:00:22,920 --> 00:00:26,570
+keeping the Architecture Landscape current from the systems
+
+10
+00:00:26,570 --> 00:00:27,870
+that already know it.
+
+11
+00:00:27,870 --> 00:00:31,330
+Daniel needs a role on the model that may change content
+
+12
+00:00:31,330 --> 00:00:32,690
+(Architect or higher).
+
+13
+00:00:32,690 --> 00:00:36,340
+The goal: data another system already publishes reaches the
+
+14
+00:00:36,340 --> 00:00:36,710
+model.
+
+15
+00:00:36,710 --> 00:00:38,010
+Let's do it together.
+
+16
+00:00:39,410 --> 00:00:42,170
+First, we open the model, Import and export,
+
+17
+00:00:42,170 --> 00:00:45,810
+then Discovery, add an OData feed source with its address.
+
+18
+00:00:53,610 --> 00:00:57,250
+Next, we press Look: it shows the sets and fields and suggests
+
+19
+00:00:57,250 --> 00:00:59,960
+where each goes; correct and save the mapping.
+
+20
+00:01:03,860 --> 00:01:06,150
+And finally, we run it, on demand,
+
+21
+00:01:06,150 --> 00:01:10,320
+daily or weekly; each run proposes what changed as a delivery.
+
+22
+00:01:11,920 --> 00:01:12,850
+And we're done.
+
+23
+00:01:12,850 --> 00:01:16,320
+Data another system already publishes reaches the model.
+
+24
+00:01:16,320 --> 00:01:19,910
+Every field on this screen is explained on this task's own
+
+25
+00:01:19,910 --> 00:01:21,150
+page on the website.
+
+26
+00:01:21,150 --> 00:01:21,890
+EA Explorer.
+
+27
+00:01:21,890 --> 00:01:25,420
+Architecture you can trust, and decisions you can defend.

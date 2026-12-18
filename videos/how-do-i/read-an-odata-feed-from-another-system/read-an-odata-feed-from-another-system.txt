@@ -1,0 +1,17 @@
+TITLE: How do I read an OData feed from another system | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Bringing data in
+
+DESCRIPTION:
+EA Explorer reads a feed your organisation already has and proposes it for a model.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/read-an-odata-feed-from-another-system.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Daniel, a developer in Protea's integration team, needs to read an OData feed from another system. Why does it matter? If a system already publishes an OData feed, EA Explorer can read it on a schedule and propose what changed as a delivery, with no file handling.
+In TOGAF terms: Supports the content of phases B, C and D (baseline architectures), keeping the Architecture Landscape current from the systems that already know it. Daniel needs a role on the model that may change content (Architect or higher). The goal: data another system already publishes reaches the model. Let's do it together.
+First, we open the model, Import and export, then Discovery, add an OData feed source with its address.
+Next, we press Look: it shows the sets and fields and suggests where each goes; correct and save the mapping.
+And finally, we run it, on demand, daily or weekly; each run proposes what changed as a delivery.
+And we're done. Data another system already publishes reaches the model. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

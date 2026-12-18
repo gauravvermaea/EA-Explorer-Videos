@@ -1,0 +1,17 @@
+TITLE: How do I open a project deliverable | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+What a deliverable is, its versions, evidence and sign-off.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/open-a-deliverable.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to open a project deliverable. Why does it matter? A deliverable is what a project phase produces.
+Opening it shows the document, its versions, the evidence linked to it, and who has signed it off. In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. The goal: you see a deliverable, its versions and where its sign-off stands. Let's do it together.
+First, we open the project, Plan, then Phases, and the phase.
+Next, we open the deliverable.
+And finally, we read its versions, evidence and where its sign-off stands.
+That's all it takes. You see a deliverable, its versions and where its sign-off stands. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

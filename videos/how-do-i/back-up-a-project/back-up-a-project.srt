@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,470
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,470 --> 00:00:05,190
+needs to back up a project.
+
+3
+00:00:05,190 --> 00:00:06,400
+Why does it matter?
+
+4
+00:00:06,400 --> 00:00:09,520
+A project backup holds everything of one project:
+
+5
+00:00:09,520 --> 00:00:12,520
+its set-up, documents, decisions and sign-offs.
+
+6
+00:00:13,520 --> 00:00:16,660
+It is the way to keep a copy before a big change,
+
+7
+00:00:16,660 --> 00:00:19,540
+or to move a project to another installation.
+
+8
+00:00:19,540 --> 00:00:21,790
+In TOGAF terms: Outside the method:
+
+9
+00:00:21,790 --> 00:00:24,930
+this protects the Architecture Repository itself,
+
+10
+00:00:24,930 --> 00:00:27,300
+the record every ADM phase relies on.
+
+11
+00:00:27,300 --> 00:00:31,080
+Thabo needs the Project Admin or Lead Architect role on the
+
+12
+00:00:31,080 --> 00:00:31,590
+project.
+
+13
+00:00:31,590 --> 00:00:35,120
+The goal: a project is kept as one file you can restore
+
+14
+00:00:35,120 --> 00:00:35,690
+anywhere.
+
+15
+00:00:35,690 --> 00:00:37,040
+Let's do it together.
+
+16
+00:00:38,440 --> 00:00:41,010
+First, we open the project, its About tab,
+
+17
+00:00:41,010 --> 00:00:42,230
+Back up and restore.
+
+18
+00:00:47,120 --> 00:00:50,490
+And finally, we press Back up: the file is kept with the
+
+19
+00:00:50,490 --> 00:00:52,650
+project; download it, or Put on git.
+
+20
+00:01:00,070 --> 00:01:01,070
+And there it is.
+
+21
+00:01:01,070 --> 00:01:04,510
+A project is kept as one file you can restore anywhere.
+
+22
+00:01:04,510 --> 00:01:08,130
+Every field on this screen is explained on this task's own
+
+23
+00:01:08,130 --> 00:01:09,380
+page on the website.
+
+24
+00:01:09,380 --> 00:01:13,130
+EA Explorer: your whole architecture practice, in one place.
+
+25
+00:01:13,130 --> 00:01:15,760
+Open source, and built for the whole team.

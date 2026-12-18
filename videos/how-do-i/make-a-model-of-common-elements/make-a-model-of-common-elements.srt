@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,740
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,740 --> 00:00:06,460
+needs to make a model of the common elements.
+
+3
+00:00:06,460 --> 00:00:07,610
+Why does it matter?
+
+4
+00:00:07,610 --> 00:00:11,230
+When several models describe overlapping areas (two regions,
+
+5
+00:00:11,230 --> 00:00:14,860
+two acquired companies), the common elements are a candidate
+
+6
+00:00:14,860 --> 00:00:16,310
+standard or shared core.
+
+7
+00:00:17,310 --> 00:00:20,610
+Making a model of them is the first step to a common
+
+8
+00:00:20,610 --> 00:00:21,250
+reference.
+
+9
+00:00:21,250 --> 00:00:24,810
+In TOGAF terms: Phase H and the Architecture Repository:
+
+10
+00:00:24,810 --> 00:00:28,750
+change to the baseline is controlled, recorded and reversible.
+
+11
+00:00:28,750 --> 00:00:32,440
+The goal: what several models share becomes a model of its
+
+12
+00:00:32,440 --> 00:00:32,690
+own.
+
+13
+00:00:32,690 --> 00:00:34,020
+Let's do it together.
+
+14
+00:00:35,420 --> 00:00:38,970
+First, we open Architecture Work, then Compare models,
+
+15
+00:00:38,970 --> 00:00:40,350
+then Common analysis.
+
+16
+00:00:42,730 --> 00:00:45,880
+Next, we pick the models; What counts: the threshold,
+
+17
+00:00:45,880 --> 00:00:46,880
+types and fields.
+
+18
+00:00:48,280 --> 00:00:51,670
+And finally, we press Make a model of the common elements:
+
+19
+00:00:51,670 --> 00:00:52,670
+name it; Make it.
+
+20
+00:01:00,080 --> 00:01:01,050
+And there it is.
+
+21
+00:01:01,050 --> 00:01:04,250
+What several models share becomes a model of its own.
+
+22
+00:01:04,250 --> 00:01:07,760
+Every field on this screen is explained on this task's own
+
+23
+00:01:07,760 --> 00:01:08,970
+page on the website.
+
+24
+00:01:08,970 --> 00:01:12,480
+That's EA Explorer: from the first question to the board's
+
+25
+00:01:12,480 --> 00:01:14,120
+decision, all in one place.

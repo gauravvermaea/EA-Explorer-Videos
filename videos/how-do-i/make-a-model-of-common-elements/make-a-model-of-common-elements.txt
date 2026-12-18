@@ -1,0 +1,17 @@
+TITLE: How do I make a model of the common elements | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Versions and merging
+
+DESCRIPTION:
+A new model from what several models have in common.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/make-a-model-of-common-elements.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to make a model of the common elements. Why does it matter? When several models describe overlapping areas (two regions, two acquired companies), the common elements are a candidate standard or shared core.
+Making a model of them is the first step to a common reference. In TOGAF terms: Phase H and the Architecture Repository: change to the baseline is controlled, recorded and reversible. The goal: what several models share becomes a model of its own. Let's do it together.
+First, we open Architecture Work, then Compare models, then Common analysis.
+Next, we pick the models; What counts: the threshold, types and fields.
+And finally, we press Make a model of the common elements: name it; Make it.
+And there it is. What several models share becomes a model of its own. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

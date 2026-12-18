@@ -1,0 +1,17 @@
+TITLE: How do I switch a service on or off | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Turn optional services such as AI or reporting on or off.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/switch-a-service-on-or-off.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to switch a service on or off. Why does it matter? Optional services (reports, documents, draw.io, AI) can be switched on or off, to save resources or to meet a policy.
+In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: only the services you need run. Let's do it together.
+First, we open System Admin, then System settings.
+Next, we find the service; switch it.
+And finally, some need a restart: you are asked first.
+And there it is. Only the services you need run. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

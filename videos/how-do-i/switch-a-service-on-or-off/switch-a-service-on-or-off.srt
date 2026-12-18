@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:03,190
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,190 --> 00:00:05,640
+needs to switch a service on or off.
+
+3
+00:00:05,640 --> 00:00:06,930
+Why does it matter?
+
+4
+00:00:06,930 --> 00:00:10,130
+Optional services (reports, documents, draw.io,
+
+5
+00:00:10,130 --> 00:00:14,280
+AI) can be switched on or off, to save resources or to meet a
+
+6
+00:00:14,280 --> 00:00:14,760
+policy.
+
+7
+00:00:15,760 --> 00:00:18,140
+In TOGAF terms: Outside the method:
+
+8
+00:00:18,140 --> 00:00:22,090
+this keeps the tool that holds the Architecture Repository
+
+9
+00:00:22,090 --> 00:00:22,630
+running.
+
+10
+00:00:22,630 --> 00:00:25,760
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:25,760 --> 00:00:28,550
+The goal: only the services you need run.
+
+12
+00:00:28,550 --> 00:00:29,980
+Let's do it together.
+
+13
+00:00:31,380 --> 00:00:34,680
+First, we open System Admin, then System settings.
+
+14
+00:00:40,010 --> 00:00:42,180
+Next, we find the service; switch it.
+
+15
+00:00:43,580 --> 00:00:46,480
+And finally, some need a restart: you are asked first.
+
+16
+00:00:48,080 --> 00:00:49,090
+And there it is.
+
+17
+00:00:49,090 --> 00:00:51,050
+Only the services you need run.
+
+18
+00:00:51,050 --> 00:00:54,720
+Every field on this screen is explained on this task's own
+
+19
+00:00:54,720 --> 00:00:55,990
+page on the website.
+
+20
+00:00:55,990 --> 00:00:59,660
+EA Explorer: less copying between spreadsheets and slides,
+
+21
+00:00:59,660 --> 00:01:01,360
+and more real architecture.

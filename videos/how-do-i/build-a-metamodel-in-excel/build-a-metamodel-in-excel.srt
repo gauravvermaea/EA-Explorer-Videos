@@ -1,0 +1,123 @@
+1
+00:00:00,600 --> 00:00:04,360
+Fatima, an industry specialist, needs to build a metamodel in
+
+2
+00:00:04,360 --> 00:00:04,730
+Excel.
+
+3
+00:00:04,730 --> 00:00:05,890
+Why does it matter?
+
+4
+00:00:05,890 --> 00:00:08,910
+Designing a metamodel is easier in a spreadsheet:
+
+5
+00:00:08,910 --> 00:00:12,610
+types, attributes, pick lists and allowed relationships side
+
+6
+00:00:12,610 --> 00:00:14,700
+by side, reviewed with colleagues.
+
+7
+00:00:15,700 --> 00:00:18,270
+EA Explorer reads the workbook, checks it,
+
+8
+00:00:18,270 --> 00:00:20,290
+and builds the metamodel from it.
+
+9
+00:00:20,290 --> 00:00:23,960
+In TOGAF terms: The content framework and content metamodel:
+
+10
+00:00:23,960 --> 00:00:27,570
+what building blocks and relationships the architecture may
+
+11
+00:00:27,570 --> 00:00:27,880
+hold.
+
+12
+00:00:27,880 --> 00:00:30,080
+Fatima needs the Model Creator role.
+
+13
+00:00:30,080 --> 00:00:33,200
+The goal: a whole metamodel designed in a workbook,
+
+14
+00:00:33,200 --> 00:00:34,610
+then made into a model.
+
+15
+00:00:34,610 --> 00:00:35,900
+Let's do it together.
+
+16
+00:00:37,300 --> 00:00:39,960
+First, we go to Model Admin, then Wizards,
+
+17
+00:00:39,960 --> 00:00:41,980
+Model from a metamodel workbook:
+
+18
+00:00:41,980 --> 00:00:45,530
+download the empty template, or any model's metamodel in
+
+19
+00:00:49,530 --> 00:00:52,380
+Next, we fill in the sheets: Model, Domains (code,
+
+20
+00:00:52,380 --> 00:00:55,290
+name, colour), Pick lists, Attributes, Types (code,
+
+21
+00:01:06,840 --> 00:01:09,190
+Then, we upload it and check what it would make.
+
+22
+00:01:10,590 --> 00:01:12,880
+And finally, we make a new model from it,
+
+23
+00:01:12,880 --> 00:01:15,340
+blank (the workbook is the whole metamodel),
+
+24
+00:01:15,340 --> 00:01:17,740
+or add it to an existing model (it adds and
+
+25
+00:01:19,340 --> 00:01:19,660
+Done!
+
+26
+00:01:19,660 --> 00:01:22,290
+A whole metamodel designed in a workbook,
+
+27
+00:01:22,290 --> 00:01:23,770
+then made into a model.
+
+28
+00:01:23,770 --> 00:01:27,490
+Every field on this screen is explained on this task's own
+
+29
+00:01:27,490 --> 00:01:28,770
+page on the website.
+
+30
+00:01:28,770 --> 00:01:29,540
+EA Explorer.
+
+31
+00:01:29,540 --> 00:01:33,200
+Architecture you can trust, and decisions you can defend.

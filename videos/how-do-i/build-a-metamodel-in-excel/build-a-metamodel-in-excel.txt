@@ -1,0 +1,18 @@
+TITLE: How do I build a metamodel in Excel | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Metamodels
+
+DESCRIPTION:
+A whole metamodel as one workbook: types, attributes, allowed relationships and rules, made into a model.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/build-a-metamodel-in-excel.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Fatima, an industry specialist, needs to build a metamodel in Excel. Why does it matter? Designing a metamodel is easier in a spreadsheet: types, attributes, pick lists and allowed relationships side by side, reviewed with colleagues.
+EA Explorer reads the workbook, checks it, and builds the metamodel from it. In TOGAF terms: The content framework and content metamodel: what building blocks and relationships the architecture may hold. Fatima needs the Model Creator role. The goal: a whole metamodel designed in a workbook, then made into a model. Let's do it together.
+First, we go to Model Admin, then Wizards, Model from a metamodel workbook: download the empty template, or any model's metamodel in
+Next, we fill in the sheets: Model, Domains (code, name, colour), Pick lists, Attributes, Types (code,
+Then, we upload it and check what it would make.
+And finally, we make a new model from it, blank (the workbook is the whole metamodel), or add it to an existing model (it adds and
+Done! A whole metamodel designed in a workbook, then made into a model. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

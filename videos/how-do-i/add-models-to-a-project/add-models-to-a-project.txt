@@ -1,0 +1,17 @@
+TITLE: How do I add models to a project | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+The models the project uses, each with its role (baseline, target, working).
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-models-to-a-project.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to add models to a project. Why does it matter? A project's content lives in models: the baseline (how things are), the target (how they should be), and sometimes transitions or scenarios.
+Giving each its role tells EA Explorer what to compare for gaps and where most work happens. In TOGAF terms: Phases B to D: the baseline and target architectures a project works on. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: the project works on the right models, each in its role. Let's do it together.
+First, we open the project, Models.
+Next, we press Select existing models: tick them and give each a role; Add.
+And finally, we pick the primary working model, where most work happens.
+And there it is. The project works on the right models, each in its role. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,420
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,420 --> 00:00:05,490
+needs to add models to a project.
+
+3
+00:00:05,490 --> 00:00:06,680
+Why does it matter?
+
+4
+00:00:06,680 --> 00:00:08,930
+A project's content lives in models:
+
+5
+00:00:08,930 --> 00:00:12,570
+the baseline (how things are), the target (how they should
+
+6
+00:00:12,570 --> 00:00:15,320
+be), and sometimes transitions or scenarios.
+
+7
+00:00:16,320 --> 00:00:19,860
+Giving each its role tells EA Explorer what to compare for
+
+8
+00:00:19,860 --> 00:00:21,880
+gaps and where most work happens.
+
+9
+00:00:21,880 --> 00:00:25,180
+In TOGAF terms: Phases B to D: the baseline and target
+
+10
+00:00:25,180 --> 00:00:27,200
+architectures a project works on.
+
+11
+00:00:27,200 --> 00:00:30,620
+Thabo needs a role on the project (Architect or higher),
+
+12
+00:00:30,620 --> 00:00:32,390
+unless a step says otherwise.
+
+13
+00:00:32,390 --> 00:00:35,320
+The goal: the project works on the right models,
+
+14
+00:00:35,320 --> 00:00:36,360
+each in its role.
+
+15
+00:00:36,360 --> 00:00:37,640
+Let's do it together.
+
+16
+00:00:39,040 --> 00:00:41,370
+First, we open the project, Models.
+
+17
+00:00:44,030 --> 00:00:46,390
+Next, we press Select existing models:
+
+18
+00:00:46,390 --> 00:00:48,620
+tick them and give each a role; Add.
+
+19
+00:00:53,020 --> 00:00:55,700
+And finally, we pick the primary working model,
+
+20
+00:00:55,700 --> 00:00:57,070
+where most work happens.
+
+21
+00:01:01,150 --> 00:01:02,150
+And there it is.
+
+22
+00:01:02,150 --> 00:01:05,650
+The project works on the right models, each in its role.
+
+23
+00:01:05,650 --> 00:01:09,270
+Every field on this screen is explained on this task's own
+
+24
+00:01:09,270 --> 00:01:10,520
+page on the website.
+
+25
+00:01:10,520 --> 00:01:14,140
+EA Explorer: less copying between spreadsheets and slides,
+
+26
+00:01:14,140 --> 00:01:15,830
+and more real architecture.

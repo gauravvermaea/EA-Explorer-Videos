@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,640
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,640 --> 00:00:05,810
+needs to run the data quality wizard.
+
+3
+00:00:05,810 --> 00:00:06,920
+Why does it matter?
+
+4
+00:00:06,920 --> 00:00:10,370
+The wizard takes the quality findings and walks you through
+
+5
+00:00:10,370 --> 00:00:14,000
+them, so improving a model is a guided job rather than a hunt.
+
+6
+00:00:15,000 --> 00:00:17,580
+In TOGAF terms: Supports every ADM phase:
+
+7
+00:00:17,580 --> 00:00:21,300
+the content framework is only useful if its building blocks
+
+8
+00:00:21,300 --> 00:00:22,880
+are complete and correct.
+
+9
+00:00:22,880 --> 00:00:26,410
+Pieter needs a role on the model that may change content
+
+10
+00:00:26,410 --> 00:00:27,800
+(Architect or higher).
+
+11
+00:00:27,800 --> 00:00:31,580
+The goal: missing and wrong values are fixed one entity at a
+
+12
+00:00:31,580 --> 00:00:31,890
+time.
+
+13
+00:00:31,890 --> 00:00:33,220
+Let's do it together.
+
+14
+00:00:34,620 --> 00:00:37,380
+First, we open Model Admin, then Wizards,
+
+15
+00:00:37,380 --> 00:00:38,800
+Improve data quality.
+
+16
+00:00:42,260 --> 00:00:45,960
+Next, we pick the findings to fix; fill in the missing values.
+
+17
+00:00:47,360 --> 00:00:49,190
+And finally, we press Save.
+
+18
+00:00:53,290 --> 00:00:54,170
+And that's it.
+
+19
+00:00:54,170 --> 00:00:57,700
+Missing and wrong values are fixed one entity at a time.
+
+20
+00:00:57,700 --> 00:01:01,360
+Every field on this screen is explained on this task's own
+
+21
+00:01:01,360 --> 00:01:02,620
+page on the website.
+
+22
+00:01:02,620 --> 00:01:05,710
+EA Explorer: open-source enterprise architecture,
+
+23
+00:01:05,710 --> 00:01:06,910
+ready when you are.

@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,380
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,380 --> 00:00:05,290
+needs to set a project's scope.
+
+3
+00:00:05,290 --> 00:00:06,470
+Why does it matter?
+
+4
+00:00:06,470 --> 00:00:10,050
+Scope (breadth, depth, time, and what is out) is the first
+
+5
+00:00:10,050 --> 00:00:13,260
+protection against a project that grows without end.
+
+6
+00:00:14,260 --> 00:00:17,200
+It is agreed in the ADM's Architecture Vision.
+
+7
+00:00:17,200 --> 00:00:20,070
+In TOGAF terms: Phase A, Architecture Vision:
+
+8
+00:00:20,070 --> 00:00:22,110
+scoping the architecture effort.
+
+9
+00:00:22,110 --> 00:00:25,680
+Thabo needs a role on the project (Architect or higher),
+
+10
+00:00:25,680 --> 00:00:27,530
+unless a step says otherwise.
+
+11
+00:00:27,530 --> 00:00:31,360
+The goal: everyone knows what the project covers and what it
+
+12
+00:00:31,360 --> 00:00:31,940
+does not.
+
+13
+00:00:31,940 --> 00:00:33,280
+Let's do it together.
+
+14
+00:00:34,680 --> 00:00:37,280
+First, we open the project, Charter, Scope.
+
+15
+00:00:40,960 --> 00:00:43,410
+Next, describe the breadth, depth and time.
+
+16
+00:00:44,810 --> 00:00:47,510
+And finally, we say what is out of scope; Save.
+
+17
+00:00:51,610 --> 00:00:52,580
+And there it is.
+
+18
+00:00:52,580 --> 00:00:56,240
+Everyone knows what the project covers and what it does not.
+
+19
+00:00:56,240 --> 00:00:59,770
+Every field on this screen is explained on this task's own
+
+20
+00:00:59,770 --> 00:01:00,990
+page on the website.
+
+21
+00:01:00,990 --> 00:01:04,640
+EA Explorer: your whole architecture practice, in one place.
+
+22
+00:01:04,640 --> 00:01:07,200
+Open source, and built for the whole team.

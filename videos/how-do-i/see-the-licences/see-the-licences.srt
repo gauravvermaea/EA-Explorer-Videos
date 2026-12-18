@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,190
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,190 --> 00:00:04,960
+needs to see the licences.
+
+3
+00:00:04,960 --> 00:00:06,260
+Why does it matter?
+
+4
+00:00:06,260 --> 00:00:08,710
+EA Explorer is free and open source,
+
+5
+00:00:08,710 --> 00:00:12,050
+built from other open-source parts: the database,
+
+6
+00:00:12,050 --> 00:00:14,700
+sign-in, reporting, documents, drawing.
+
+7
+00:00:15,700 --> 00:00:19,380
+Legal and procurement teams often need to know each part and
+
+8
+00:00:19,380 --> 00:00:23,120
+its licence before approving a tool; the list gives them that
+
+9
+00:00:23,120 --> 00:00:23,910
+in one place.
+
+10
+00:00:23,910 --> 00:00:26,060
+In TOGAF terms: Outside the method:
+
+11
+00:00:26,060 --> 00:00:29,610
+this keeps the tool that holds the Architecture Repository
+
+12
+00:00:29,610 --> 00:00:30,100
+running.
+
+13
+00:00:30,100 --> 00:00:33,780
+The goal: you see the open-source parts EA Explorer uses and
+
+14
+00:00:33,780 --> 00:00:34,700
+their licences.
+
+15
+00:00:34,700 --> 00:00:35,990
+Let's do it together.
+
+16
+00:00:37,390 --> 00:00:41,300
+First, we open System Admin, then Settings, then Licences.
+
+17
+00:00:43,800 --> 00:00:46,570
+And finally, we read each part and its licence.
+
+18
+00:00:48,170 --> 00:00:49,110
+And we're done.
+
+19
+00:00:49,110 --> 00:00:52,630
+You see the open-source parts EA Explorer uses and their
+
+20
+00:00:52,630 --> 00:00:53,200
+licences.
+
+21
+00:00:53,200 --> 00:00:56,850
+Every field on this screen is explained on this task's own
+
+22
+00:00:56,850 --> 00:00:58,100
+page on the website.
+
+23
+00:00:58,100 --> 00:00:58,860
+EA Explorer.
+
+24
+00:00:58,860 --> 00:01:02,440
+Architecture you can trust, and decisions you can defend.

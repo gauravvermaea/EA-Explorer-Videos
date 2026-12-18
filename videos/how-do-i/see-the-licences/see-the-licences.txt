@@ -1,0 +1,16 @@
+TITLE: How do I see the licences | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+The open-source parts EA Explorer uses and their licences.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-the-licences.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to see the licences. Why does it matter? EA Explorer is free and open source, built from other open-source parts: the database, sign-in, reporting, documents, drawing.
+Legal and procurement teams often need to know each part and its licence before approving a tool; the list gives them that in one place. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. The goal: you see the open-source parts EA Explorer uses and their licences. Let's do it together.
+First, we open System Admin, then Settings, then Licences.
+And finally, we read each part and its licence.
+And we're done. You see the open-source parts EA Explorer uses and their licences. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

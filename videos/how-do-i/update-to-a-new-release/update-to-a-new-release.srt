@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:02,980
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,980 --> 00:00:05,060
+needs to update to a new release.
+
+3
+00:00:05,060 --> 00:00:06,250
+Why does it matter?
+
+4
+00:00:06,250 --> 00:00:08,320
+Updates bring fixes and features.
+
+5
+00:00:09,320 --> 00:00:11,890
+EA Explorer takes a pinned backup first,
+
+6
+00:00:11,890 --> 00:00:14,920
+moves one release at a time, and can roll back,
+
+7
+00:00:14,920 --> 00:00:17,550
+so updating is routine rather than risky.
+
+8
+00:00:17,550 --> 00:00:19,810
+In TOGAF terms: Outside the method:
+
+9
+00:00:19,810 --> 00:00:23,540
+this keeps the tool that holds the Architecture Repository
+
+10
+00:00:23,540 --> 00:00:24,050
+running.
+
+11
+00:00:24,050 --> 00:00:27,010
+Kagiso needs the Super Admin or IT Admin role.
+
+12
+00:00:27,010 --> 00:00:30,480
+The goal: EA Explorer is on the newer release, safely.
+
+13
+00:00:30,480 --> 00:00:31,830
+Let's do it together.
+
+14
+00:00:33,230 --> 00:00:35,880
+First, we open System Admin, then Updates.
+
+15
+00:00:35,880 --> 00:00:39,780
+It shows the version installed and the newer releases offered,
+
+16
+00:00:39,780 --> 00:00:41,040
+each with its notes.
+
+17
+00:00:43,560 --> 00:00:46,120
+Next, we choose the release and Update now,
+
+18
+00:00:46,120 --> 00:00:48,990
+or at a time (a banner tells people beforehand).
+
+19
+00:00:52,900 --> 00:00:56,480
+And finally, EA Explorer takes a pinned full backup first,
+
+20
+00:00:56,480 --> 00:00:58,510
+then moves one release at a time.
+
+21
+00:01:00,110 --> 00:01:01,000
+And that's it.
+
+22
+00:01:01,000 --> 00:01:03,820
+EA Explorer is on the newer release, safely.
+
+23
+00:01:03,820 --> 00:01:07,520
+Every field on this screen is explained on this task's own
+
+24
+00:01:07,520 --> 00:01:08,800
+page on the website.
+
+25
+00:01:08,800 --> 00:01:12,510
+EA Explorer: less copying between spreadsheets and slides,
+
+26
+00:01:12,510 --> 00:01:14,240
+and more real architecture.

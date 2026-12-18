@@ -1,0 +1,17 @@
+TITLE: How do I watch a self-test as it runs | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+The step running now, the counts and each result as it comes.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/watch-a-self-test.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to watch a self-test as it runs. Why does it matter? A full self-test takes a while.
+Watching it shows each step and result as it comes, so after an update or while chasing a fault you see the first failure at once instead of waiting for the report. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: you see a self-test as it runs. Let's do it together.
+First, we open System Admin, then Tools, then Self-test and the run.
+Next, we press Watch: follow each step.
+And finally, we press Stop asks first; it keeps what it found.
+And we're done. You see a self-test as it runs. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,020
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,020 --> 00:00:05,430
+needs to watch a self-test as it runs.
+
+3
+00:00:05,430 --> 00:00:06,640
+Why does it matter?
+
+4
+00:00:06,640 --> 00:00:08,610
+A full self-test takes a while.
+
+5
+00:00:09,610 --> 00:00:12,700
+Watching it shows each step and result as it comes,
+
+6
+00:00:12,700 --> 00:00:16,390
+so after an update or while chasing a fault you see the first
+
+7
+00:00:16,390 --> 00:00:19,410
+failure at once instead of waiting for the report.
+
+8
+00:00:19,410 --> 00:00:21,530
+In TOGAF terms: Outside the method:
+
+9
+00:00:21,530 --> 00:00:25,040
+this keeps the tool that holds the Architecture Repository
+
+10
+00:00:25,040 --> 00:00:25,530
+running.
+
+11
+00:00:25,530 --> 00:00:28,310
+Kagiso needs the Super Admin or IT Admin role.
+
+12
+00:00:28,310 --> 00:00:30,790
+The goal: you see a self-test as it runs.
+
+13
+00:00:30,790 --> 00:00:32,060
+Let's do it together.
+
+14
+00:00:33,460 --> 00:00:36,140
+First, we open System Admin, then Tools,
+
+15
+00:00:36,140 --> 00:00:37,950
+then Self-test and the run.
+
+16
+00:00:40,760 --> 00:00:43,200
+Next, we press Watch: follow each step.
+
+17
+00:00:47,120 --> 00:00:50,710
+And finally, we press Stop asks first; it keeps what it found.
+
+18
+00:00:54,790 --> 00:00:55,720
+And we're done.
+
+19
+00:00:55,720 --> 00:00:57,650
+You see a self-test as it runs.
+
+20
+00:00:57,650 --> 00:01:01,250
+Every field on this screen is explained on this task's own
+
+21
+00:01:01,250 --> 00:01:02,500
+page on the website.
+
+22
+00:01:02,500 --> 00:01:03,240
+EA Explorer.
+
+23
+00:01:03,240 --> 00:01:06,780
+Architecture you can trust, and decisions you can defend.

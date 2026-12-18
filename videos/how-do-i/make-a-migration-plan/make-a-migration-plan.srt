@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,590
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,590 --> 00:00:05,640
+needs to make a migration plan.
+
+3
+00:00:05,640 --> 00:00:06,910
+Why does it matter?
+
+4
+00:00:06,910 --> 00:00:09,230
+A migration plan, from ADM phase F,
+
+5
+00:00:09,230 --> 00:00:13,080
+orders the work packages into waves and transition states,
+
+6
+00:00:13,080 --> 00:00:17,060
+so change happens in a sequence the organisation can absorb.
+
+7
+00:00:18,060 --> 00:00:20,900
+In TOGAF terms: Phase F, Migration Planning:
+
+8
+00:00:20,900 --> 00:00:23,350
+the implementation and migration plan.
+
+9
+00:00:23,350 --> 00:00:26,970
+Thabo needs a role on the project (Architect or higher),
+
+10
+00:00:26,970 --> 00:00:28,840
+unless a step says otherwise.
+
+11
+00:00:28,840 --> 00:00:32,580
+The goal: the route from today to the target is planned in
+
+12
+00:00:32,580 --> 00:00:32,970
+waves.
+
+13
+00:00:32,970 --> 00:00:34,320
+Let's do it together.
+
+14
+00:00:35,720 --> 00:00:39,010
+First, we open the project's deliverables and choose the
+
+15
+00:00:39,010 --> 00:00:39,890
+migration plan.
+
+16
+00:00:41,290 --> 00:00:45,140
+Next, we pick the gap analysis; order the work packages into
+
+17
+00:00:45,140 --> 00:00:45,530
+waves.
+
+18
+00:00:46,930 --> 00:00:50,260
+And finally, we press Save; it is the plan's evidence.
+
+19
+00:00:54,370 --> 00:00:54,670
+Done!
+
+20
+00:00:54,670 --> 00:00:57,980
+The route from today to the target is planned in waves.
+
+21
+00:00:57,980 --> 00:01:01,470
+Every field on this screen is explained on this task's own
+
+22
+00:01:01,470 --> 00:01:02,670
+page on the website.
+
+23
+00:01:02,670 --> 00:01:06,160
+That's EA Explorer: from the first question to the board's
+
+24
+00:01:06,160 --> 00:01:07,790
+decision, all in one place.

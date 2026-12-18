@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:03,220
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,220 --> 00:00:05,080
+needs to see the databases.
+
+3
+00:00:05,080 --> 00:00:06,390
+Why does it matter?
+
+4
+00:00:06,390 --> 00:00:09,700
+EA Explorer keeps its data in several databases.
+
+5
+00:00:10,700 --> 00:00:14,270
+Seeing them is the first stop when something is slow or
+
+6
+00:00:14,270 --> 00:00:14,790
+failing.
+
+7
+00:00:14,790 --> 00:00:17,060
+In TOGAF terms: Outside the method:
+
+8
+00:00:17,060 --> 00:00:20,820
+this keeps the tool that holds the Architecture Repository
+
+9
+00:00:20,820 --> 00:00:21,340
+running.
+
+10
+00:00:21,340 --> 00:00:24,320
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:24,320 --> 00:00:26,400
+The goal: you see each database,
+
+12
+00:00:26,400 --> 00:00:28,470
+its size and whether it answers.
+
+13
+00:00:28,470 --> 00:00:29,830
+Let's do it together.
+
+14
+00:00:31,230 --> 00:00:35,120
+First, we open System Admin, then Running, then Databases.
+
+15
+00:00:37,880 --> 00:00:40,980
+And finally, we read each database's state and size.
+
+16
+00:00:42,580 --> 00:00:43,810
+That's all it takes.
+
+17
+00:00:43,810 --> 00:00:47,200
+You see each database, its size and whether it answers.
+
+18
+00:00:47,200 --> 00:00:50,780
+Every field on this screen is explained on this task's own
+
+19
+00:00:50,780 --> 00:00:52,010
+page on the website.
+
+20
+00:00:52,010 --> 00:00:52,750
+EA Explorer.
+
+21
+00:00:52,750 --> 00:00:56,270
+Architecture you can trust, and decisions you can defend.

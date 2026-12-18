@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:02,940
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,940 --> 00:00:04,910
+needs to use the standard look.
+
+3
+00:00:04,910 --> 00:00:06,110
+Why does it matter?
+
+4
+00:00:06,110 --> 00:00:09,590
+Organisations brand EA Explorer with their own colours,
+
+5
+00:00:09,590 --> 00:00:13,390
+and some themes are hard to read for some people or screens.
+
+6
+00:00:14,390 --> 00:00:16,700
+The standard look is always available,
+
+7
+00:00:16,700 --> 00:00:20,480
+for you alone on this browser, so nobody is stuck with colours
+
+8
+00:00:20,480 --> 00:00:22,060
+that do not work for them.
+
+9
+00:00:22,060 --> 00:00:24,490
+In TOGAF terms: General use of the tool,
+
+10
+00:00:24,490 --> 00:00:27,480
+across every part of the Architecture Repository.
+
+11
+00:00:27,480 --> 00:00:30,340
+The goal: the screens are easy to read for you.
+
+12
+00:00:30,340 --> 00:00:31,620
+Let's do it together.
+
+13
+00:00:33,020 --> 00:00:35,460
+First, we open Home, then Standard look.
+
+14
+00:00:39,420 --> 00:00:42,290
+And finally, the standard colours are used for you,
+
+15
+00:00:42,290 --> 00:00:43,190
+on this browser.
+
+16
+00:00:44,790 --> 00:00:46,000
+That's all it takes.
+
+17
+00:00:46,000 --> 00:00:48,240
+The screens are easy to read for you.
+
+18
+00:00:48,240 --> 00:00:51,750
+Every field on this screen is explained on this task's own
+
+19
+00:00:51,750 --> 00:00:52,960
+page on the website.
+
+20
+00:00:52,960 --> 00:00:56,600
+EA Explorer: your whole architecture practice, in one place.
+
+21
+00:00:56,600 --> 00:00:59,140
+Open source, and built for the whole team.

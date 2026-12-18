@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,820
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,820 --> 00:00:06,040
+needs to add an attribute to a type.
+
+3
+00:00:06,040 --> 00:00:07,220
+Why does it matter?
+
+4
+00:00:07,220 --> 00:00:10,380
+Attributes are the fields of an entity type: owner,
+
+5
+00:00:10,380 --> 00:00:11,800
+cost, lifecycle status.
+
+6
+00:00:12,800 --> 00:00:16,170
+Adding one changes what everyone can record about that type,
+
+7
+00:00:16,170 --> 00:00:18,870
+so it goes through a metamodel draft and review.
+
+8
+00:00:18,870 --> 00:00:22,190
+Choose attributes that answer real questions; each one asks
+
+9
+00:00:22,190 --> 00:00:23,200
+people for effort.
+
+10
+00:00:23,200 --> 00:00:26,570
+In TOGAF terms: The content framework and content metamodel:
+
+11
+00:00:26,570 --> 00:00:29,890
+what building blocks and relationships the architecture may
+
+12
+00:00:29,890 --> 00:00:30,170
+hold.
+
+13
+00:00:30,170 --> 00:00:32,810
+Pieter needs the Model Admin role on the model.
+
+14
+00:00:32,810 --> 00:00:35,960
+The goal: a type can hold one more piece of information.
+
+15
+00:00:35,960 --> 00:00:37,140
+Let's do it together.
+
+16
+00:00:38,540 --> 00:00:42,230
+First, we open the model, Metamodel, then Types, and the type.
+
+17
+00:00:44,980 --> 00:00:49,120
+Next, we press New attribute: name, kind, required or not,
+
+18
+00:00:49,120 --> 00:00:50,480
+its list of values.
+
+19
+00:00:54,390 --> 00:00:56,240
+And finally, we press Save.
+
+20
+00:01:00,350 --> 00:01:01,280
+And we're done.
+
+21
+00:01:01,280 --> 00:01:04,120
+A type can hold one more piece of information.
+
+22
+00:01:04,120 --> 00:01:07,710
+Every field on this screen is explained on this task's own
+
+23
+00:01:07,710 --> 00:01:08,940
+page on the website.
+
+24
+00:01:08,940 --> 00:01:11,970
+EA Explorer: open-source enterprise architecture,
+
+25
+00:01:11,970 --> 00:01:13,150
+ready when you are.

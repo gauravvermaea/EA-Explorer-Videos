@@ -1,0 +1,17 @@
+TITLE: How do I add an attribute to a type | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Metamodels
+
+DESCRIPTION:
+A field on an entity type: text, number, date, list, link.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-an-attribute.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to add an attribute to a type. Why does it matter? Attributes are the fields of an entity type: owner, cost, lifecycle status.
+Adding one changes what everyone can record about that type, so it goes through a metamodel draft and review. Choose attributes that answer real questions; each one asks people for effort. In TOGAF terms: The content framework and content metamodel: what building blocks and relationships the architecture may hold. Pieter needs the Model Admin role on the model. The goal: a type can hold one more piece of information. Let's do it together.
+First, we open the model, Metamodel, then Types, and the type.
+Next, we press New attribute: name, kind, required or not, its list of values.
+And finally, we press Save.
+And we're done. A type can hold one more piece of information. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

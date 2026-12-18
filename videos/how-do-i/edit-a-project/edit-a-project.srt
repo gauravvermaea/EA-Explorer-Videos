@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,410
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,410 --> 00:00:05,600
+needs to change a project's set-up.
+
+3
+00:00:05,600 --> 00:00:06,790
+Why does it matter?
+
+4
+00:00:06,790 --> 00:00:09,790
+Projects change as they learn: a model is added,
+
+5
+00:00:09,790 --> 00:00:11,970
+the scope narrows, new people join.
+
+6
+00:00:12,970 --> 00:00:16,860
+Editing runs the set-up wizard again on the project as it is,
+
+7
+00:00:16,860 --> 00:00:18,640
+so its structure stays true.
+
+8
+00:00:18,640 --> 00:00:21,380
+In TOGAF terms: The ADM itself: the phases,
+
+9
+00:00:21,380 --> 00:00:25,270
+steps, deliverables and sign-offs of an architecture project.
+
+10
+00:00:25,270 --> 00:00:28,650
+Thabo needs the Project Admin or Lead Architect role.
+
+11
+00:00:28,650 --> 00:00:32,280
+The goal: a project's set-up matches what the project has
+
+12
+00:00:32,280 --> 00:00:32,720
+become.
+
+13
+00:00:32,720 --> 00:00:34,060
+Let's do it together.
+
+14
+00:00:35,460 --> 00:00:37,750
+First, we open the project, ✎ Edit.
+
+15
+00:00:41,660 --> 00:00:43,800
+Next, we go to the step to change.
+
+16
+00:00:45,200 --> 00:00:47,500
+And finally, we press Review; finish.
+
+17
+00:00:49,100 --> 00:00:50,010
+And we're done.
+
+18
+00:00:50,010 --> 00:00:53,350
+A project's set-up matches what the project has become.
+
+19
+00:00:53,350 --> 00:00:56,860
+Every field on this screen is explained on this task's own
+
+20
+00:00:56,860 --> 00:00:58,080
+page on the website.
+
+21
+00:00:58,080 --> 00:01:01,720
+EA Explorer: your whole architecture practice, in one place.
+
+22
+00:01:01,720 --> 00:01:04,260
+Open source, and built for the whole team.

@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:02,840
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,840 --> 00:00:04,710
+needs to answer a key question.
+
+3
+00:00:04,710 --> 00:00:05,860
+Why does it matter?
+
+4
+00:00:05,860 --> 00:00:09,000
+Answering a key question with views, not just words,
+
+5
+00:00:09,000 --> 00:00:11,900
+gives the stakeholder evidence they can explore.
+
+6
+00:00:12,900 --> 00:00:15,670
+Marking it answered sends it to them to accept,
+
+7
+00:00:15,670 --> 00:00:19,090
+which is how the project shows it served the people it was
+
+8
+00:00:19,090 --> 00:00:19,330
+for.
+
+9
+00:00:19,330 --> 00:00:22,220
+In TOGAF terms: Phases B to D: views that address
+
+10
+00:00:22,220 --> 00:00:23,570
+stakeholders' concerns.
+
+11
+00:00:23,570 --> 00:00:26,820
+Ravi needs a role on the project (Architect or higher).
+
+12
+00:00:26,820 --> 00:00:30,470
+The goal: a stakeholder's question has an answer and the views
+
+13
+00:00:30,470 --> 00:00:31,060
+behind it.
+
+14
+00:00:31,060 --> 00:00:32,300
+Let's do it together.
+
+15
+00:00:33,700 --> 00:00:37,270
+First, we open the project, Key questions, and the question.
+
+16
+00:00:39,960 --> 00:00:43,120
+Next, we link the views that answer it; write the answer.
+
+17
+00:00:44,520 --> 00:00:46,680
+And finally, we press Mark answered:
+
+18
+00:00:46,680 --> 00:00:48,900
+it goes to the stakeholder to accept.
+
+19
+00:00:53,050 --> 00:00:53,370
+Done!
+
+20
+00:00:53,370 --> 00:00:57,100
+A stakeholder's question has an answer and the views behind
+
+21
+00:00:57,100 --> 00:00:57,290
+it.
+
+22
+00:00:57,290 --> 00:01:00,970
+Every field on this screen is explained on this task's own
+
+23
+00:01:00,970 --> 00:01:02,230
+page on the website.
+
+24
+00:01:02,230 --> 00:01:05,340
+EA Explorer: open-source enterprise architecture,
+
+25
+00:01:05,340 --> 00:01:06,540
+ready when you are.

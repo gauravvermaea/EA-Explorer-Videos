@@ -1,0 +1,17 @@
+TITLE: How do I answer a key question | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Link the views that answer it, write the answer, mark it answered.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/answer-a-key-question.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to answer a key question. Why does it matter? Answering a key question with views, not just words, gives the stakeholder evidence they can explore.
+Marking it answered sends it to them to accept, which is how the project shows it served the people it was for. In TOGAF terms: Phases B to D: views that address stakeholders' concerns. Ravi needs a role on the project (Architect or higher). The goal: a stakeholder's question has an answer and the views behind it. Let's do it together.
+First, we open the project, Key questions, and the question.
+Next, we link the views that answer it; write the answer.
+And finally, we press Mark answered: it goes to the stakeholder to accept.
+Done! A stakeholder's question has an answer and the views behind it. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

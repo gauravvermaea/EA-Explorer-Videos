@@ -1,0 +1,17 @@
+TITLE: How do I follow a project through the ADM phases | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Each phase, its steps, deliverables and where they stand.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/follow-the-adm-phases.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to follow a project through the ADM phases. Why does it matter? The ADM gives a project its shape: each phase has its steps and deliverables.
+Following the phases shows what is done, what is in progress and what is next, so the project neither skips nor repeats work. In TOGAF terms: The ADM: phases Preliminary and A to H, with Requirements Management at the centre. The goal: you know where the project is in the ADM and what comes next. Let's do it together.
+First, we open the project, Plan, then Phases.
+Next, we pick a phase: its steps and deliverables.
+And finally, we open a step to work on it.
+And we're done. You know where the project is in the ADM and what comes next. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,020
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,020 --> 00:00:06,220
+needs to follow a project through the ADM phases.
+
+3
+00:00:06,220 --> 00:00:07,460
+Why does it matter?
+
+4
+00:00:07,460 --> 00:00:09,690
+The ADM gives a project its shape:
+
+5
+00:00:09,690 --> 00:00:12,430
+each phase has its steps and deliverables.
+
+6
+00:00:13,430 --> 00:00:15,910
+Following the phases shows what is done,
+
+7
+00:00:15,910 --> 00:00:18,210
+what is in progress and what is next,
+
+8
+00:00:18,210 --> 00:00:21,060
+so the project neither skips nor repeats work.
+
+9
+00:00:21,060 --> 00:00:24,470
+In TOGAF terms: The ADM: phases Preliminary and A to H,
+
+10
+00:00:24,470 --> 00:00:27,140
+with Requirements Management at the centre.
+
+11
+00:00:27,140 --> 00:00:30,800
+The goal: you know where the project is in the ADM and what
+
+12
+00:00:30,800 --> 00:00:31,490
+comes next.
+
+13
+00:00:31,490 --> 00:00:32,790
+Let's do it together.
+
+14
+00:00:34,190 --> 00:00:37,240
+First, we open the project, Plan, then Phases.
+
+15
+00:00:40,000 --> 00:00:43,040
+Next, we pick a phase: its steps and deliverables.
+
+16
+00:00:44,440 --> 00:00:46,970
+And finally, we open a step to work on it.
+
+17
+00:00:48,570 --> 00:00:49,500
+And we're done.
+
+18
+00:00:49,500 --> 00:00:53,280
+You know where the project is in the ADM and what comes next.
+
+19
+00:00:53,280 --> 00:00:56,880
+Every field on this screen is explained on this task's own
+
+20
+00:00:56,880 --> 00:00:58,120
+page on the website.
+
+21
+00:00:58,120 --> 00:01:01,710
+EA Explorer: less copying between spreadsheets and slides,
+
+22
+00:01:01,710 --> 00:01:03,380
+and more real architecture.

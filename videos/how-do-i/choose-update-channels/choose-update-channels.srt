@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:02,970
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,970 --> 00:00:05,530
+needs to choose where releases come from.
+
+3
+00:00:05,530 --> 00:00:06,720
+Why does it matter?
+
+4
+00:00:06,720 --> 00:00:10,090
+Releases come from a git repository and are offered by
+
+5
+00:00:10,090 --> 00:00:13,590
+channel: production, and optionally earlier channels for
+
+6
+00:00:13,590 --> 00:00:14,090
+testing.
+
+7
+00:00:15,090 --> 00:00:17,740
+Choosing them decides what System Admin,
+
+8
+00:00:17,740 --> 00:00:20,250
+then Updates offers this installation.
+
+9
+00:00:20,250 --> 00:00:22,570
+In TOGAF terms: Outside the method:
+
+10
+00:00:22,570 --> 00:00:26,410
+this keeps the tool that holds the Architecture Repository
+
+11
+00:00:26,410 --> 00:00:26,930
+running.
+
+12
+00:00:26,930 --> 00:00:29,980
+Kagiso needs the Super Admin or IT Admin role.
+
+13
+00:00:29,980 --> 00:00:33,350
+The goal: EA Explorer offers the releases you want,
+
+14
+00:00:33,350 --> 00:00:34,680
+from where you want.
+
+15
+00:00:34,680 --> 00:00:36,070
+Let's do it together.
+
+16
+00:00:37,470 --> 00:00:40,380
+First, we open System Admin, then Updates,
+
+17
+00:00:40,380 --> 00:00:42,050
+Repository and channels.
+
+18
+00:00:45,830 --> 00:00:50,220
+Next, we paste the public git link (https); tick the channels.
+
+19
+00:00:51,620 --> 00:00:53,450
+And finally, we press Save.
+
+20
+00:00:57,550 --> 00:00:58,470
+And we're done.
+
+21
+00:00:58,470 --> 00:01:02,270
+EA Explorer offers the releases you want, from where you want.
+
+22
+00:01:02,270 --> 00:01:05,830
+Every field on this screen is explained on this task's own
+
+23
+00:01:05,830 --> 00:01:07,050
+page on the website.
+
+24
+00:01:07,050 --> 00:01:10,730
+EA Explorer: your whole architecture practice, in one place.
+
+25
+00:01:10,730 --> 00:01:13,310
+Open source, and built for the whole team.

@@ -1,0 +1,17 @@
+TITLE: How do I choose where releases come from | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+The git repository and which channels are offered.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/choose-update-channels.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to choose where releases come from. Why does it matter? Releases come from a git repository and are offered by channel: production, and optionally earlier channels for testing.
+Choosing them decides what System Admin, then Updates offers this installation. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: EA Explorer offers the releases you want, from where you want. Let's do it together.
+First, we open System Admin, then Updates, Repository and channels.
+Next, we paste the public git link (https); tick the channels.
+And finally, we press Save.
+And we're done. EA Explorer offers the releases you want, from where you want. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

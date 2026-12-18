@@ -1,0 +1,131 @@
+1
+00:00:00,600 --> 00:00:03,190
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,190 --> 00:00:05,560
+needs to read a model in Power BI.
+
+3
+00:00:05,560 --> 00:00:06,890
+Why does it matter?
+
+4
+00:00:06,890 --> 00:00:09,410
+Every model publishes an OData feed:
+
+5
+00:00:09,410 --> 00:00:13,320
+its entity types as tables that Power BI reads directly.
+
+6
+00:00:14,320 --> 00:00:17,270
+You build the report you need (spend by capability,
+
+7
+00:00:17,270 --> 00:00:20,510
+applications by lifecycle, owners missing) on live data,
+
+8
+00:00:20,510 --> 00:00:23,860
+and refreshing it brings in what has been committed since,
+
+9
+00:00:23,860 --> 00:00:25,300
+with no export to repeat.
+
+10
+00:00:25,300 --> 00:00:28,020
+In TOGAF terms: Communicating the architecture:
+
+11
+00:00:28,020 --> 00:00:30,910
+views and data for stakeholders and other systems.
+
+12
+00:00:30,910 --> 00:00:32,880
+Before starting: power BI Desktop,
+
+13
+00:00:32,880 --> 00:00:34,550
+and read access to the model.
+
+14
+00:00:34,550 --> 00:00:37,500
+The goal: a Power BI report reads the model's live,
+
+15
+00:00:37,500 --> 00:00:38,370
+committed data.
+
+16
+00:00:38,370 --> 00:00:39,580
+Let's do it together.
+
+17
+00:00:40,980 --> 00:00:45,330
+First, we open the model, Reports, then OData,
+
+18
+00:00:45,330 --> 00:00:51,000
+and copy the address (it ends in /api/v1/odata/models/<model
+
+19
+00:00:51,000 --> 00:00:51,570
+id>/).
+
+20
+00:00:54,380 --> 00:00:58,160
+Next, in Power BI Desktop: Get data, then OData feed,
+
+21
+00:00:58,160 --> 00:00:59,730
+and paste the address.
+
+22
+00:01:01,210 --> 00:01:04,240
+Then, we choose Basic: your user name and password,
+
+23
+00:01:04,240 --> 00:01:06,910
+or the user name and a token as the password.
+
+24
+00:01:10,800 --> 00:01:12,740
+Now, we tick the tables you need,
+
+25
+00:01:12,740 --> 00:01:15,680
+then Load (or Transform data to shape them first).
+
+26
+00:01:22,950 --> 00:01:26,080
+And finally, relate the tables on their ids,
+
+27
+00:01:26,080 --> 00:01:30,490
+for example Relationships.SourceId to ApplicationComponent.Id.
+
+28
+00:01:32,090 --> 00:01:33,370
+That's all it takes.
+
+29
+00:01:33,370 --> 00:01:37,010
+A Power BI report reads the model's live, committed data.
+
+30
+00:01:37,010 --> 00:01:40,710
+Every field on this screen is explained on this task's own
+
+31
+00:01:40,710 --> 00:01:41,990
+page on the website.
+
+32
+00:01:41,990 --> 00:01:45,700
+EA Explorer: less copying between spreadsheets and slides,
+
+33
+00:01:45,700 --> 00:01:47,420
+and more real architecture.

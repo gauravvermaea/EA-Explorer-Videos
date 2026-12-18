@@ -1,0 +1,17 @@
+TITLE: How do I set the application settings | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Organisation name, formats, defaults for everyone.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/set-application-settings.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to set the application settings. Why does it matter? Application settings decide what everyone sees: the organisation's name, its currency, time zone, and date and number formats.
+Getting them right early matters, because costs, dates and reports across every model use them. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: EA Explorer speaks your organisation's language. Let's do it together.
+First, we open System Admin, then Settings, then Application settings.
+Next, we change what you need.
+And finally, we press Save.
+That's all it takes. EA Explorer speaks your organisation's language. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

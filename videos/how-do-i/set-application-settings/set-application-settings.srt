@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,030
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,030 --> 00:00:05,460
+needs to set the application settings.
+
+3
+00:00:05,460 --> 00:00:06,680
+Why does it matter?
+
+4
+00:00:06,680 --> 00:00:09,690
+Application settings decide what everyone sees:
+
+5
+00:00:09,690 --> 00:00:12,820
+the organisation's name, its currency, time zone,
+
+6
+00:00:12,820 --> 00:00:14,610
+and date and number formats.
+
+7
+00:00:15,610 --> 00:00:18,700
+Getting them right early matters, because costs,
+
+8
+00:00:18,700 --> 00:00:21,650
+dates and reports across every model use them.
+
+9
+00:00:21,650 --> 00:00:23,900
+In TOGAF terms: Outside the method:
+
+10
+00:00:23,900 --> 00:00:27,630
+this keeps the tool that holds the Architecture Repository
+
+11
+00:00:27,630 --> 00:00:28,140
+running.
+
+12
+00:00:28,140 --> 00:00:31,100
+Kagiso needs the Super Admin or IT Admin role.
+
+13
+00:00:31,100 --> 00:00:34,830
+The goal: EA Explorer speaks your organisation's language.
+
+14
+00:00:34,830 --> 00:00:36,180
+Let's do it together.
+
+15
+00:00:37,580 --> 00:00:40,370
+First, we open System Admin, then Settings,
+
+16
+00:00:40,370 --> 00:00:42,060
+then Application settings.
+
+17
+00:00:44,980 --> 00:00:46,850
+Next, we change what you need.
+
+18
+00:00:48,250 --> 00:00:50,090
+And finally, we press Save.
+
+19
+00:00:51,700 --> 00:00:52,960
+That's all it takes.
+
+20
+00:00:52,960 --> 00:00:55,980
+EA Explorer speaks your organisation's language.
+
+21
+00:00:55,980 --> 00:00:59,630
+Every field on this screen is explained on this task's own
+
+22
+00:00:59,630 --> 00:01:00,890
+page on the website.
+
+23
+00:01:00,890 --> 00:01:03,970
+EA Explorer: open-source enterprise architecture,
+
+24
+00:01:03,970 --> 00:01:05,170
+ready when you are.

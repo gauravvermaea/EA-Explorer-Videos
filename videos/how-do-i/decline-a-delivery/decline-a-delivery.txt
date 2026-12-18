@@ -1,0 +1,17 @@
+TITLE: How do I decline a delivery | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Bringing data in
+
+DESCRIPTION:
+Send a delivery back so nothing of it loads.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/decline-a-delivery.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to decline a delivery. Why does it matter? Declining is the safety valve of automated data: when a delivery is wrong, nothing of it reaches the model, and the reason goes back so the sending system can fix it and send again.
+In TOGAF terms: Supports the content of phases B, C and D (baseline architectures), keeping the Architecture Landscape current from the systems that already know it. Pieter needs Committer, Model Sub Admin or Model Admin on the model. The goal: a wrong delivery is sent back and nothing of it loads. Let's do it together.
+First, we open the delivery.
+Next, we press Decline: give the reason (the source sends a corrected file).
+And finally, we confirm.
+And there it is. A wrong delivery is sent back and nothing of it loads. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

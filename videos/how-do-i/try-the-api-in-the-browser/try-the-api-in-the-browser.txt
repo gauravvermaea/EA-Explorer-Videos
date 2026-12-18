@@ -1,0 +1,17 @@
+TITLE: How do I try the API in the browser | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Access for systems
+
+DESCRIPTION:
+Every API call described, to try with your own sign-in.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/try-the-api-in-the-browser.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Daniel, a developer in Protea's integration team, needs to try the API in the browser. Why does it matter? The API page describes every call, what it takes and what it returns, and lets you try it with your own sign-in.
+It is the quickest way to get an integration right. In TOGAF terms: Outside the method: this keeps the repository connected to the systems that feed it, so the Architecture Repository stays current. The goal: you see and try every API call before writing a script. Let's do it together.
+First, we open https://<your EA Explorer address>/api/docs (or, as a Super Admin, System Admin, then Self-test, API harness).
+Next, we pick a call; fill in its values.
+And finally, we press Try it; copy the call for your script.
+And we're done. You see and try every API call before writing a script. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,690
+Daniel, a developer in Protea's integration team,
+
+2
+00:00:03,690 --> 00:00:05,960
+needs to try the API in the browser.
+
+3
+00:00:05,960 --> 00:00:07,160
+Why does it matter?
+
+4
+00:00:07,160 --> 00:00:09,300
+The API page describes every call,
+
+5
+00:00:09,300 --> 00:00:11,440
+what it takes and what it returns,
+
+6
+00:00:11,440 --> 00:00:14,090
+and lets you try it with your own sign-in.
+
+7
+00:00:15,090 --> 00:00:18,340
+It is the quickest way to get an integration right.
+
+8
+00:00:18,340 --> 00:00:20,560
+In TOGAF terms: Outside the method:
+
+9
+00:00:20,560 --> 00:00:24,380
+this keeps the repository connected to the systems that feed
+
+10
+00:00:24,380 --> 00:00:27,500
+it, so the Architecture Repository stays current.
+
+11
+00:00:27,500 --> 00:00:31,130
+The goal: you see and try every API call before writing a
+
+12
+00:00:31,130 --> 00:00:31,580
+script.
+
+13
+00:00:31,580 --> 00:00:32,910
+Let's do it together.
+
+14
+00:00:34,310 --> 00:00:39,790
+First, we open https://<your EA Explorer address>/api/docs
+
+15
+00:00:39,790 --> 00:00:44,700
+(or, as a Super Admin, System Admin, then Self-test,
+
+16
+00:00:44,700 --> 00:00:45,930
+API harness).
+
+17
+00:00:53,380 --> 00:00:55,900
+Next, we pick a call; fill in its values.
+
+18
+00:00:57,300 --> 00:01:00,810
+And finally, we press Try it; copy the call for your script.
+
+19
+00:01:04,700 --> 00:01:05,660
+And we're done.
+
+20
+00:01:05,660 --> 00:01:09,170
+You see and try every API call before writing a script.
+
+21
+00:01:09,170 --> 00:01:12,870
+Every field on this screen is explained on this task's own
+
+22
+00:01:12,870 --> 00:01:14,140
+page on the website.
+
+23
+00:01:14,140 --> 00:01:17,270
+EA Explorer: open-source enterprise architecture,
+
+24
+00:01:17,270 --> 00:01:18,480
+ready when you are.

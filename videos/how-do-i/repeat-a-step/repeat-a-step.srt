@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,400
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,400 --> 00:00:05,330
+needs to repeat a project step.
+
+3
+00:00:05,330 --> 00:00:06,510
+Why does it matter?
+
+4
+00:00:06,510 --> 00:00:10,310
+Architecture work is iterative: a step may need another round
+
+5
+00:00:10,310 --> 00:00:11,680
+after new information.
+
+6
+00:00:12,680 --> 00:00:15,740
+Repeating it keeps the history of the first round,
+
+7
+00:00:15,740 --> 00:00:18,130
+so the record shows how thinking moved.
+
+8
+00:00:18,130 --> 00:00:20,650
+In TOGAF terms: Iteration within the ADM:
+
+9
+00:00:20,650 --> 00:00:23,530
+a phase or step revisited with new information.
+
+10
+00:00:23,530 --> 00:00:26,960
+Thabo needs a role on the project (Architect or higher),
+
+11
+00:00:26,960 --> 00:00:28,740
+unless a step says otherwise.
+
+12
+00:00:28,740 --> 00:00:32,410
+The goal: a project step runs again, its earlier round kept.
+
+13
+00:00:32,410 --> 00:00:33,700
+Let's do it together.
+
+14
+00:00:35,100 --> 00:00:37,820
+First, we open the project, Steps, and the step.
+
+15
+00:00:45,150 --> 00:00:47,550
+Next, we press Do again: say why.
+
+16
+00:00:51,490 --> 00:00:55,030
+And finally, the step is opened again; its earlier round is
+
+17
+00:00:55,030 --> 00:00:55,330
+kept.
+
+18
+00:00:56,930 --> 00:00:57,950
+And there it is.
+
+19
+00:00:57,950 --> 00:01:01,160
+A project step runs again, its earlier round kept.
+
+20
+00:01:01,160 --> 00:01:04,870
+Every field on this screen is explained on this task's own
+
+21
+00:01:04,870 --> 00:01:06,150
+page on the website.
+
+22
+00:01:06,150 --> 00:01:09,290
+EA Explorer: open-source enterprise architecture,
+
+23
+00:01:09,290 --> 00:01:10,510
+ready when you are.

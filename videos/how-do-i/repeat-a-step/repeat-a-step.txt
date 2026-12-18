@@ -1,0 +1,17 @@
+TITLE: How do I repeat a project step | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Open a step again for a new round, keeping its history.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/repeat-a-step.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to repeat a project step. Why does it matter? Architecture work is iterative: a step may need another round after new information.
+Repeating it keeps the history of the first round, so the record shows how thinking moved. In TOGAF terms: Iteration within the ADM: a phase or step revisited with new information. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: a project step runs again, its earlier round kept. Let's do it together.
+First, we open the project, Steps, and the step.
+Next, we press Do again: say why.
+And finally, the step is opened again; its earlier round is kept.
+And there it is. A project step runs again, its earlier round kept. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

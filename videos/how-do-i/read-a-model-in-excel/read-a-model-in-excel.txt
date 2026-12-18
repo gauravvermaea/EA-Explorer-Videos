@@ -1,0 +1,19 @@
+TITLE: How do I read a model in Excel | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Taking data out
+
+DESCRIPTION:
+The model's tables in Excel through its OData feed, refreshed when you choose, with your own rights.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/read-a-model-in-excel.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to read a model in Excel. Why does it matter? Every model publishes an OData feed: its entity types as tables that Excel reads directly.
+You get the list you need (applications by owner, servers by lifecycle) as a live table, and Refresh All brings in what has been committed since, with no export to repeat. In TOGAF terms: Communicating the architecture: views and data for stakeholders and other systems. Before starting: excel for Windows (Microsoft 365, or 2016 and later), and read access to the model. The goal: an Excel workbook reads the model's live, committed data. Let's do it together.
+First, we open the model, Reports, then OData, and copy the address (it ends in /api/v1/odata/models/<model id>/).
+Next, in Excel: Data, then Get Data, then From Other Sources, then From OData Feed, and paste the address.
+Then, we choose Basic: your user name and password, or the user name and a token as the password.
+Now, we tick the tables you need, then Load: each becomes a table on its own sheet.
+And finally, we use Data, then Refresh All whenever you want what has been committed since.
+And we're done. An Excel workbook reads the model's live, committed data. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

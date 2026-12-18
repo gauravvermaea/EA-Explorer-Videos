@@ -1,0 +1,135 @@
+1
+00:00:00,600 --> 00:00:03,120
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,120 --> 00:00:05,230
+needs to read a model in Excel.
+
+3
+00:00:05,230 --> 00:00:06,530
+Why does it matter?
+
+4
+00:00:06,530 --> 00:00:08,980
+Every model publishes an OData feed:
+
+5
+00:00:08,980 --> 00:00:12,590
+its entity types as tables that Excel reads directly.
+
+6
+00:00:13,590 --> 00:00:16,920
+You get the list you need (applications by owner,
+
+7
+00:00:16,920 --> 00:00:19,510
+servers by lifecycle) as a live table,
+
+8
+00:00:19,510 --> 00:00:23,310
+and Refresh All brings in what has been committed since,
+
+9
+00:00:23,310 --> 00:00:25,010
+with no export to repeat.
+
+10
+00:00:25,010 --> 00:00:28,210
+In TOGAF terms: Communicating the architecture:
+
+11
+00:00:28,210 --> 00:00:31,610
+views and data for stakeholders and other systems.
+
+12
+00:00:31,610 --> 00:00:35,010
+Before starting: excel for Windows (Microsoft 365,
+
+13
+00:00:35,010 --> 00:00:38,340
+or 2016 and later), and read access to the model.
+
+14
+00:00:38,340 --> 00:00:41,810
+The goal: an Excel workbook reads the model's live,
+
+15
+00:00:41,810 --> 00:00:42,830
+committed data.
+
+16
+00:00:42,830 --> 00:00:44,250
+Let's do it together.
+
+17
+00:00:45,650 --> 00:00:50,000
+First, we open the model, Reports, then OData,
+
+18
+00:00:50,000 --> 00:00:55,680
+and copy the address (it ends in /api/v1/odata/models/<model
+
+19
+00:00:55,680 --> 00:00:56,250
+id>/).
+
+20
+00:01:00,330 --> 00:01:02,670
+Next, in Excel: Data, then Get Data,
+
+21
+00:01:02,670 --> 00:01:05,670
+then From Other Sources, then From OData Feed,
+
+22
+00:01:05,670 --> 00:01:07,100
+and paste the address.
+
+23
+00:01:11,020 --> 00:01:14,050
+Then, we choose Basic: your user name and password,
+
+24
+00:01:14,050 --> 00:01:16,720
+or the user name and a token as the password.
+
+25
+00:01:20,610 --> 00:01:23,250
+Now, we tick the tables you need, then Load:
+
+26
+00:01:23,250 --> 00:01:25,530
+each becomes a table on its own sheet.
+
+27
+00:01:29,420 --> 00:01:32,910
+And finally, we use Data, then Refresh All whenever you want
+
+28
+00:01:32,910 --> 00:01:34,660
+what has been committed since.
+
+29
+00:01:38,750 --> 00:01:39,670
+And we're done.
+
+30
+00:01:39,670 --> 00:01:43,160
+An Excel workbook reads the model's live, committed data.
+
+31
+00:01:43,160 --> 00:01:46,710
+Every field on this screen is explained on this task's own
+
+32
+00:01:46,710 --> 00:01:47,940
+page on the website.
+
+33
+00:01:47,940 --> 00:01:51,610
+EA Explorer: your whole architecture practice, in one place.
+
+34
+00:01:51,610 --> 00:01:54,190
+Open source, and built for the whole team.

@@ -1,0 +1,17 @@
+TITLE: How do I relate an entity to several others at once | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Many relationships of one type in one go.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/relate-an-entity-to-many.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to relate an entity to several others at once. Why does it matter? When an entity connects to many others in the same way (an application serving ten processes), relating them in one go saves repeating the same steps.
+In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: many relationships of one kind are added at once. Let's do it together.
+First, we open the entity; Relate to.
+Next, we pick the type, then tick the other entities.
+And finally, we press Save.
+And that's it. Many relationships of one kind are added at once. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

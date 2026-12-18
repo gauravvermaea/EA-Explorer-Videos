@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,900
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,900 --> 00:00:06,140
+needs to relate an entity to several others at once.
+
+3
+00:00:06,140 --> 00:00:07,320
+Why does it matter?
+
+4
+00:00:07,320 --> 00:00:10,920
+When an entity connects to many others in the same way (an
+
+5
+00:00:10,920 --> 00:00:13,100
+application serving ten processes),
+
+6
+00:00:13,100 --> 00:00:16,520
+relating them in one go saves repeating the same steps.
+
+7
+00:00:17,520 --> 00:00:19,620
+In TOGAF terms: Phases B, C and D:
+
+8
+00:00:19,620 --> 00:00:22,970
+recording the building blocks and relationships of the
+
+9
+00:00:22,970 --> 00:00:25,070
+baseline and target architectures.
+
+10
+00:00:25,070 --> 00:00:28,410
+Ravi needs a role on the model that may change content
+
+11
+00:00:28,410 --> 00:00:29,770
+(Architect or higher).
+
+12
+00:00:29,770 --> 00:00:33,420
+The goal: many relationships of one kind are added at once.
+
+13
+00:00:33,420 --> 00:00:34,720
+Let's do it together.
+
+14
+00:00:36,120 --> 00:00:38,500
+First, we open the entity; Relate to.
+
+15
+00:00:42,480 --> 00:00:45,410
+Next, we pick the type, then tick the other entities.
+
+16
+00:00:46,810 --> 00:00:48,640
+And finally, we press Save.
+
+17
+00:00:52,740 --> 00:00:53,620
+And that's it.
+
+18
+00:00:53,620 --> 00:00:56,710
+Many relationships of one kind are added at once.
+
+19
+00:00:56,710 --> 00:01:00,360
+Every field on this screen is explained on this task's own
+
+20
+00:01:00,360 --> 00:01:01,620
+page on the website.
+
+21
+00:01:01,620 --> 00:01:05,270
+EA Explorer: less copying between spreadsheets and slides,
+
+22
+00:01:05,270 --> 00:01:06,970
+and more real architecture.

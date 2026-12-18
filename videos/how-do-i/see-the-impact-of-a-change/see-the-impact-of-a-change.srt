@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:02,830
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,830 --> 00:00:04,990
+needs to see the impact of a change.
+
+3
+00:00:04,990 --> 00:00:06,130
+Why does it matter?
+
+4
+00:00:06,130 --> 00:00:09,320
+Before retiring an application or changing a process,
+
+5
+00:00:09,320 --> 00:00:11,480
+you need to know what depends on it,
+
+6
+00:00:11,480 --> 00:00:13,470
+and what that depends on in turn.
+
+7
+00:00:14,470 --> 00:00:18,070
+Impact analysis follows relationships up to six steps and
+
+8
+00:00:18,070 --> 00:00:19,460
+shows the whole chain.
+
+9
+00:00:19,460 --> 00:00:22,680
+It is one of the main reasons to keep a repository.
+
+10
+00:00:22,680 --> 00:00:25,840
+In TOGAF terms: Architecture views and viewpoints:
+
+11
+00:00:25,840 --> 00:00:28,750
+artifacts that address stakeholders' concerns,
+
+12
+00:00:28,750 --> 00:00:29,820
+in any ADM phase.
+
+13
+00:00:29,820 --> 00:00:33,050
+The goal: you see everything a change would affect.
+
+14
+00:00:33,050 --> 00:00:34,370
+Let's do it together.
+
+15
+00:00:35,770 --> 00:00:38,400
+First, we open the model's Graph on the entity.
+
+16
+00:00:42,160 --> 00:00:44,720
+Next, we choose impact: what it leads to,
+
+17
+00:00:44,720 --> 00:00:46,460
+what depends on it, or both.
+
+18
+00:00:48,660 --> 00:00:52,260
+And finally, we read the result; save it as a drawn view if
+
+19
+00:00:52,260 --> 00:00:52,810
+you like.
+
+20
+00:00:54,410 --> 00:00:55,600
+That's all it takes.
+
+21
+00:00:55,600 --> 00:00:58,040
+You see everything a change would affect.
+
+22
+00:00:58,040 --> 00:01:01,490
+Every field on this screen is explained on this task's own
+
+23
+00:01:01,490 --> 00:01:02,680
+page on the website.
+
+24
+00:01:02,680 --> 00:01:06,240
+EA Explorer: your whole architecture practice, in one place.
+
+25
+00:01:06,240 --> 00:01:08,740
+Open source, and built for the whole team.

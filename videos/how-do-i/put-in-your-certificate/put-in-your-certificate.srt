@@ -1,0 +1,115 @@
+1
+00:00:00,600 --> 00:00:02,850
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,850 --> 00:00:05,700
+needs to put in your organisation's certificate.
+
+3
+00:00:05,700 --> 00:00:06,830
+Why does it matter?
+
+4
+00:00:06,830 --> 00:00:10,500
+Browsers trust the site when it presents a certificate from an
+
+5
+00:00:10,500 --> 00:00:11,690
+authority they know.
+
+6
+00:00:12,690 --> 00:00:16,350
+Putting in your organisation's certificate removes warnings
+
+7
+00:00:16,350 --> 00:00:19,020
+and is usually required by security policy.
+
+8
+00:00:19,020 --> 00:00:21,190
+In TOGAF terms: Outside the method:
+
+9
+00:00:21,190 --> 00:00:24,160
+this protects the repository and who reaches it.
+
+10
+00:00:24,160 --> 00:00:27,020
+Kagiso needs the Super Admin or IT Admin role,
+
+11
+00:00:27,020 --> 00:00:30,550
+and a certificate covering the name people open The goal:
+
+12
+00:00:30,550 --> 00:00:34,270
+people see your organisation's certificate when they open EA
+
+13
+00:00:34,270 --> 00:00:34,830
+Explorer.
+
+14
+00:00:34,830 --> 00:00:36,130
+Let's do it together.
+
+15
+00:00:37,530 --> 00:00:41,040
+First, we open System Admin, then Running, then Secrets,
+
+16
+00:00:41,040 --> 00:00:42,490
+Front door certificate.
+
+17
+00:00:52,330 --> 00:00:55,440
+Next, we upload the certificate, the chain and the key.
+
+18
+00:00:55,440 --> 00:00:58,380
+It is checked first: the names it covers, its dates,
+
+19
+00:00:58,380 --> 00:00:59,050
+that the key
+
+20
+00:01:00,450 --> 00:01:02,460
+And finally, it is used at once,
+
+21
+00:01:02,460 --> 00:01:04,840
+with no restart and nobody signed out.
+
+22
+00:01:04,840 --> 00:01:06,780
+The one before is kept to undo.
+
+23
+00:01:08,380 --> 00:01:09,260
+And that's it.
+
+24
+00:01:09,260 --> 00:01:13,020
+People see your organisation's certificate when they open EA
+
+25
+00:01:13,020 --> 00:01:13,580
+Explorer.
+
+26
+00:01:13,580 --> 00:01:17,220
+Every field on this screen is explained on this task's own
+
+27
+00:01:17,220 --> 00:01:18,470
+page on the website.
+
+28
+00:01:18,470 --> 00:01:19,230
+EA Explorer.
+
+29
+00:01:19,230 --> 00:01:22,800
+Architecture you can trust, and decisions you can defend.

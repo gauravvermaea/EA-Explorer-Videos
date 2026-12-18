@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,310
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,310 --> 00:00:05,890
+needs to upload your own document template.
+
+3
+00:00:05,890 --> 00:00:07,030
+Why does it matter?
+
+4
+00:00:07,030 --> 00:00:10,700
+Many organisations have their own templates for deliverables,
+
+5
+00:00:10,700 --> 00:00:13,350
+with their branding, sections and approvals.
+
+6
+00:00:14,350 --> 00:00:17,970
+Uploading them puts them in the template library beside the
+
+7
+00:00:17,970 --> 00:00:21,780
+standard ones, so every project uses the organisation's agreed
+
+8
+00:00:21,780 --> 00:00:24,550
+shape without hunting for the latest version.
+
+9
+00:00:24,550 --> 00:00:27,190
+In TOGAF terms: The ADM itself: the phases,
+
+10
+00:00:27,190 --> 00:00:30,940
+steps, deliverables and sign-offs of an architecture project.
+
+11
+00:00:30,940 --> 00:00:33,090
+Thabo needs the Library Admin role.
+
+12
+00:00:33,090 --> 00:00:36,340
+The goal: your own template is available to projects.
+
+13
+00:00:36,340 --> 00:00:37,630
+Let's do it together.
+
+14
+00:00:39,030 --> 00:00:42,920
+First, we open Project Admin, then Project content template
+
+15
+00:00:42,920 --> 00:00:43,450
+library.
+
+16
+00:00:46,320 --> 00:00:49,280
+Next, we press Upload a template: choose the file.
+
+17
+00:00:53,220 --> 00:00:56,590
+And finally, we give it its deliverable; projects can add it.
+
+18
+00:00:58,190 --> 00:00:59,070
+And that's it.
+
+19
+00:00:59,070 --> 00:01:01,780
+Your own template is available to projects.
+
+20
+00:01:01,780 --> 00:01:05,420
+Every field on this screen is explained on this task's own
+
+21
+00:01:05,420 --> 00:01:06,680
+page on the website.
+
+22
+00:01:06,680 --> 00:01:10,330
+EA Explorer: less copying between spreadsheets and slides,
+
+23
+00:01:10,330 --> 00:01:12,030
+and more real architecture.

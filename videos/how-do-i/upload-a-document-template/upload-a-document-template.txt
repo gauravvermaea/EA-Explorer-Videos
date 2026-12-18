@@ -1,0 +1,17 @@
+TITLE: How do I upload your own document template | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A template of your own for a deliverable.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/upload-a-document-template.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to upload your own document template. Why does it matter? Many organisations have their own templates for deliverables, with their branding, sections and approvals.
+Uploading them puts them in the template library beside the standard ones, so every project uses the organisation's agreed shape without hunting for the latest version. In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. Thabo needs the Library Admin role. The goal: your own template is available to projects. Let's do it together.
+First, we open Project Admin, then Project content template library.
+Next, we press Upload a template: choose the file.
+And finally, we give it its deliverable; projects can add it.
+And that's it. Your own template is available to projects. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

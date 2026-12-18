@@ -1,0 +1,17 @@
+TITLE: How do I add a link to a document | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Point an entity at a web page, a shared file or an EA Explorer page, with a note.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-a-link-to-a-document.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to add a link to a document. Why does it matter? The repository holds the structure; the detail often lives elsewhere: a design document, a contract, a runbook.
+A link from the entity to that document means anyone looking at the entity can reach the detail in one click, and the link survives when the document moves into a new version. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: an entity points to the document that explains it. Let's do it together.
+First, we open the entity and its link attribute.
+Next, we press Add a link: paste the address; add a note (what it is, a version).
+And finally, we press Save.
+That's all it takes. An entity points to the document that explains it. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

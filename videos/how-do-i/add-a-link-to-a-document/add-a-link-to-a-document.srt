@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,040
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,040 --> 00:00:05,280
+needs to add a link to a document.
+
+3
+00:00:05,280 --> 00:00:06,530
+Why does it matter?
+
+4
+00:00:06,530 --> 00:00:10,350
+The repository holds the structure; the detail often lives
+
+5
+00:00:10,350 --> 00:00:13,770
+elsewhere: a design document, a contract, a runbook.
+
+6
+00:00:14,770 --> 00:00:18,060
+A link from the entity to that document means anyone looking
+
+7
+00:00:18,060 --> 00:00:20,700
+at the entity can reach the detail in one click,
+
+8
+00:00:20,700 --> 00:00:23,770
+and the link survives when the document moves into a new
+
+9
+00:00:23,770 --> 00:00:24,210
+version.
+
+10
+00:00:24,210 --> 00:00:26,080
+In TOGAF terms: Phases B, C and D:
+
+11
+00:00:26,080 --> 00:00:29,040
+recording the building blocks and relationships of the
+
+12
+00:00:29,040 --> 00:00:30,900
+baseline and target architectures.
+
+13
+00:00:30,900 --> 00:00:33,870
+Ravi needs a role on the model that may change content
+
+14
+00:00:33,870 --> 00:00:35,080
+(Architect or higher).
+
+15
+00:00:35,080 --> 00:00:38,370
+The goal: an entity points to the document that explains it.
+
+16
+00:00:38,370 --> 00:00:39,520
+Let's do it together.
+
+17
+00:00:40,920 --> 00:00:43,920
+First, we open the entity and its link attribute.
+
+18
+00:00:45,320 --> 00:00:48,860
+Next, we press Add a link: paste the address; add a note (what
+
+19
+00:00:48,860 --> 00:00:49,890
+it is, a version).
+
+20
+00:00:53,780 --> 00:00:55,630
+And finally, we press Save.
+
+21
+00:00:59,710 --> 00:01:00,960
+That's all it takes.
+
+22
+00:01:00,960 --> 00:01:04,070
+An entity points to the document that explains it.
+
+23
+00:01:04,070 --> 00:01:07,680
+Every field on this screen is explained on this task's own
+
+24
+00:01:07,680 --> 00:01:08,930
+page on the website.
+
+25
+00:01:08,930 --> 00:01:11,980
+EA Explorer: open-source enterprise architecture,
+
+26
+00:01:11,980 --> 00:01:13,160
+ready when you are.

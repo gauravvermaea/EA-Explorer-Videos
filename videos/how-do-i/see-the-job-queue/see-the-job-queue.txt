@@ -1,0 +1,17 @@
+TITLE: How do I see the job queue | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Every background job; spot stuck ones.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-the-job-queue.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to see the job queue. Why does it matter? Long work runs as jobs.
+The queue shows what is running and waiting; a job stuck for too long is recommended for clearing, and you decide. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: you see every background job and spot stuck ones. Let's do it together.
+First, we open System Admin, then Jobs.
+Next, we read what is running and waiting.
+And finally, a stuck job is recommended for clearing; you decide.
+That's all it takes. You see every background job and spot stuck ones. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

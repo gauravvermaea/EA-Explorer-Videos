@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,130
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,130 --> 00:00:04,930
+needs to see the job queue.
+
+3
+00:00:04,930 --> 00:00:06,200
+Why does it matter?
+
+4
+00:00:06,200 --> 00:00:07,730
+Long work runs as jobs.
+
+5
+00:00:08,730 --> 00:00:12,510
+The queue shows what is running and waiting; a job stuck for
+
+6
+00:00:12,510 --> 00:00:15,850
+too long is recommended for clearing, and you decide.
+
+7
+00:00:15,850 --> 00:00:18,060
+In TOGAF terms: Outside the method:
+
+8
+00:00:18,060 --> 00:00:21,720
+this keeps the tool that holds the Architecture Repository
+
+9
+00:00:21,720 --> 00:00:22,220
+running.
+
+10
+00:00:22,220 --> 00:00:25,120
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:25,120 --> 00:00:28,840
+The goal: you see every background job and spot stuck ones.
+
+12
+00:00:28,840 --> 00:00:30,170
+Let's do it together.
+
+13
+00:00:31,570 --> 00:00:34,430
+First, we open System Admin, then Jobs.
+
+14
+00:00:38,080 --> 00:00:40,560
+Next, we read what is running and waiting.
+
+15
+00:00:41,960 --> 00:00:45,510
+And finally, a stuck job is recommended for clearing; you
+
+16
+00:00:45,510 --> 00:00:45,950
+decide.
+
+17
+00:00:47,550 --> 00:00:48,750
+That's all it takes.
+
+18
+00:00:48,750 --> 00:00:51,700
+You see every background job and spot stuck ones.
+
+19
+00:00:51,700 --> 00:00:55,180
+Every field on this screen is explained on this task's own
+
+20
+00:00:55,180 --> 00:00:56,380
+page on the website.
+
+21
+00:00:56,380 --> 00:00:59,870
+That's EA Explorer: from the first question to the board's
+
+22
+00:00:59,870 --> 00:01:01,490
+decision, all in one place.

@@ -1,0 +1,111 @@
+1
+00:00:00,600 --> 00:00:03,810
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,810 --> 00:00:05,910
+needs to set up a delivery source.
+
+3
+00:00:05,910 --> 00:00:07,090
+Why does it matter?
+
+4
+00:00:07,090 --> 00:00:10,110
+A delivery source names a system that sends data,
+
+5
+00:00:10,110 --> 00:00:13,820
+the folder it uses, whether its values win, and who is told.
+
+6
+00:00:14,820 --> 00:00:18,630
+Set up once, it brings data in on every delivery for review.
+
+7
+00:00:18,630 --> 00:00:21,740
+In TOGAF terms: Supports the content of phases B,
+
+8
+00:00:21,740 --> 00:00:23,840
+C and D (baseline architectures),
+
+9
+00:00:23,840 --> 00:00:27,590
+keeping the Architecture Landscape current from the systems
+
+10
+00:00:27,590 --> 00:00:28,920
+that already know it.
+
+11
+00:00:28,920 --> 00:00:31,340
+Pieter needs Model Admin on the model.
+
+12
+00:00:31,340 --> 00:00:34,710
+The goal: another system can deliver data to a model.
+
+13
+00:00:34,710 --> 00:00:36,040
+Let's do it together.
+
+14
+00:00:37,440 --> 00:00:41,090
+First, we open the model, Import and export, then Deliveries.
+
+15
+00:00:44,050 --> 00:00:46,860
+Next, we add a source: its name, its folder,
+
+16
+00:00:46,860 --> 00:00:50,360
+whether its values win over EA Explorer's, who is told,
+
+17
+00:00:50,360 --> 00:00:51,510
+and optionally the
+
+18
+00:00:52,910 --> 00:00:56,910
+Then, the system then sends deliveries in the Excel or CSV
+
+19
+00:00:56,910 --> 00:01:00,910
+format, by a folder, the API or an upload (see the related
+
+20
+00:01:02,310 --> 00:01:05,900
+And finally, each delivery is previewed (new, changed,
+
+21
+00:01:05,900 --> 00:01:08,350
+kept, unchanged, problems) and waits.
+
+22
+00:01:08,350 --> 00:01:10,410
+A Committer, Model Sub Admin or
+
+23
+00:01:12,010 --> 00:01:12,900
+And that's it.
+
+24
+00:01:12,900 --> 00:01:15,630
+Another system can deliver data to a model.
+
+25
+00:01:15,630 --> 00:01:19,320
+Every field on this screen is explained on this task's own
+
+26
+00:01:19,320 --> 00:01:20,590
+page on the website.
+
+27
+00:01:20,590 --> 00:01:24,280
+EA Explorer: less copying between spreadsheets and slides,
+
+28
+00:01:24,280 --> 00:01:26,000
+and more real architecture.

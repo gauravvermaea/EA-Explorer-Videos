@@ -1,0 +1,18 @@
+TITLE: How do I set up a delivery source | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Bringing data in
+
+DESCRIPTION:
+Another system sends its data to a model as deliveries, each previewed and accepted by a Committer.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/set-up-a-delivery-source.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to set up a delivery source. Why does it matter? A delivery source names a system that sends data, the folder it uses, whether its values win, and who is told.
+Set up once, it brings data in on every delivery for review. In TOGAF terms: Supports the content of phases B, C and D (baseline architectures), keeping the Architecture Landscape current from the systems that already know it. Pieter needs Model Admin on the model. The goal: another system can deliver data to a model. Let's do it together.
+First, we open the model, Import and export, then Deliveries.
+Next, we add a source: its name, its folder, whether its values win over EA Explorer's, who is told, and optionally the
+Then, the system then sends deliveries in the Excel or CSV format, by a folder, the API or an upload (see the related
+And finally, each delivery is previewed (new, changed, kept, unchanged, problems) and waits. A Committer, Model Sub Admin or
+And that's it. Another system can deliver data to a model. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

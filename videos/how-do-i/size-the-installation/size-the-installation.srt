@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:02,980
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,980 --> 00:00:04,910
+needs to size the installation.
+
+3
+00:00:04,910 --> 00:00:06,100
+Why does it matter?
+
+4
+00:00:06,100 --> 00:00:09,670
+Sizing works out the memory, processors and disk for your
+
+5
+00:00:09,670 --> 00:00:13,360
+number of people and models, before you buy or as you grow.
+
+6
+00:00:14,360 --> 00:00:16,760
+In TOGAF terms: Outside the method:
+
+7
+00:00:16,760 --> 00:00:20,730
+this keeps the tool that holds the Architecture Repository
+
+8
+00:00:20,730 --> 00:00:21,280
+running.
+
+9
+00:00:21,280 --> 00:00:24,430
+Kagiso needs the Super Admin or IT Admin role.
+
+10
+00:00:24,430 --> 00:00:27,850
+The goal: you know what machine EA Explorer needs.
+
+11
+00:00:27,850 --> 00:00:29,290
+Let's do it together.
+
+12
+00:00:30,690 --> 00:00:34,070
+First, we open System Admin, then Running, then Sizing.
+
+13
+00:00:36,520 --> 00:00:39,210
+Next, we give the number of people and models.
+
+14
+00:00:40,610 --> 00:00:42,670
+And finally, we read what it needs.
+
+15
+00:00:44,270 --> 00:00:45,140
+And that's it.
+
+16
+00:00:45,140 --> 00:00:47,620
+You know what machine EA Explorer needs.
+
+17
+00:00:47,620 --> 00:00:51,210
+Every field on this screen is explained on this task's own
+
+18
+00:00:51,210 --> 00:00:52,450
+page on the website.
+
+19
+00:00:52,450 --> 00:00:56,170
+EA Explorer: your whole architecture practice, in one place.
+
+20
+00:00:56,170 --> 00:00:58,770
+Open source, and built for the whole team.

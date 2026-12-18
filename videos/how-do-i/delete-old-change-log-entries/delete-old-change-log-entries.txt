@@ -1,0 +1,17 @@
+TITLE: How do I delete old change log entries | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Remove change log entries older than a period, for good.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/delete-old-change-log-entries.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to delete old change log entries. Why does it matter? The change log grows with every commit.
+Removing entries older than a period keeps it manageable where your record-keeping rules allow. It cannot be undone, so check your organisation's retention needs first. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin role. The goal: the change log keeps only what you still need. Let's do it together.
+First, we open Architecture Work, then Change log, Delete change log entries.
+Next, we choose the period.
+And finally, we type to confirm; this cannot be undone.
+And that's it. The change log keeps only what you still need. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

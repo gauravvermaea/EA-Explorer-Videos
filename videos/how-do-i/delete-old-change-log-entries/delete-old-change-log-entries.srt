@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,040
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,040 --> 00:00:05,540
+needs to delete old change log entries.
+
+3
+00:00:05,540 --> 00:00:06,760
+Why does it matter?
+
+4
+00:00:06,760 --> 00:00:09,270
+The change log grows with every commit.
+
+5
+00:00:10,270 --> 00:00:14,030
+Removing entries older than a period keeps it manageable where
+
+6
+00:00:14,030 --> 00:00:15,970
+your record-keeping rules allow.
+
+7
+00:00:15,970 --> 00:00:19,540
+It cannot be undone, so check your organisation's retention
+
+8
+00:00:19,540 --> 00:00:20,270
+needs first.
+
+9
+00:00:20,270 --> 00:00:22,390
+In TOGAF terms: Outside the method:
+
+10
+00:00:22,390 --> 00:00:25,910
+this keeps the tool that holds the Architecture Repository
+
+11
+00:00:25,910 --> 00:00:26,390
+running.
+
+12
+00:00:26,390 --> 00:00:28,450
+Kagiso needs the Super Admin role.
+
+13
+00:00:28,450 --> 00:00:31,840
+The goal: the change log keeps only what you still need.
+
+14
+00:00:31,840 --> 00:00:33,120
+Let's do it together.
+
+15
+00:00:34,520 --> 00:00:37,740
+First, we open Architecture Work, then Change log,
+
+16
+00:00:37,740 --> 00:00:39,420
+Delete change log entries.
+
+17
+00:00:44,500 --> 00:00:46,170
+Next, we choose the period.
+
+18
+00:00:47,570 --> 00:00:50,890
+And finally, we type to confirm; this cannot be undone.
+
+19
+00:00:52,490 --> 00:00:53,330
+And that's it.
+
+20
+00:00:53,330 --> 00:00:56,110
+The change log keeps only what you still need.
+
+21
+00:00:56,110 --> 00:00:59,600
+Every field on this screen is explained on this task's own
+
+22
+00:00:59,600 --> 00:01:00,810
+page on the website.
+
+23
+00:01:00,810 --> 00:01:04,300
+That's EA Explorer: from the first question to the board's
+
+24
+00:01:04,300 --> 00:01:05,930
+decision, all in one place.

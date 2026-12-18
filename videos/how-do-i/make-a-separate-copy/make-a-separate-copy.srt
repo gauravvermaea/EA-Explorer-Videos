@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,740
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,740 --> 00:00:06,210
+needs to make a separate copy of a model.
+
+3
+00:00:06,210 --> 00:00:07,360
+Why does it matter?
+
+4
+00:00:07,360 --> 00:00:10,010
+A separate copy has no link to its original:
+
+5
+00:00:10,010 --> 00:00:13,090
+it never merges back and does not take its changes.
+
+6
+00:00:14,090 --> 00:00:17,480
+It suits experiments, training, or a model for another
+
+7
+00:00:17,480 --> 00:00:17,980
+purpose.
+
+8
+00:00:17,980 --> 00:00:21,870
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+9
+00:00:21,870 --> 00:00:24,690
+Repository: the models at strategic, segment,
+
+10
+00:00:24,690 --> 00:00:26,760
+capability and transition levels.
+
+11
+00:00:26,760 --> 00:00:29,710
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:29,710 --> 00:00:32,850
+The goal: a copy of a model that goes its own way.
+
+13
+00:00:32,850 --> 00:00:34,170
+Let's do it together.
+
+14
+00:00:35,570 --> 00:00:39,030
+First, we open Model Admin, then Wizards on the model.
+
+15
+00:00:41,660 --> 00:00:43,840
+Next, we choose Copy without the link.
+
+16
+00:00:45,240 --> 00:00:48,750
+And finally, we name the copy; with or without the data; Make
+
+17
+00:00:48,750 --> 00:00:49,390
+a copy now.
+
+18
+00:00:53,470 --> 00:00:54,470
+And there it is.
+
+19
+00:00:54,470 --> 00:00:56,960
+A copy of a model that goes its own way.
+
+20
+00:00:56,960 --> 00:01:00,570
+Every field on this screen is explained on this task's own
+
+21
+00:01:00,570 --> 00:01:01,820
+page on the website.
+
+22
+00:01:01,820 --> 00:01:05,560
+EA Explorer: your whole architecture practice, in one place.
+
+23
+00:01:05,560 --> 00:01:08,170
+Open source, and built for the whole team.

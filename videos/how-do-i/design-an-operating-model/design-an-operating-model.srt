@@ -1,0 +1,147 @@
+1
+00:00:00,600 --> 00:00:02,680
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,680 --> 00:00:04,650
+needs to design an operating model.
+
+3
+00:00:04,650 --> 00:00:05,720
+Why does it matter?
+
+4
+00:00:05,720 --> 00:00:08,820
+An operating model shows how a part of the organisation
+
+5
+00:00:08,820 --> 00:00:11,690
+delivers its value promise: what triggers the work,
+
+6
+00:00:11,690 --> 00:00:14,900
+the flow lane by lane, what comes out and to what service
+
+7
+00:00:14,900 --> 00:00:17,880
+level, who does it, how it is governed and how often,
+
+8
+00:00:17,880 --> 00:00:20,250
+where issues escalate, how it is measured,
+
+9
+00:00:20,250 --> 00:00:23,060
+what could go wrong, and the suppliers, locations,
+
+10
+00:00:23,060 --> 00:00:25,090
+information and systems it rests on.
+
+11
+00:00:26,090 --> 00:00:29,520
+Drawing today and the target side by side shows exactly what
+
+12
+00:00:29,520 --> 00:00:30,320
+has to change.
+
+13
+00:00:30,320 --> 00:00:33,010
+In TOGAF terms: Phase B, Business Architecture,
+
+14
+00:00:33,010 --> 00:00:35,980
+and Phases E and F: the baseline and target business
+
+15
+00:00:35,980 --> 00:00:39,410
+operation, the gaps between them and the work to close them.
+
+16
+00:00:39,410 --> 00:00:42,560
+Ravi needs a role on the project (Architect or higher).
+
+17
+00:00:42,560 --> 00:00:45,870
+The goal: everyone sees on one page how the work runs now,
+
+18
+00:00:45,870 --> 00:00:48,620
+how it will run, and what it takes to get there.
+
+19
+00:00:48,620 --> 00:00:49,820
+Let's do it together.
+
+20
+00:00:51,220 --> 00:00:53,420
+First, we open the project, Business,
+
+21
+00:00:53,420 --> 00:00:57,050
+then Operating models, and press ＋ New operating model; start
+
+22
+00:00:57,050 --> 00:00:58,060
+from the starter.
+
+23
+00:01:03,790 --> 00:01:06,440
+Next, we change each area where it stands:
+
+24
+00:01:06,440 --> 00:01:10,160
+＋ add puts in as many items as you need, and ✎ changes one.
+
+25
+00:01:11,840 --> 00:01:14,850
+Then, we press ＋ state to add the target state as a copy of
+
+26
+00:01:14,850 --> 00:01:17,460
+the current one, and change what will be different.
+
+27
+00:01:19,220 --> 00:01:22,070
+Now, we choose the current state in Compare with…:
+
+28
+00:01:22,070 --> 00:01:25,150
+the differences show in orange and are listed as gaps.
+
+29
+00:01:27,410 --> 00:01:30,980
+And finally, we tick the gaps to work on and press Make tasks
+
+30
+00:01:30,980 --> 00:01:34,030
+of the chosen gaps; export the picture from Export….
+
+31
+00:01:39,540 --> 00:01:40,380
+And that's it.
+
+32
+00:01:40,380 --> 00:01:43,250
+Everyone sees on one page how the work runs now,
+
+33
+00:01:43,250 --> 00:01:46,120
+how it will run, and what it takes to get there.
+
+34
+00:01:46,120 --> 00:01:49,590
+Every field on this screen is explained on this task's own
+
+35
+00:01:49,590 --> 00:01:50,790
+page on the website.
+
+36
+00:01:50,790 --> 00:01:54,260
+That's EA Explorer: from the first question to the board's
+
+37
+00:01:54,260 --> 00:01:55,880
+decision, all in one place.

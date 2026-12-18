@@ -1,0 +1,19 @@
+TITLE: How do I design an operating model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+How a part of the organisation works today and will work tomorrow, on one page, with the gaps made tasks.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/design-an-operating-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to design an operating model. Why does it matter? An operating model shows how a part of the organisation delivers its value promise: what triggers the work, the flow lane by lane, what comes out and to what service level, who does it, how it is governed and how often, where issues escalate, how it is measured, what could go wrong, and the suppliers, locations, information and systems it rests on.
+Drawing today and the target side by side shows exactly what has to change. In TOGAF terms: Phase B, Business Architecture, and Phases E and F: the baseline and target business operation, the gaps between them and the work to close them. Ravi needs a role on the project (Architect or higher). The goal: everyone sees on one page how the work runs now, how it will run, and what it takes to get there. Let's do it together.
+First, we open the project, Business, then Operating models, and press ＋ New operating model; start from the starter.
+Next, we change each area where it stands: ＋ add puts in as many items as you need, and ✎ changes one.
+Then, we press ＋ state to add the target state as a copy of the current one, and change what will be different.
+Now, we choose the current state in Compare with…: the differences show in orange and are listed as gaps.
+And finally, we tick the gaps to work on and press Make tasks of the chosen gaps; export the picture from Export….
+And that's it. Everyone sees on one page how the work runs now, how it will run, and what it takes to get there. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

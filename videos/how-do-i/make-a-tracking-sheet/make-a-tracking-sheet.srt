@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,500
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,500 --> 00:00:05,490
+needs to make a tracking sheet.
+
+3
+00:00:05,490 --> 00:00:06,720
+Why does it matter?
+
+4
+00:00:06,720 --> 00:00:09,420
+Every project keeps lists: risks, actions,
+
+5
+00:00:09,420 --> 00:00:11,610
+assumptions, issues, dependencies.
+
+6
+00:00:12,610 --> 00:00:15,280
+A tracking sheet keeps them with the project,
+
+7
+00:00:15,280 --> 00:00:18,610
+shared and current, instead of in separate spreadsheets.
+
+8
+00:00:18,610 --> 00:00:21,160
+In TOGAF terms: The ADM itself: the phases,
+
+9
+00:00:21,160 --> 00:00:24,780
+steps, deliverables and sign-offs of an architecture project.
+
+10
+00:00:24,780 --> 00:00:28,110
+Thabo needs a role on the project (Architect or higher),
+
+11
+00:00:28,110 --> 00:00:29,830
+unless a step says otherwise.
+
+12
+00:00:29,830 --> 00:00:31,910
+The goal: the project tracks risks,
+
+13
+00:00:31,910 --> 00:00:34,050
+actions or assumptions in one place.
+
+14
+00:00:34,050 --> 00:00:35,300
+Let's do it together.
+
+15
+00:00:36,700 --> 00:00:38,910
+First, we open the project, Sheets.
+
+16
+00:00:41,840 --> 00:00:45,760
+Next, we press A new sheet: name it and its columns; or A
+
+17
+00:00:45,760 --> 00:00:47,410
+sheet from Excel or CSV.
+
+18
+00:00:54,650 --> 00:00:58,350
+And finally, we add rows; Upload into the sheet to load more.
+
+19
+00:01:02,410 --> 00:01:02,730
+Done!
+
+20
+00:01:02,730 --> 00:01:06,740
+The project tracks risks, actions or assumptions in one place.
+
+21
+00:01:06,740 --> 00:01:10,490
+Every field on this screen is explained on this task's own
+
+22
+00:01:10,490 --> 00:01:11,780
+page on the website.
+
+23
+00:01:11,780 --> 00:01:12,560
+EA Explorer.
+
+24
+00:01:12,560 --> 00:01:16,250
+Architecture you can trust, and decisions you can defend.

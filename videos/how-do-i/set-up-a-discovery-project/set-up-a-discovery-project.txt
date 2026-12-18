@@ -1,0 +1,17 @@
+TITLE: How do I set up a discovery project | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, AI
+
+DESCRIPTION:
+The AI reads your sources and proposes what it finds for a target model.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/set-up-a-discovery-project.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to set up a discovery project. Why does it matter? A discovery project names the target model, the sources the AI reads, and when it runs.
+Everything it finds is proposed for review. In TOGAF terms: Outside the standard's method, but in service of it: AI speeds up gathering content (phases B to D), analysis (E) and reporting to stakeholders, with people reviewing every change. Pieter needs the Discovery Admin role. The goal: the AI has a project to discover the enterprise into. Let's do it together.
+First, we open AI, then Enterprise discovery, Set up a discovery project.
+Next, we name it; pick the target model; set the run's defaults and schedule.
+And finally, we press Add a source for each place it reads.
+That's all it takes. The AI has a project to discover the enterprise into. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

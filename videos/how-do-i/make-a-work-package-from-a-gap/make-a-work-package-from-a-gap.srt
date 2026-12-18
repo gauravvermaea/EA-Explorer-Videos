@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,360
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,360 --> 00:00:05,810
+needs to make a work package from a gap.
+
+3
+00:00:05,810 --> 00:00:06,970
+Why does it matter?
+
+4
+00:00:06,970 --> 00:00:10,460
+Work packages group the changes needed to close gaps into
+
+5
+00:00:10,460 --> 00:00:13,410
+units that can be planned, funded and delivered.
+
+6
+00:00:14,410 --> 00:00:17,630
+Making one from a gap keeps the line from the target
+
+7
+00:00:17,630 --> 00:00:19,180
+architecture to the plan.
+
+8
+00:00:19,180 --> 00:00:22,460
+In TOGAF terms: Phase E, Opportunities and Solutions:
+
+9
+00:00:22,460 --> 00:00:23,330
+work packages.
+
+10
+00:00:23,330 --> 00:00:26,800
+Thabo needs a role on the project (Architect or higher),
+
+11
+00:00:26,800 --> 00:00:28,600
+unless a step says otherwise.
+
+12
+00:00:28,600 --> 00:00:31,700
+The goal: a gap becomes a piece of work in a wave.
+
+13
+00:00:31,700 --> 00:00:33,000
+Let's do it together.
+
+14
+00:00:34,400 --> 00:00:36,960
+First, we open the gap analysis and a gap.
+
+15
+00:00:38,360 --> 00:00:40,520
+And finally, we press Work package:
+
+16
+00:00:40,520 --> 00:00:42,180
+name it and its wave; Save.
+
+17
+00:00:49,640 --> 00:00:50,510
+And that's it.
+
+18
+00:00:50,510 --> 00:00:53,000
+A gap becomes a piece of work in a wave.
+
+19
+00:00:53,000 --> 00:00:56,600
+Every field on this screen is explained on this task's own
+
+20
+00:00:56,600 --> 00:00:57,840
+page on the website.
+
+21
+00:00:57,840 --> 00:01:01,570
+EA Explorer: your whole architecture practice, in one place.
+
+22
+00:01:01,570 --> 00:01:04,180
+Open source, and built for the whole team.

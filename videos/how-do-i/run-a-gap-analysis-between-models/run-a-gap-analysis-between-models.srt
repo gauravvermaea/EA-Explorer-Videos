@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:03,000
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,000 --> 00:00:06,050
+needs to run a gap analysis between two models.
+
+3
+00:00:06,050 --> 00:00:07,280
+Why does it matter?
+
+4
+00:00:07,280 --> 00:00:10,720
+Comparing a baseline with a target, entity by entity,
+
+5
+00:00:10,720 --> 00:00:13,630
+shows what must be added, changed or removed.
+
+6
+00:00:14,630 --> 00:00:18,420
+Giving each gap a resolution is the first step to a plan.
+
+7
+00:00:18,420 --> 00:00:22,410
+In TOGAF terms: Phases B to E: gap analysis between baseline
+
+8
+00:00:22,410 --> 00:00:23,140
+and target.
+
+9
+00:00:23,140 --> 00:00:27,260
+The goal: the gaps between a baseline and a target are listed.
+
+10
+00:00:27,260 --> 00:00:28,660
+Let's do it together.
+
+11
+00:00:30,060 --> 00:00:33,630
+First, we open Architecture Work, then Compare models,
+
+12
+00:00:33,630 --> 00:00:34,820
+then Gap analysis.
+
+13
+00:00:36,650 --> 00:00:40,080
+Next, we pick the baseline and the target (models or tags).
+
+14
+00:00:41,480 --> 00:00:45,010
+And finally, we read the gaps; give each a resolution; Save.
+
+15
+00:00:49,120 --> 00:00:49,960
+And that's it.
+
+16
+00:00:49,960 --> 00:00:53,090
+The gaps between a baseline and a target are listed.
+
+17
+00:00:53,090 --> 00:00:56,580
+Every field on this screen is explained on this task's own
+
+18
+00:00:56,580 --> 00:00:57,780
+page on the website.
+
+19
+00:00:57,780 --> 00:01:01,260
+That's EA Explorer: from the first question to the board's
+
+20
+00:01:01,260 --> 00:01:02,890
+decision, all in one place.

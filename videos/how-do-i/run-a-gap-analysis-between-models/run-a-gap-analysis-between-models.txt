@@ -1,0 +1,17 @@
+TITLE: How do I run a gap analysis between two models | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Versions and merging
+
+DESCRIPTION:
+A baseline and a target compared, with the gaps kept.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/run-a-gap-analysis-between-models.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to run a gap analysis between two models. Why does it matter? Comparing a baseline with a target, entity by entity, shows what must be added, changed or removed.
+Giving each gap a resolution is the first step to a plan. In TOGAF terms: Phases B to E: gap analysis between baseline and target. The goal: the gaps between a baseline and a target are listed. Let's do it together.
+First, we open Architecture Work, then Compare models, then Gap analysis.
+Next, we pick the baseline and the target (models or tags).
+And finally, we read the gaps; give each a resolution; Save.
+And that's it. The gaps between a baseline and a target are listed. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

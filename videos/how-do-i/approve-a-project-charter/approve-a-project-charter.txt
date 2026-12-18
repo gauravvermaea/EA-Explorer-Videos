@@ -1,0 +1,17 @@
+TITLE: How do I approve a project charter | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+As sponsor: agree what the project is for and covers, so it can go ahead.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/approve-a-project-charter.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Naledi, Protea's chief information officer, needs to approve a project charter. Why does it matter? The charter is the agreement between the sponsor and the project: why it exists, what it covers, what success looks like.
+Approving it is the sponsor's commitment, and the point the ADM's Architecture Vision is meant to reach before detailed work starts. In TOGAF terms: Phase A, Architecture Vision: the sponsor's approval to proceed. Before starting: you are the project's sponsor, or its Project Admin or Lead Architect. The goal: the project has its sponsor's backing to go ahead. Let's do it together.
+First, we open the project, Plan, then Charter.
+Next, we read the scope, goals, outcomes and what is out of scope.
+And finally, we press Approve the charter; ask for changes first if it is not right.
+That's all it takes. The project has its sponsor's backing to go ahead. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

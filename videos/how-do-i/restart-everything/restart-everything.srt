@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,020
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,020 --> 00:00:04,990
+needs to restart every service.
+
+3
+00:00:04,990 --> 00:00:06,200
+Why does it matter?
+
+4
+00:00:06,200 --> 00:00:08,170
+A restart clears a stuck state.
+
+5
+00:00:09,170 --> 00:00:11,870
+Everyone is signed out for a minute or two,
+
+6
+00:00:11,870 --> 00:00:15,270
+so it warns first and you accept before it goes ahead.
+
+7
+00:00:15,270 --> 00:00:17,470
+In TOGAF terms: Outside the method:
+
+8
+00:00:17,470 --> 00:00:21,110
+this keeps the tool that holds the Architecture Repository
+
+9
+00:00:21,110 --> 00:00:21,620
+running.
+
+10
+00:00:21,620 --> 00:00:24,510
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:24,510 --> 00:00:27,340
+The goal: every service starts again cleanly.
+
+12
+00:00:27,340 --> 00:00:28,660
+Let's do it together.
+
+13
+00:00:30,060 --> 00:00:33,240
+First, we open System Admin, then System settings,
+
+14
+00:00:33,240 --> 00:00:34,450
+Restart the system.
+
+15
+00:00:43,050 --> 00:00:46,090
+Next, we read the warning about the maintenance page and
+
+16
+00:00:46,090 --> 00:00:46,630
+accept it.
+
+17
+00:00:48,030 --> 00:00:49,840
+And finally, we confirm.
+
+18
+00:00:51,440 --> 00:00:52,450
+And there it is.
+
+19
+00:00:52,450 --> 00:00:54,670
+Every service starts again cleanly.
+
+20
+00:00:54,670 --> 00:00:58,340
+Every field on this screen is explained on this task's own
+
+21
+00:00:58,340 --> 00:00:59,600
+page on the website.
+
+22
+00:00:59,600 --> 00:01:03,270
+EA Explorer: less copying between spreadsheets and slides,
+
+23
+00:01:03,270 --> 00:01:04,980
+and more real architecture.

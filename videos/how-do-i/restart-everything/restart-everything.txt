@@ -1,0 +1,17 @@
+TITLE: How do I restart every service | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Everyone is signed out for a minute or two.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/restart-everything.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to restart every service. Why does it matter? A restart clears a stuck state.
+Everyone is signed out for a minute or two, so it warns first and you accept before it goes ahead. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: every service starts again cleanly. Let's do it together.
+First, we open System Admin, then System settings, Restart the system.
+Next, we read the warning about the maintenance page and accept it.
+And finally, we confirm.
+And there it is. Every service starts again cleanly. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

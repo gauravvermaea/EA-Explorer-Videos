@@ -1,0 +1,17 @@
+TITLE: How do I collect data from people | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Bringing data in
+
+DESCRIPTION:
+Ask people to fill in entity types; what they send back comes as commit requests.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/collect-data-from-people.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to collect data from people. Why does it matter? Often the people who know an application or a process are not architects.
+Collecting data sends them a sheet or form with just the fields that matter, by a date; what comes back waits as requests for you to review, so their knowledge reaches the model without giving them the model to edit. In TOGAF terms: Supports the content of phases B, C and D (baseline architectures), keeping the Architecture Landscape current from the systems that already know it. Pieter needs the Model Admin role on the model. The goal: the people who know fill in the model, and you review what they send. Let's do it together.
+First, we open Model Admin, then Wizards on the model and choose Collect data from people.
+Next, we choose the types and fields, who fills them and by when.
+And finally, we send. What comes back waits for you to review.
+And we're done. The people who know fill in the model, and you review what they send. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

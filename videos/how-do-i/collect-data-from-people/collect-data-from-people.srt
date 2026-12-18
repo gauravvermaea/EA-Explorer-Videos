@@ -1,0 +1,119 @@
+1
+00:00:00,600 --> 00:00:03,720
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,720 --> 00:00:05,760
+needs to collect data from people.
+
+3
+00:00:05,760 --> 00:00:06,900
+Why does it matter?
+
+4
+00:00:06,900 --> 00:00:10,560
+Often the people who know an application or a process are not
+
+5
+00:00:10,560 --> 00:00:11,220
+architects.
+
+6
+00:00:12,220 --> 00:00:15,540
+Collecting data sends them a sheet or form with just the
+
+7
+00:00:15,540 --> 00:00:18,800
+fields that matter, by a date; what comes back waits as
+
+8
+00:00:18,800 --> 00:00:22,240
+requests for you to review, so their knowledge reaches the
+
+9
+00:00:22,240 --> 00:00:24,850
+model without giving them the model to edit.
+
+10
+00:00:24,850 --> 00:00:27,760
+In TOGAF terms: Supports the content of phases B,
+
+11
+00:00:27,760 --> 00:00:29,710
+C and D (baseline architectures),
+
+12
+00:00:29,710 --> 00:00:33,210
+keeping the Architecture Landscape current from the systems
+
+13
+00:00:33,210 --> 00:00:34,460
+that already know it.
+
+14
+00:00:34,460 --> 00:00:37,240
+Pieter needs the Model Admin role on the model.
+
+15
+00:00:37,240 --> 00:00:40,090
+The goal: the people who know fill in the model,
+
+16
+00:00:40,090 --> 00:00:41,870
+and you review what they send.
+
+17
+00:00:41,870 --> 00:00:43,110
+Let's do it together.
+
+18
+00:00:44,510 --> 00:00:47,960
+First, we open Model Admin, then Wizards on the model and
+
+19
+00:00:47,960 --> 00:00:49,900
+choose Collect data from people.
+
+20
+00:00:52,860 --> 00:00:54,950
+Next, we choose the types and fields,
+
+21
+00:00:54,950 --> 00:00:56,480
+who fills them and by when.
+
+22
+00:00:57,880 --> 00:00:59,130
+And finally, we send.
+
+23
+00:00:59,130 --> 00:01:01,520
+What comes back waits for you to review.
+
+24
+00:01:03,120 --> 00:01:04,010
+And we're done.
+
+25
+00:01:04,010 --> 00:01:06,280
+The people who know fill in the model,
+
+26
+00:01:06,280 --> 00:01:08,070
+and you review what they send.
+
+27
+00:01:08,070 --> 00:01:11,520
+Every field on this screen is explained on this task's own
+
+28
+00:01:11,520 --> 00:01:12,710
+page on the website.
+
+29
+00:01:12,710 --> 00:01:13,430
+EA Explorer.
+
+30
+00:01:13,430 --> 00:01:16,830
+Architecture you can trust, and decisions you can defend.

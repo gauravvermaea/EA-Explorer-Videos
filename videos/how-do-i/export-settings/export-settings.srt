@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,070
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,070 --> 00:00:05,350
+needs to export settings to a file.
+
+3
+00:00:05,350 --> 00:00:06,580
+Why does it matter?
+
+4
+00:00:06,580 --> 00:00:10,420
+Setting up a new environment the same as an existing one by
+
+5
+00:00:10,420 --> 00:00:12,310
+hand is slow and error-prone.
+
+6
+00:00:13,310 --> 00:00:16,850
+Exporting the settings you tick gives one file another site
+
+7
+00:00:16,850 --> 00:00:20,260
+can import, seeing every difference before it takes them.
+
+8
+00:00:20,260 --> 00:00:22,960
+No content, people or secrets are ever in it.
+
+9
+00:00:22,960 --> 00:00:25,060
+In TOGAF terms: Outside the method:
+
+10
+00:00:25,060 --> 00:00:28,540
+this keeps the tool that holds the Architecture Repository
+
+11
+00:00:28,540 --> 00:00:29,020
+running.
+
+12
+00:00:29,020 --> 00:00:31,060
+Kagiso needs the Super Admin role.
+
+13
+00:00:31,060 --> 00:00:34,710
+The goal: this site's settings are in a file another site can
+
+14
+00:00:34,710 --> 00:00:35,130
+import.
+
+15
+00:00:35,130 --> 00:00:36,390
+Let's do it together.
+
+16
+00:00:37,790 --> 00:00:41,850
+First, we open System Admin, then Settings import and export.
+
+17
+00:00:44,230 --> 00:00:45,780
+Next, we tick the parts.
+
+18
+00:00:47,180 --> 00:00:50,960
+And finally, we press Export: download it, or put it on git.
+
+19
+00:00:52,560 --> 00:00:52,870
+Done!
+
+20
+00:00:52,870 --> 00:00:56,560
+This site's settings are in a file another site can import.
+
+21
+00:00:56,560 --> 00:01:00,190
+Every field on this screen is explained on this task's own
+
+22
+00:01:00,190 --> 00:01:01,440
+page on the website.
+
+23
+00:01:01,440 --> 00:01:05,070
+EA Explorer: less copying between spreadsheets and slides,
+
+24
+00:01:05,070 --> 00:01:06,750
+and more real architecture.

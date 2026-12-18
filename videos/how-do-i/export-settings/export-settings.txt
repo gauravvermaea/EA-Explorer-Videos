@@ -1,0 +1,17 @@
+TITLE: How do I export settings to a file | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+The settings you tick, in one file for another site.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/export-settings.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to export settings to a file. Why does it matter? Setting up a new environment the same as an existing one by hand is slow and error-prone.
+Exporting the settings you tick gives one file another site can import, seeing every difference before it takes them. No content, people or secrets are ever in it. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin role. The goal: this site's settings are in a file another site can import. Let's do it together.
+First, we open System Admin, then Settings import and export.
+Next, we tick the parts.
+And finally, we press Export: download it, or put it on git.
+Done! This site's settings are in a file another site can import. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

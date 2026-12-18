@@ -1,0 +1,17 @@
+TITLE: How do I fill in a delivery template | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Bringing data in
+
+DESCRIPTION:
+Write your data so rows match: by type and name.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/fill-in-a-delivery-template.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Daniel, a developer in Protea's integration team, needs to fill in a delivery template. Why does it matter? Rows in a delivery are matched by type and name: an existing entity is updated, a new one added.
+Keeping the template's columns and allowed values means your file loads the first time. In TOGAF terms: Supports the content of phases B, C and D (baseline architectures), keeping the Architecture Landscape current from the systems that already know it. The goal: your data matches the model and loads cleanly. Let's do it together.
+First, we download the empty template (Import and export, Empty template).
+Next, one row per entity; an existing type and name is updated, a new one added.
+And finally, we keep the column names and drop-down values as they are.
+And that's it. Your data matches the model and loads cleanly. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

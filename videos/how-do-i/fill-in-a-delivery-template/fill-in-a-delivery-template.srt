@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,640
+Daniel, a developer in Protea's integration team,
+
+2
+00:00:03,640 --> 00:00:05,940
+needs to fill in a delivery template.
+
+3
+00:00:05,940 --> 00:00:07,120
+Why does it matter?
+
+4
+00:00:07,120 --> 00:00:10,100
+Rows in a delivery are matched by type and name:
+
+5
+00:00:10,100 --> 00:00:13,010
+an existing entity is updated, a new one added.
+
+6
+00:00:14,010 --> 00:00:17,740
+Keeping the template's columns and allowed values means your
+
+7
+00:00:17,740 --> 00:00:19,360
+file loads the first time.
+
+8
+00:00:19,360 --> 00:00:22,400
+In TOGAF terms: Supports the content of phases B,
+
+9
+00:00:22,400 --> 00:00:24,450
+C and D (baseline architectures),
+
+10
+00:00:24,450 --> 00:00:28,120
+keeping the Architecture Landscape current from the systems
+
+11
+00:00:28,120 --> 00:00:29,430
+that already know it.
+
+12
+00:00:29,430 --> 00:00:32,910
+The goal: your data matches the model and loads cleanly.
+
+13
+00:00:32,910 --> 00:00:34,210
+Let's do it together.
+
+14
+00:00:35,610 --> 00:00:39,070
+First, we download the empty template (Import and export,
+
+15
+00:00:39,070 --> 00:00:40,050
+Empty template).
+
+16
+00:00:41,710 --> 00:00:45,080
+Next, one row per entity; an existing type and name is
+
+17
+00:00:45,080 --> 00:00:46,650
+updated, a new one added.
+
+18
+00:00:48,050 --> 00:00:51,740
+And finally, we keep the column names and drop-down values as
+
+19
+00:00:51,740 --> 00:00:52,280
+they are.
+
+20
+00:00:53,880 --> 00:00:54,750
+And that's it.
+
+21
+00:00:54,750 --> 00:00:57,630
+Your data matches the model and loads cleanly.
+
+22
+00:00:57,630 --> 00:01:01,250
+Every field on this screen is explained on this task's own
+
+23
+00:01:01,250 --> 00:01:02,500
+page on the website.
+
+24
+00:01:02,500 --> 00:01:05,570
+EA Explorer: open-source enterprise architecture,
+
+25
+00:01:05,570 --> 00:01:06,750
+ready when you are.

@@ -1,0 +1,17 @@
+TITLE: How do I plan the migration from gaps | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Work packages and transition models from a gap analysis.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/plan-a-migration-from-gaps.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to plan the migration from gaps. Why does it matter? The migration wizard turns a gap analysis into work packages grouped into waves, and can make transition models for the states between today and the target.
+In TOGAF terms: Phase F, Migration Planning: transition architectures and the roadmap. Pieter needs the Model Admin role on the model. The goal: gaps become work packages and transition models. Let's do it together.
+First, we open Model Admin, then Wizards, Plan the migration from gaps.
+Next, we pick the gap analysis; group the gaps into work packages and waves.
+And finally, we confirm; transition models are made if you choose.
+And we're done. Gaps become work packages and transition models. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

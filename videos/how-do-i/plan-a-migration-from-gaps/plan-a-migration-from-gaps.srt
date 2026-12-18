@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,690
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,690 --> 00:00:05,950
+needs to plan the migration from gaps.
+
+3
+00:00:05,950 --> 00:00:07,080
+Why does it matter?
+
+4
+00:00:07,080 --> 00:00:10,640
+The migration wizard turns a gap analysis into work packages
+
+5
+00:00:10,640 --> 00:00:14,090
+grouped into waves, and can make transition models for the
+
+6
+00:00:14,090 --> 00:00:16,220
+states between today and the target.
+
+7
+00:00:17,220 --> 00:00:20,190
+In TOGAF terms: Phase F, Migration Planning:
+
+8
+00:00:20,190 --> 00:00:22,960
+transition architectures and the roadmap.
+
+9
+00:00:22,960 --> 00:00:26,130
+Pieter needs the Model Admin role on the model.
+
+10
+00:00:26,130 --> 00:00:30,040
+The goal: gaps become work packages and transition models.
+
+11
+00:00:30,040 --> 00:00:31,460
+Let's do it together.
+
+12
+00:00:32,860 --> 00:00:35,550
+First, we open Model Admin, then Wizards,
+
+13
+00:00:35,550 --> 00:00:37,450
+Plan the migration from gaps.
+
+14
+00:00:40,670 --> 00:00:44,200
+Next, we pick the gap analysis; group the gaps into work
+
+15
+00:00:44,200 --> 00:00:45,400
+packages and waves.
+
+16
+00:00:46,800 --> 00:00:50,290
+And finally, we confirm; transition models are made if you
+
+17
+00:00:50,290 --> 00:00:50,710
+choose.
+
+18
+00:00:52,310 --> 00:00:53,250
+And we're done.
+
+19
+00:00:53,250 --> 00:00:56,240
+Gaps become work packages and transition models.
+
+20
+00:00:56,240 --> 00:00:59,860
+Every field on this screen is explained on this task's own
+
+21
+00:00:59,860 --> 00:01:01,110
+page on the website.
+
+22
+00:01:01,110 --> 00:01:04,730
+EA Explorer: less copying between spreadsheets and slides,
+
+23
+00:01:04,730 --> 00:01:06,420
+and more real architecture.

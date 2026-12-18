@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,900
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,900 --> 00:00:05,610
+needs to silence a check during planned work.
+
+3
+00:00:05,610 --> 00:00:06,760
+Why does it matter?
+
+4
+00:00:06,760 --> 00:00:09,600
+During maintenance some checks fail on purpose.
+
+5
+00:00:10,600 --> 00:00:14,670
+Silencing them until a set time avoids false alarms; they come
+
+6
+00:00:14,670 --> 00:00:15,920
+back by themselves.
+
+7
+00:00:15,920 --> 00:00:18,220
+In TOGAF terms: Outside the method:
+
+8
+00:00:18,220 --> 00:00:22,030
+this keeps the tool that holds the Architecture Repository
+
+9
+00:00:22,030 --> 00:00:22,560
+running.
+
+10
+00:00:22,560 --> 00:00:25,580
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:25,580 --> 00:00:28,860
+The goal: a check stays quiet during planned work.
+
+12
+00:00:28,860 --> 00:00:30,240
+Let's do it together.
+
+13
+00:00:31,640 --> 00:00:34,140
+First, we open System Admin, then Running,
+
+14
+00:00:34,140 --> 00:00:35,680
+then Alerts and the check.
+
+15
+00:00:38,040 --> 00:00:40,450
+Next, we press Silence it until a time.
+
+16
+00:00:41,850 --> 00:00:44,820
+And finally, it starts alerting again by itself.
+
+17
+00:00:46,420 --> 00:00:47,290
+And that's it.
+
+18
+00:00:47,290 --> 00:00:49,790
+A check stays quiet during planned work.
+
+19
+00:00:49,790 --> 00:00:53,410
+Every field on this screen is explained on this task's own
+
+20
+00:00:53,410 --> 00:00:54,660
+page on the website.
+
+21
+00:00:54,660 --> 00:00:55,410
+EA Explorer.
+
+22
+00:00:55,410 --> 00:00:58,970
+Architecture you can trust, and decisions you can defend.

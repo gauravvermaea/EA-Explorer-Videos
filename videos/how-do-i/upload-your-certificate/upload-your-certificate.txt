@@ -1,0 +1,17 @@
+TITLE: How do I upload your organisation's certificate | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Security
+
+DESCRIPTION:
+Your own certificate on the front door, used at once.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/upload-your-certificate.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to upload your organisation's certificate. Why does it matter? Your organisation's own certificate on the front door removes browser warnings and meets security policy.
+It is checked and used at once, and the previous one is kept. In TOGAF terms: Outside the method: this protects the repository and who reaches it. Kagiso needs the Super Admin or IT Admin role. The goal: people see your organisation's certificate when they open EA Explorer. Let's do it together.
+First, we open System Admin, then Secrets.
+Next, we press Front door certificate: upload the certificate and its key.
+And finally, we read the checks; Use it. The one before is kept.
+Done! People see your organisation's certificate when they open EA Explorer. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

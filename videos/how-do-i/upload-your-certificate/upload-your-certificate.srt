@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:02,950
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,950 --> 00:00:05,920
+needs to upload your organisation's certificate.
+
+3
+00:00:05,920 --> 00:00:07,090
+Why does it matter?
+
+4
+00:00:07,090 --> 00:00:10,870
+Your organisation's own certificate on the front door removes
+
+5
+00:00:10,870 --> 00:00:13,530
+browser warnings and meets security policy.
+
+6
+00:00:14,530 --> 00:00:18,500
+It is checked and used at once, and the previous one is kept.
+
+7
+00:00:18,500 --> 00:00:20,790
+In TOGAF terms: Outside the method:
+
+8
+00:00:20,790 --> 00:00:23,910
+this protects the repository and who reaches it.
+
+9
+00:00:23,910 --> 00:00:26,910
+Kagiso needs the Super Admin or IT Admin role.
+
+10
+00:00:26,910 --> 00:00:30,950
+The goal: people see your organisation's certificate when they
+
+11
+00:00:30,950 --> 00:00:32,060
+open EA Explorer.
+
+12
+00:00:32,060 --> 00:00:33,430
+Let's do it together.
+
+13
+00:00:34,830 --> 00:00:37,750
+First, we open System Admin, then Secrets.
+
+14
+00:00:44,080 --> 00:00:46,280
+Next, we press Front door certificate:
+
+15
+00:00:46,280 --> 00:00:48,300
+upload the certificate and its key.
+
+16
+00:00:52,240 --> 00:00:54,620
+And finally, we read the checks; Use it.
+
+17
+00:00:54,620 --> 00:00:55,990
+The one before is kept.
+
+18
+00:01:00,070 --> 00:01:00,390
+Done!
+
+19
+00:01:00,390 --> 00:01:04,180
+People see your organisation's certificate when they open EA
+
+20
+00:01:04,180 --> 00:01:04,750
+Explorer.
+
+21
+00:01:04,750 --> 00:01:08,410
+Every field on this screen is explained on this task's own
+
+22
+00:01:08,410 --> 00:01:09,670
+page on the website.
+
+23
+00:01:09,670 --> 00:01:13,340
+EA Explorer: less copying between spreadsheets and slides,
+
+24
+00:01:13,340 --> 00:01:15,050
+and more real architecture.

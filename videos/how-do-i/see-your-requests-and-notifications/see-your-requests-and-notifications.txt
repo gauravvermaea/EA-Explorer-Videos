@@ -1,0 +1,17 @@
+TITLE: How do I see requests and notifications | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Getting around
+
+DESCRIPTION:
+What people asked of you, and what you are told.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-your-requests-and-notifications.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to see requests and notifications. Why does it matter? Work in EA Explorer reaches you from many places: a sign-off to give, a change sent back, a delivery to review, a question answered.
+Notifications gather all of them in one place, with requests that need you kept apart from news, so nothing addressed to you is missed. In TOGAF terms: General use of the tool, across every part of the Architecture Repository. The goal: you see what people asked of you and what you are told. Let's do it together.
+First, we open Home, then Notifications.
+Next, we open Requests to me for what needs you.
+And finally, we mark them done as you go.
+And we're done. You see what people asked of you and what you are told. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

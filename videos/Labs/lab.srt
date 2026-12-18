@@ -1,0 +1,243 @@
+1
+00:00:00,400 --> 00:00:03,474
+Want to try EA Explorer without installing anything?
+
+2
+00:00:03,474 --> 00:00:06,430
+The Lab gives you your own copy, with sample data,
+
+3
+00:00:06,430 --> 00:00:07,731
+right in your browser.
+
+4
+00:00:07,731 --> 00:00:10,746
+Here is how to open it, and how to come back to it.
+
+5
+00:00:11,946 --> 00:00:14,965
+On the EA Explorer website, press Launch the Lab,
+
+6
+00:00:14,965 --> 00:00:16,383
+at the top of any page.
+
+7
+00:00:17,583 --> 00:00:18,911
+Read the short notes.
+
+8
+00:00:18,911 --> 00:00:22,453
+You need a free GitHub account, and the Lab runs on your
+
+9
+00:00:22,453 --> 00:00:24,477
+account's free Codespaces hours.
+
+10
+00:00:24,477 --> 00:00:27,576
+Then press: I understand, open the Lab on GitHub.
+
+11
+00:00:28,776 --> 00:00:30,341
+GitHub asks you to sign in.
+
+12
+00:00:30,341 --> 00:00:32,371
+Type your GitHub name and password.
+
+13
+00:00:33,571 --> 00:00:36,493
+GitHub may email you a code to check it is you.
+
+14
+00:00:36,493 --> 00:00:38,296
+Type it in, and press Verify.
+
+15
+00:00:39,496 --> 00:00:41,354
+Then press Create new codespace.
+
+16
+00:00:41,354 --> 00:00:43,560
+It is made on your own GitHub account.
+
+17
+00:00:44,760 --> 00:00:45,639
+Now be patient.
+
+18
+00:00:45,639 --> 00:00:47,631
+The first start builds everything,
+
+19
+00:00:47,631 --> 00:00:50,091
+and takes about fifteen to twenty minutes.
+
+20
+00:00:51,291 --> 00:00:53,272
+An editor opens in your browser.
+
+21
+00:00:53,272 --> 00:00:54,449
+You do not need it.
+
+22
+00:00:54,449 --> 00:00:57,049
+EA Explorer is starting in the background.
+
+23
+00:00:58,249 --> 00:01:00,842
+While it starts, you may see: Disconnected,
+
+24
+00:01:00,842 --> 00:01:02,288
+attempting to reconnect.
+
+25
+00:01:02,288 --> 00:01:03,193
+That is normal.
+
+26
+00:01:03,193 --> 00:01:04,398
+Press Reload Window.
+
+27
+00:01:04,398 --> 00:01:06,147
+It can happen more than once.
+
+28
+00:01:07,347 --> 00:01:10,820
+When it is ready, the Ports tab at the bottom lists three
+
+29
+00:01:10,820 --> 00:01:11,186
+ports.
+
+30
+00:01:11,186 --> 00:01:13,319
+Port eight thousand is EA Explorer.
+
+31
+00:01:14,519 --> 00:01:17,778
+EA Explorer often opens in a new tab by itself.
+
+32
+00:01:17,778 --> 00:01:20,205
+If it does not, open the Ports tab,
+
+33
+00:01:20,205 --> 00:01:24,019
+point at port eight thousand, and press the globe icon:
+
+34
+00:01:24,019 --> 00:01:25,129
+Open in Browser.
+
+35
+00:01:26,329 --> 00:01:27,216
+And you are in.
+
+36
+00:01:27,216 --> 00:01:30,055
+There is no sign-in, you have full admin rights,
+
+37
+00:01:30,055 --> 00:01:32,775
+and the Protea Insurance sample data is there.
+
+38
+00:01:33,975 --> 00:01:37,100
+The status at the top right shows what is still loading.
+
+39
+00:01:37,100 --> 00:01:39,723
+The sample data comes in while you look around.
+
+40
+00:01:40,923 --> 00:01:43,995
+A few features, such as merge requests and backups,
+
+41
+00:01:43,995 --> 00:01:46,585
+are greyed out in the Lab to keep it light.
+
+42
+00:01:46,585 --> 00:01:49,537
+Everything else works as in the full EA Explorer.
+
+43
+00:01:50,737 --> 00:01:52,392
+Open a model from the menu.
+
+44
+00:01:52,392 --> 00:01:55,579
+Reference models and templates are ready to explore.
+
+45
+00:01:56,779 --> 00:01:58,788
+Here is the Banking reference model.
+
+46
+00:01:59,988 --> 00:02:03,127
+Its views, reports and metamodel are all there to try.
+
+47
+00:02:04,327 --> 00:02:07,278
+Coming back later is easy, and there are two ways.
+
+48
+00:02:07,278 --> 00:02:10,406
+The first: press Launch the Lab again on our website,
+
+49
+00:02:10,406 --> 00:02:13,888
+and GitHub offers to resume the codespace you already have.
+
+50
+00:02:15,088 --> 00:02:18,515
+The second way: go to github dot com slash codespaces,
+
+51
+00:02:18,515 --> 00:02:20,101
+where your Lab is listed.
+
+52
+00:02:21,301 --> 00:02:24,075
+Open its menu, and choose Open in Browser.
+
+53
+00:02:25,275 --> 00:02:28,304
+The second start is much quicker, only a few minutes,
+
+54
+00:02:28,304 --> 00:02:30,476
+and everything you did is still there.
+
+55
+00:02:30,476 --> 00:02:33,391
+If you see Disconnected, press Reload Window again.
+
+56
+00:02:34,591 --> 00:02:36,483
+When you have finished with the Lab,
+
+57
+00:02:36,483 --> 00:02:38,586
+delete the codespace from the same menu,
+
+58
+00:02:38,586 --> 00:02:40,478
+so it stops using your free storage.
+
+59
+00:02:41,678 --> 00:02:42,439
+EA Explorer.
+
+60
+00:02:42,439 --> 00:02:45,102
+Open source, and built for the whole team.
+
+61
+00:02:45,102 --> 00:02:48,272
+Launch the Lab from our website, and try it today.

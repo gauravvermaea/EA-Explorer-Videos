@@ -1,0 +1,17 @@
+TITLE: How do I see the architecture board | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Who sits on the board and what is waiting for it.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-the-architecture-board.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to see the architecture board. Why does it matter? The architecture board accepts the organisation's significant decisions.
+Its page shows its members and the records waiting for them. In TOGAF terms: Architecture governance: the architecture board. The goal: you see the board and what waits for it. Let's do it together.
+First, we open Enterprise Repository, then Architecture board.
+Next, we read its members and the records waiting.
+And finally, board members accept or reject records there.
+That's all it takes. You see the board and what waits for it. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

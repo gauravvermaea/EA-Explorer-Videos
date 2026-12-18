@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:02,900
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,900 --> 00:00:05,150
+needs to see the architecture board.
+
+3
+00:00:05,150 --> 00:00:06,330
+Why does it matter?
+
+4
+00:00:06,330 --> 00:00:10,130
+The architecture board accepts the organisation's significant
+
+5
+00:00:10,130 --> 00:00:10,750
+decisions.
+
+6
+00:00:11,750 --> 00:00:15,380
+Its page shows its members and the records waiting for them.
+
+7
+00:00:15,380 --> 00:00:17,800
+In TOGAF terms: Architecture governance:
+
+8
+00:00:17,800 --> 00:00:19,200
+the architecture board.
+
+9
+00:00:19,200 --> 00:00:22,220
+The goal: you see the board and what waits for it.
+
+10
+00:00:22,220 --> 00:00:23,490
+Let's do it together.
+
+11
+00:00:24,890 --> 00:00:28,940
+First, we open Enterprise Repository, then Architecture board.
+
+12
+00:00:30,510 --> 00:00:33,420
+Next, we read its members and the records waiting.
+
+13
+00:00:34,820 --> 00:00:38,310
+And finally, board members accept or reject records there.
+
+14
+00:00:39,910 --> 00:00:41,080
+That's all it takes.
+
+15
+00:00:41,080 --> 00:00:43,430
+You see the board and what waits for it.
+
+16
+00:00:43,430 --> 00:00:46,840
+Every field on this screen is explained on this task's own
+
+17
+00:00:46,840 --> 00:00:48,010
+page on the website.
+
+18
+00:00:48,010 --> 00:00:51,540
+EA Explorer: your whole architecture practice, in one place.
+
+19
+00:00:51,540 --> 00:00:54,010
+Open source, and built for the whole team.

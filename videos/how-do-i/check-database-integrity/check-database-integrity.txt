@@ -1,0 +1,17 @@
+TITLE: How do I check the database's integrity | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Indexes, tables, constraints and sequences checked; safe fixes only when switched on.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/check-database-integrity.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to check the database's integrity. Why does it matter? Integrity checks look for problems under the surface: broken indexes, constraint breaches, sequences out of step.
+They run weekly and after every restore; running one now is wise before an upgrade or after an incident. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: you know the databases are sound. Let's do it together.
+First, we open System Admin, then Database maintenance.
+Next, we press Check the integrity now.
+And finally, we read the findings; anything that touches rows waits for a Super Admin.
+And that's it. You know the databases are sound. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

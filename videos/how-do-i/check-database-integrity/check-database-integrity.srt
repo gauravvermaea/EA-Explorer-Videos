@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,020
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,020 --> 00:00:05,570
+needs to check the database's integrity.
+
+3
+00:00:05,570 --> 00:00:06,770
+Why does it matter?
+
+4
+00:00:06,770 --> 00:00:10,150
+Integrity checks look for problems under the surface:
+
+5
+00:00:10,150 --> 00:00:13,900
+broken indexes, constraint breaches, sequences out of step.
+
+6
+00:00:14,900 --> 00:00:18,720
+They run weekly and after every restore; running one now is
+
+7
+00:00:18,720 --> 00:00:21,560
+wise before an upgrade or after an incident.
+
+8
+00:00:21,560 --> 00:00:23,830
+In TOGAF terms: Outside the method:
+
+9
+00:00:23,830 --> 00:00:27,580
+this keeps the tool that holds the Architecture Repository
+
+10
+00:00:27,580 --> 00:00:28,090
+running.
+
+11
+00:00:28,090 --> 00:00:31,070
+Kagiso needs the Super Admin or IT Admin role.
+
+12
+00:00:31,070 --> 00:00:33,850
+The goal: you know the databases are sound.
+
+13
+00:00:33,850 --> 00:00:35,210
+Let's do it together.
+
+14
+00:00:36,610 --> 00:00:40,250
+First, we open System Admin, then Database maintenance.
+
+15
+00:00:43,240 --> 00:00:45,560
+Next, we press Check the integrity now.
+
+16
+00:00:46,960 --> 00:00:50,660
+And finally, we read the findings; anything that touches rows
+
+17
+00:00:50,660 --> 00:00:52,120
+waits for a Super Admin.
+
+18
+00:00:53,720 --> 00:00:54,590
+And that's it.
+
+19
+00:00:54,590 --> 00:00:56,650
+You know the databases are sound.
+
+20
+00:00:56,650 --> 00:01:00,250
+Every field on this screen is explained on this task's own
+
+21
+00:01:00,250 --> 00:01:01,500
+page on the website.
+
+22
+00:01:01,500 --> 00:01:02,250
+EA Explorer.
+
+23
+00:01:02,250 --> 00:01:05,790
+Architecture you can trust, and decisions you can defend.

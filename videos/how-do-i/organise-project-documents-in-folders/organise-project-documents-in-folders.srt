@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:02,980
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,980 --> 00:00:06,010
+needs to organise project documents in folders.
+
+3
+00:00:06,010 --> 00:00:07,230
+Why does it matter?
+
+4
+00:00:07,230 --> 00:00:10,900
+A project can gather hundreds of documents over its life.
+
+5
+00:00:11,900 --> 00:00:14,920
+Folders, arranged the way your team thinks (by phase,
+
+6
+00:00:14,920 --> 00:00:17,830
+by workstream, by stakeholder), keep them in order,
+
+7
+00:00:17,830 --> 00:00:21,260
+so people find what they need without asking and new joiners
+
+8
+00:00:21,260 --> 00:00:23,140
+can see how the work is laid out.
+
+9
+00:00:23,140 --> 00:00:25,600
+In TOGAF terms: The ADM itself: the phases,
+
+10
+00:00:25,600 --> 00:00:29,080
+steps, deliverables and sign-offs of an architecture project.
+
+11
+00:00:29,080 --> 00:00:32,220
+Ravi needs a role on the project (Architect or higher).
+
+12
+00:00:32,220 --> 00:00:34,780
+The goal: project documents are easy to find.
+
+13
+00:00:34,780 --> 00:00:35,980
+Let's do it together.
+
+14
+00:00:37,380 --> 00:00:39,770
+First, we open the project's documents.
+
+15
+00:00:41,170 --> 00:00:44,380
+Next, we press A new folder: name it and where it sits.
+
+16
+00:00:48,300 --> 00:00:51,830
+And finally, we move documents into it; Rename or move it
+
+17
+00:00:51,830 --> 00:00:52,200
+later.
+
+18
+00:00:56,300 --> 00:00:56,610
+Done!
+
+19
+00:00:56,610 --> 00:00:58,810
+Project documents are easy to find.
+
+20
+00:00:58,810 --> 00:01:02,450
+Every field on this screen is explained on this task's own
+
+21
+00:01:02,450 --> 00:01:03,710
+page on the website.
+
+22
+00:01:03,710 --> 00:01:07,350
+That's EA Explorer: from the first question to the board's
+
+23
+00:01:07,350 --> 00:01:09,050
+decision, all in one place.

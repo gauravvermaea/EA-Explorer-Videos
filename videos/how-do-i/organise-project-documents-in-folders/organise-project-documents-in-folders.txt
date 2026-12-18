@@ -1,0 +1,17 @@
+TITLE: How do I organise project documents in folders | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Folders to keep documents tidy.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/organise-project-documents-in-folders.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to organise project documents in folders. Why does it matter? A project can gather hundreds of documents over its life.
+Folders, arranged the way your team thinks (by phase, by workstream, by stakeholder), keep them in order, so people find what they need without asking and new joiners can see how the work is laid out. In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. Ravi needs a role on the project (Architect or higher). The goal: project documents are easy to find. Let's do it together.
+First, we open the project's documents.
+Next, we press A new folder: name it and where it sits.
+And finally, we move documents into it; Rename or move it later.
+Done! Project documents are easy to find. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

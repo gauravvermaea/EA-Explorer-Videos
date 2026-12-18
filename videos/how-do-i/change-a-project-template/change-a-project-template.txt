@@ -1,0 +1,17 @@
+TITLE: How do I change a project template | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+What a template sets up for new projects.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/change-a-project-template.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to change a project template. Why does it matter? A project template decides what a new project of its kind looks like: phases, steps, deliverables, settings.
+Changing it improves every future project of that kind; projects already started are not touched. In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. Thabo needs the Library Admin role. The goal: new projects of a kind start set up the way your organisation works. Let's do it together.
+First, we open Project Admin, then Project templates.
+Next, we press Change a project template: edit its decisions or settings.
+And finally, we press Save. Projects already made are not changed.
+And that's it. New projects of a kind start set up the way your organisation works. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

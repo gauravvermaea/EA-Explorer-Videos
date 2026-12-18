@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,480
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,480 --> 00:00:05,720
+needs to change a project template.
+
+3
+00:00:05,720 --> 00:00:06,930
+Why does it matter?
+
+4
+00:00:06,930 --> 00:00:10,580
+A project template decides what a new project of its kind
+
+5
+00:00:10,580 --> 00:00:13,780
+looks like: phases, steps, deliverables, settings.
+
+6
+00:00:14,780 --> 00:00:18,260
+Changing it improves every future project of that kind;
+
+7
+00:00:18,260 --> 00:00:20,850
+projects already started are not touched.
+
+8
+00:00:20,850 --> 00:00:23,570
+In TOGAF terms: The ADM itself: the phases,
+
+9
+00:00:23,570 --> 00:00:27,430
+steps, deliverables and sign-offs of an architecture project.
+
+10
+00:00:27,430 --> 00:00:29,640
+Thabo needs the Library Admin role.
+
+11
+00:00:29,640 --> 00:00:33,310
+The goal: new projects of a kind start set up the way your
+
+12
+00:00:33,310 --> 00:00:34,510
+organisation works.
+
+13
+00:00:34,510 --> 00:00:35,840
+Let's do it together.
+
+14
+00:00:37,240 --> 00:00:40,570
+First, we open Project Admin, then Project templates.
+
+15
+00:00:43,490 --> 00:00:45,980
+Next, we press Change a project template:
+
+16
+00:00:45,980 --> 00:00:47,860
+edit its decisions or settings.
+
+17
+00:00:51,750 --> 00:00:53,440
+And finally, we press Save.
+
+18
+00:00:53,440 --> 00:00:55,830
+Projects already made are not changed.
+
+19
+00:00:59,960 --> 00:01:00,840
+And that's it.
+
+20
+00:01:00,840 --> 00:01:04,660
+New projects of a kind start set up the way your organisation
+
+21
+00:01:04,660 --> 00:01:05,040
+works.
+
+22
+00:01:05,040 --> 00:01:08,680
+Every field on this screen is explained on this task's own
+
+23
+00:01:08,680 --> 00:01:09,930
+page on the website.
+
+24
+00:01:09,930 --> 00:01:13,010
+EA Explorer: open-source enterprise architecture,
+
+25
+00:01:13,010 --> 00:01:14,200
+ready when you are.

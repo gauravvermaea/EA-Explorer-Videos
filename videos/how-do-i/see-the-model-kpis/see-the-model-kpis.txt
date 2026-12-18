@@ -1,0 +1,16 @@
+TITLE: How do I see a model's KPIs | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+The model's key figures month by month and at every tag.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-the-model-kpis.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to see a model's KPIs. Why does it matter? KPIs are kept every month and at every tag, so you see not just where things stand but which way they are moving.
+In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. The goal: you see a model's key figures and their trend. Let's do it together.
+First, we open the model, Reports, then KPIs.
+And finally, we click a KPI for its trend and breakdown.
+That's all it takes. You see a model's key figures and their trend. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

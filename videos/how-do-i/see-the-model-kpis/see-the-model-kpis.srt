@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:02,960
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,960 --> 00:00:04,740
+needs to see a model's KPIs.
+
+3
+00:00:04,740 --> 00:00:05,960
+Why does it matter?
+
+4
+00:00:05,960 --> 00:00:08,700
+KPIs are kept every month and at every tag,
+
+5
+00:00:08,700 --> 00:00:12,590
+so you see not just where things stand but which way they are
+
+6
+00:00:12,590 --> 00:00:13,030
+moving.
+
+7
+00:00:14,030 --> 00:00:17,200
+In TOGAF terms: Architecture views and viewpoints:
+
+8
+00:00:17,200 --> 00:00:20,120
+artifacts that address stakeholders' concerns,
+
+9
+00:00:20,120 --> 00:00:21,200
+in any ADM phase.
+
+10
+00:00:21,200 --> 00:00:24,760
+The goal: you see a model's key figures and their trend.
+
+11
+00:00:24,760 --> 00:00:26,090
+Let's do it together.
+
+12
+00:00:27,490 --> 00:00:30,820
+First, we open the model, Reports, then KPIs.
+
+13
+00:00:33,990 --> 00:00:37,570
+And finally, we click a KPI for its trend and breakdown.
+
+14
+00:00:39,170 --> 00:00:40,390
+That's all it takes.
+
+15
+00:00:40,390 --> 00:00:43,210
+You see a model's key figures and their trend.
+
+16
+00:00:43,210 --> 00:00:46,760
+Every field on this screen is explained on this task's own
+
+17
+00:00:46,760 --> 00:00:47,990
+page on the website.
+
+18
+00:00:47,990 --> 00:00:51,540
+EA Explorer: less copying between spreadsheets and slides,
+
+19
+00:00:51,540 --> 00:00:53,190
+and more real architecture.

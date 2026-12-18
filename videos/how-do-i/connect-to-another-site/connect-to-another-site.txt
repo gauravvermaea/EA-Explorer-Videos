@@ -1,0 +1,17 @@
+TITLE: How do I connect to another EA Explorer site | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+See another site's models from this one.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/connect-to-another-site.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to connect to another EA Explorer site. Why does it matter? Large organisations sometimes run more than one site: by region, or for testing.
+Connecting lets you reach another site's models from this one without signing in separately each time. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. The goal: you can see another EA Explorer site's models from here. Let's do it together.
+First, we open Sites, then Connect to a site.
+Next, its address and your sign-in there.
+And finally, it is listed under My remote instances.
+Done! You can see another EA Explorer site's models from here. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

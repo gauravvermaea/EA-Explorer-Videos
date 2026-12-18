@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,120
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,120 --> 00:00:06,100
+needs to connect to another EA Explorer site.
+
+3
+00:00:06,100 --> 00:00:07,370
+Why does it matter?
+
+4
+00:00:07,370 --> 00:00:10,880
+Large organisations sometimes run more than one site:
+
+5
+00:00:10,880 --> 00:00:12,600
+by region, or for testing.
+
+6
+00:00:13,600 --> 00:00:17,330
+Connecting lets you reach another site's models from this one
+
+7
+00:00:17,330 --> 00:00:19,780
+without signing in separately each time.
+
+8
+00:00:19,780 --> 00:00:21,920
+In TOGAF terms: Outside the method:
+
+9
+00:00:21,920 --> 00:00:25,460
+this keeps the tool that holds the Architecture Repository
+
+10
+00:00:25,460 --> 00:00:25,950
+running.
+
+11
+00:00:25,950 --> 00:00:29,620
+The goal: you can see another EA Explorer site's models from
+
+12
+00:00:29,620 --> 00:00:29,930
+here.
+
+13
+00:00:29,930 --> 00:00:31,210
+Let's do it together.
+
+14
+00:00:32,610 --> 00:00:35,320
+First, we open Sites, then Connect to a site.
+
+15
+00:00:36,720 --> 00:00:38,970
+Next, its address and your sign-in there.
+
+16
+00:00:40,370 --> 00:00:43,690
+And finally, it is listed under My remote instances.
+
+17
+00:00:47,770 --> 00:00:48,090
+Done!
+
+18
+00:00:48,090 --> 00:00:51,630
+You can see another EA Explorer site's models from here.
+
+19
+00:00:51,630 --> 00:00:55,300
+Every field on this screen is explained on this task's own
+
+20
+00:00:55,300 --> 00:00:56,560
+page on the website.
+
+21
+00:00:56,560 --> 00:00:59,660
+EA Explorer: open-source enterprise architecture,
+
+22
+00:00:59,660 --> 00:01:00,870
+ready when you are.

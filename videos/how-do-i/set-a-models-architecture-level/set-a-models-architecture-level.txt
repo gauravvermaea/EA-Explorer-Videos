@@ -1,0 +1,17 @@
+TITLE: How do I set a model's architecture level | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Strategic, segment, capability or transition: where it sits in the repository.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/set-a-models-architecture-level.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to set a model's architecture level. Why does it matter? Strategic, segment, capability or transition: the level tells people what a model covers and places it in the Architecture Repository.
+In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Admin role on the model. The goal: a model sits at the right level of the Architecture Landscape. Let's do it together.
+First, we open the model and its properties.
+Next, we choose the level.
+And finally, we press Save; it is listed under that level in the Architecture Repository.
+And that's it. A model sits at the right level of the Architecture Landscape. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

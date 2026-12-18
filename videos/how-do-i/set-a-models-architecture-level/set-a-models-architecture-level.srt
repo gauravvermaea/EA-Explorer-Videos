@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,850
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,850 --> 00:00:06,470
+needs to set a model's architecture level.
+
+3
+00:00:06,470 --> 00:00:07,650
+Why does it matter?
+
+4
+00:00:07,650 --> 00:00:10,460
+Strategic, segment, capability or transition:
+
+5
+00:00:10,460 --> 00:00:14,150
+the level tells people what a model covers and places it in
+
+6
+00:00:14,150 --> 00:00:15,900
+the Architecture Repository.
+
+7
+00:00:16,900 --> 00:00:20,810
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+8
+00:00:20,810 --> 00:00:23,650
+Repository: the models at strategic, segment,
+
+9
+00:00:23,650 --> 00:00:25,730
+capability and transition levels.
+
+10
+00:00:25,730 --> 00:00:28,690
+Pieter needs the Model Admin role on the model.
+
+11
+00:00:28,690 --> 00:00:32,530
+The goal: a model sits at the right level of the Architecture
+
+12
+00:00:32,530 --> 00:00:33,160
+Landscape.
+
+13
+00:00:33,160 --> 00:00:34,490
+Let's do it together.
+
+14
+00:00:35,890 --> 00:00:38,440
+First, we open the model and its properties.
+
+15
+00:00:39,840 --> 00:00:41,370
+Next, we choose the level.
+
+16
+00:00:42,770 --> 00:00:46,370
+And finally, we press Save; it is listed under that level in
+
+17
+00:00:46,370 --> 00:00:48,050
+the Architecture Repository.
+
+18
+00:00:52,020 --> 00:00:52,870
+And that's it.
+
+19
+00:00:52,870 --> 00:00:56,640
+A model sits at the right level of the Architecture Landscape.
+
+20
+00:00:56,640 --> 00:01:00,160
+Every field on this screen is explained on this task's own
+
+21
+00:01:00,160 --> 00:01:01,380
+page on the website.
+
+22
+00:01:01,380 --> 00:01:04,900
+EA Explorer: less copying between spreadsheets and slides,
+
+23
+00:01:04,900 --> 00:01:06,550
+and more real architecture.

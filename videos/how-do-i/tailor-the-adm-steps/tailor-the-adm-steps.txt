@@ -1,0 +1,17 @@
+TITLE: How do I tailor a project's ADM steps | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Remove steps that do not apply, with a reason, and add your own.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/tailor-the-adm-steps.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to tailor a project's ADM steps. Why does it matter? The ADM is meant to be tailored.
+Removing steps that do not apply, with a reason, and adding your own makes the method fit the project without losing the record of why. In TOGAF terms: Tailoring the ADM, as the standard expects every organisation to do. Thabo needs the Project Admin role on the project. The goal: the project runs the steps it needs, with reasons for the rest. Let's do it together.
+First, we open the project, Steps.
+Next, for a step that does not apply, remove it and give the reason.
+And finally, we press Add a step to a phase; your steps are marked as the project's own.
+Done! The project runs the steps it needs, with reasons for the rest. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

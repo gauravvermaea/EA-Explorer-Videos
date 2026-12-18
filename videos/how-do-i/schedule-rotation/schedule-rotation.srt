@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:03,090
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,090 --> 00:00:06,290
+needs to rotate passwords and keys on a schedule.
+
+3
+00:00:06,290 --> 00:00:07,530
+Why does it matter?
+
+4
+00:00:07,530 --> 00:00:11,390
+Regular rotation limits how long a leaked secret is useful.
+
+5
+00:00:12,390 --> 00:00:16,080
+Scheduling it means it happens without anyone remembering,
+
+6
+00:00:16,080 --> 00:00:19,080
+with the maintenance page warning when it runs.
+
+7
+00:00:19,080 --> 00:00:21,300
+In TOGAF terms: Outside the method:
+
+8
+00:00:21,300 --> 00:00:24,360
+this protects the repository and who reaches it.
+
+9
+00:00:24,360 --> 00:00:26,520
+Kagiso needs the Super Admin role.
+
+10
+00:00:26,520 --> 00:00:29,710
+The goal: passwords and keys change on a schedule.
+
+11
+00:00:29,710 --> 00:00:31,040
+Let's do it together.
+
+12
+00:00:32,440 --> 00:00:36,000
+First, we open System Admin, then Secrets, Schedule.
+
+13
+00:00:45,890 --> 00:00:49,300
+Next, we choose monthly, every three months, or one time.
+
+14
+00:00:50,700 --> 00:00:54,050
+And finally, we press Save; the maintenance page warning is
+
+15
+00:00:54,050 --> 00:00:55,130
+shown when it runs.
+
+16
+00:00:59,310 --> 00:01:00,230
+And we're done.
+
+17
+00:01:00,230 --> 00:01:02,700
+Passwords and keys change on a schedule.
+
+18
+00:01:02,700 --> 00:01:06,280
+Every field on this screen is explained on this task's own
+
+19
+00:01:06,280 --> 00:01:07,510
+page on the website.
+
+20
+00:01:07,510 --> 00:01:11,080
+That's EA Explorer: from the first question to the board's
+
+21
+00:01:11,080 --> 00:01:12,750
+decision, all in one place.

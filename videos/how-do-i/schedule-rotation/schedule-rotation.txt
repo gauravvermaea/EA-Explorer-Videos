@@ -1,0 +1,17 @@
+TITLE: How do I rotate passwords and keys on a schedule | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Security
+
+DESCRIPTION:
+Every one changed monthly, every three months, or once at a time.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/schedule-rotation.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to rotate passwords and keys on a schedule. Why does it matter? Regular rotation limits how long a leaked secret is useful.
+Scheduling it means it happens without anyone remembering, with the maintenance page warning when it runs. In TOGAF terms: Outside the method: this protects the repository and who reaches it. Kagiso needs the Super Admin role. The goal: passwords and keys change on a schedule. Let's do it together.
+First, we open System Admin, then Secrets, Schedule.
+Next, we choose monthly, every three months, or one time.
+And finally, we press Save; the maintenance page warning is shown when it runs.
+And we're done. Passwords and keys change on a schedule. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

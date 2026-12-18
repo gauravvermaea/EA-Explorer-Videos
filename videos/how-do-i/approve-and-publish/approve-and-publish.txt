@@ -1,0 +1,17 @@
+TITLE: How do I approve and publish a library model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Industry models
+
+DESCRIPTION:
+As Library Admin: publish a version, or reject it with a reason.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/approve-and-publish.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Fatima, an industry specialist, needs to approve and publish a library model. Why does it matter? Library models are what others build on, so they are checked before they are published.
+As Library Admin you are the quality gate: publish what is sound, and send back what is not with a clear reason. In TOGAF terms: The Enterprise Continuum: moving from generic and industry architectures to your organisation's own, and back as reusable references. Fatima needs the Library Admin role. The goal: a library model is published for everyone, or sent back. Let's do it together.
+First, we open Model Admin, then Wizards, Approve and publish.
+Next, we open the request; read the changes.
+And finally, we press Publish, or reject with a reason (it can be opened again).
+And there it is. A library model is published for everyone, or sent back. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

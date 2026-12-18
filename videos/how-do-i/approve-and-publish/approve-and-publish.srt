@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:04,210
+Fatima, an industry specialist, needs to approve and publish a
+
+2
+00:00:04,210 --> 00:00:05,020
+library model.
+
+3
+00:00:05,020 --> 00:00:06,130
+Why does it matter?
+
+4
+00:00:06,130 --> 00:00:08,460
+Library models are what others build on,
+
+5
+00:00:08,460 --> 00:00:11,130
+so they are checked before they are published.
+
+6
+00:00:12,130 --> 00:00:14,740
+As Library Admin you are the quality gate:
+
+7
+00:00:14,740 --> 00:00:18,520
+publish what is sound, and send back what is not with a clear
+
+8
+00:00:18,520 --> 00:00:18,960
+reason.
+
+9
+00:00:18,960 --> 00:00:21,500
+In TOGAF terms: The Enterprise Continuum:
+
+10
+00:00:21,500 --> 00:00:24,850
+moving from generic and industry architectures to your
+
+11
+00:00:24,850 --> 00:00:28,080
+organisation's own, and back as reusable references.
+
+12
+00:00:28,080 --> 00:00:30,310
+Fatima needs the Library Admin role.
+
+13
+00:00:30,310 --> 00:00:33,540
+The goal: a library model is published for everyone,
+
+14
+00:00:33,540 --> 00:00:34,340
+or sent back.
+
+15
+00:00:34,340 --> 00:00:35,650
+Let's do it together.
+
+16
+00:00:37,050 --> 00:00:40,940
+First, we open Model Admin, then Wizards, Approve and publish.
+
+17
+00:00:46,990 --> 00:00:49,780
+Next, we open the request; read the changes.
+
+18
+00:00:51,180 --> 00:00:54,710
+And finally, we press Publish, or reject with a reason (it can
+
+19
+00:00:54,710 --> 00:00:55,680
+be opened again).
+
+20
+00:00:59,750 --> 00:01:00,750
+And there it is.
+
+21
+00:01:00,750 --> 00:01:04,270
+A library model is published for everyone, or sent back.
+
+22
+00:01:04,270 --> 00:01:07,910
+Every field on this screen is explained on this task's own
+
+23
+00:01:07,910 --> 00:01:09,160
+page on the website.
+
+24
+00:01:09,160 --> 00:01:12,930
+EA Explorer: your whole architecture practice, in one place.
+
+25
+00:01:12,930 --> 00:01:15,560
+Open source, and built for the whole team.

@@ -1,0 +1,17 @@
+TITLE: How do I find your way round the Architecture Repository | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+The landscape, reference library, governance log and standards in one place.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/use-the-architecture-repository.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to find your way round the Architecture Repository. Why does it matter? The Architecture Repository is where everything the practice produces lives.
+Knowing its parts means you find what exists before creating it again. In TOGAF terms: The Architecture Repository. The goal: you find your way round the whole architecture record. Let's do it together.
+First, we open Enterprise Repository, then The Architecture Repository.
+Next, we pick a part: landscape, reference library, governance log, standards, capability.
+And finally, we open an item.
+That's all it takes. You find your way round the whole architecture record. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

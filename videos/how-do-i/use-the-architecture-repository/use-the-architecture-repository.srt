@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,870
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,870 --> 00:00:06,380
+needs to find your way round the Architecture Repository.
+
+3
+00:00:06,380 --> 00:00:07,550
+Why does it matter?
+
+4
+00:00:07,550 --> 00:00:11,240
+The Architecture Repository is where everything the practice
+
+5
+00:00:11,240 --> 00:00:12,160
+produces lives.
+
+6
+00:00:13,160 --> 00:00:16,850
+Knowing its parts means you find what exists before creating
+
+7
+00:00:16,850 --> 00:00:17,400
+it again.
+
+8
+00:00:17,400 --> 00:00:20,110
+In TOGAF terms: The Architecture Repository.
+
+9
+00:00:20,110 --> 00:00:23,550
+The goal: you find your way round the whole architecture
+
+10
+00:00:23,550 --> 00:00:23,990
+record.
+
+11
+00:00:23,990 --> 00:00:25,280
+Let's do it together.
+
+12
+00:00:26,680 --> 00:00:29,180
+First, we open Enterprise Repository,
+
+13
+00:00:29,180 --> 00:00:31,420
+then The Architecture Repository.
+
+14
+00:00:35,340 --> 00:00:38,710
+Next, we pick a part: landscape, reference library,
+
+15
+00:00:38,710 --> 00:00:41,210
+governance log, standards, capability.
+
+16
+00:00:42,610 --> 00:00:44,570
+And finally, we open an item.
+
+17
+00:00:46,170 --> 00:00:47,360
+That's all it takes.
+
+18
+00:00:47,360 --> 00:00:50,570
+You find your way round the whole architecture record.
+
+19
+00:00:50,570 --> 00:00:54,010
+Every field on this screen is explained on this task's own
+
+20
+00:00:54,010 --> 00:00:55,200
+page on the website.
+
+21
+00:00:55,200 --> 00:00:55,910
+EA Explorer.
+
+22
+00:00:55,910 --> 00:00:59,300
+Architecture you can trust, and decisions you can defend.

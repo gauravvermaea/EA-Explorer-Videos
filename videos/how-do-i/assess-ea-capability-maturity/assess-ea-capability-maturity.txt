@@ -1,0 +1,17 @@
+TITLE: How do I assess EA capability maturity | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Surveys and maturity
+
+DESCRIPTION:
+Score the architecture practice and see where it grows.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/assess-ea-capability-maturity.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to assess EA capability maturity. Why does it matter? A maturity assessment scores the practice on its elements (governance, method, skills, tools and others) at levels from initial to optimised.
+Done regularly it shows progress and tells you where investment helps most. In TOGAF terms: The Preliminary phase and the architecture capability: gathering what people know and judging the maturity of the practice. Thabo needs the right to manage maturity. The goal: you know how mature the architecture practice is and where to grow it. Let's do it together.
+First, we open Project Admin, then EA capability maturity.
+Next, score each area, with evidence.
+And finally, we read the result against the last time.
+And that's it. You know how mature the architecture practice is and where to grow it. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

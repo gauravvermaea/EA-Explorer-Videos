@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,570
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,570 --> 00:00:06,150
+needs to assess EA capability maturity.
+
+3
+00:00:06,150 --> 00:00:07,400
+Why does it matter?
+
+4
+00:00:07,400 --> 00:00:11,170
+A maturity assessment scores the practice on its elements
+
+5
+00:00:11,170 --> 00:00:15,200
+(governance, method, skills, tools and others) at levels from
+
+6
+00:00:15,200 --> 00:00:16,590
+initial to optimised.
+
+7
+00:00:17,590 --> 00:00:20,650
+Done regularly it shows progress and tells you where
+
+8
+00:00:20,650 --> 00:00:21,940
+investment helps most.
+
+9
+00:00:21,940 --> 00:00:25,350
+In TOGAF terms: The Preliminary phase and the architecture
+
+10
+00:00:25,350 --> 00:00:28,530
+capability: gathering what people know and judging the
+
+11
+00:00:28,530 --> 00:00:30,000
+maturity of the practice.
+
+12
+00:00:30,000 --> 00:00:32,410
+Thabo needs the right to manage maturity.
+
+13
+00:00:32,410 --> 00:00:36,060
+The goal: you know how mature the architecture practice is and
+
+14
+00:00:36,060 --> 00:00:37,060
+where to grow it.
+
+15
+00:00:37,060 --> 00:00:38,290
+Let's do it together.
+
+16
+00:00:39,690 --> 00:00:43,740
+First, we open Project Admin, then EA capability maturity.
+
+17
+00:00:45,150 --> 00:00:47,540
+Next, score each area, with evidence.
+
+18
+00:00:48,940 --> 00:00:52,080
+And finally, we read the result against the last time.
+
+19
+00:00:53,680 --> 00:00:54,530
+And that's it.
+
+20
+00:00:54,530 --> 00:00:58,230
+You know how mature the architecture practice is and where to
+
+21
+00:00:58,230 --> 00:00:58,720
+grow it.
+
+22
+00:00:58,720 --> 00:01:02,240
+Every field on this screen is explained on this task's own
+
+23
+00:01:02,240 --> 00:01:03,450
+page on the website.
+
+24
+00:01:03,450 --> 00:01:06,420
+EA Explorer: open-source enterprise architecture,
+
+25
+00:01:06,420 --> 00:01:07,580
+ready when you are.

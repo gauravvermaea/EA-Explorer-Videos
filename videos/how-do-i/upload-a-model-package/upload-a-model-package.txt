@@ -1,0 +1,17 @@
+TITLE: How do I upload a model package | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+A package from this or another installation, placed where you choose.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/upload-a-model-package.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to upload a model package. Why does it matter? A model package from this or another installation can be uploaded as a new model or over the one it came from.
+It is how models move between sites. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Creator or Library Admin role. The goal: a model from a package is here. Let's do it together.
+First, we open Model Admin, then Wizards and choose Upload a model.
+Next, we choose the file (or take it from git).
+And finally, as a new model, or over the model it came from; Upload.
+And there it is. A model from a package is here. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

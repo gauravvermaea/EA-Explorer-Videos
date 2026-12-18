@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,720
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,720 --> 00:00:05,640
+needs to upload a model package.
+
+3
+00:00:05,640 --> 00:00:06,780
+Why does it matter?
+
+4
+00:00:06,780 --> 00:00:10,150
+A model package from this or another installation can be
+
+5
+00:00:10,150 --> 00:00:13,330
+uploaded as a new model or over the one it came from.
+
+6
+00:00:14,330 --> 00:00:16,670
+It is how models move between sites.
+
+7
+00:00:16,670 --> 00:00:20,700
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+8
+00:00:20,700 --> 00:00:23,620
+Repository: the models at strategic, segment,
+
+9
+00:00:23,620 --> 00:00:25,770
+capability and transition levels.
+
+10
+00:00:25,770 --> 00:00:29,210
+Pieter needs the Model Creator or Library Admin role.
+
+11
+00:00:29,210 --> 00:00:31,880
+The goal: a model from a package is here.
+
+12
+00:00:31,880 --> 00:00:33,240
+Let's do it together.
+
+13
+00:00:34,640 --> 00:00:38,490
+First, we open Model Admin, then Wizards and choose Upload a
+
+14
+00:00:38,490 --> 00:00:38,870
+model.
+
+15
+00:00:42,450 --> 00:00:45,140
+Next, we choose the file (or take it from git).
+
+16
+00:00:46,540 --> 00:00:50,110
+And finally, as a new model, or over the model it came from;
+
+17
+00:00:50,110 --> 00:00:50,530
+Upload.
+
+18
+00:00:52,130 --> 00:00:53,140
+And there it is.
+
+19
+00:00:53,140 --> 00:00:55,100
+A model from a package is here.
+
+20
+00:00:55,100 --> 00:00:58,770
+Every field on this screen is explained on this task's own
+
+21
+00:00:58,770 --> 00:01:00,040
+page on the website.
+
+22
+00:01:00,040 --> 00:01:00,800
+EA Explorer.
+
+23
+00:01:00,800 --> 00:01:04,410
+Architecture you can trust, and decisions you can defend.

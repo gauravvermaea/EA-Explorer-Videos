@@ -1,0 +1,17 @@
+TITLE: How do I add your own KPI | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+A count or a sum with a filter, kept month by month.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-your-own-kpi.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to add your own KPI. Why does it matter? KPIs show how the architecture changes over time: how many applications are past end of life, how much cost sits in duplicated capabilities.
+Your own KPI counts or sums what matters to your organisation, kept every month and at every tag so the trend is visible. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. Pieter needs the Model Admin role on the model. The goal: a figure you care about is kept month by month. Let's do it together.
+First, we open the model, Reports, then KPIs.
+Next, we add a KPI: what it counts or sums, and its filter.
+And finally, we press Save; it is kept on the 1st of each month and at every tag.
+Done! A figure you care about is kept month by month. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

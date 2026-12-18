@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,980
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,980 --> 00:00:05,670
+needs to add your own KPI.
+
+3
+00:00:05,670 --> 00:00:06,900
+Why does it matter?
+
+4
+00:00:06,900 --> 00:00:10,090
+KPIs show how the architecture changes over time:
+
+5
+00:00:10,090 --> 00:00:12,880
+how many applications are past end of life,
+
+6
+00:00:12,880 --> 00:00:15,870
+how much cost sits in duplicated capabilities.
+
+7
+00:00:16,870 --> 00:00:20,710
+Your own KPI counts or sums what matters to your organisation,
+
+8
+00:00:20,710 --> 00:00:24,300
+kept every month and at every tag so the trend is visible.
+
+9
+00:00:24,300 --> 00:00:27,400
+In TOGAF terms: Architecture views and viewpoints:
+
+10
+00:00:27,400 --> 00:00:30,250
+artifacts that address stakeholders' concerns,
+
+11
+00:00:30,250 --> 00:00:31,300
+in any ADM phase.
+
+12
+00:00:31,300 --> 00:00:34,210
+Pieter needs the Model Admin role on the model.
+
+13
+00:00:34,210 --> 00:00:37,740
+The goal: a figure you care about is kept month by month.
+
+14
+00:00:37,740 --> 00:00:39,040
+Let's do it together.
+
+15
+00:00:40,440 --> 00:00:43,770
+First, we open the model, Reports, then KPIs.
+
+16
+00:00:46,430 --> 00:00:50,360
+Next, we add a KPI: what it counts or sums, and its filter.
+
+17
+00:00:51,760 --> 00:00:55,200
+And finally, we press Save; it is kept on the 1st of each
+
+18
+00:00:55,200 --> 00:00:56,590
+month and at every tag.
+
+19
+00:01:00,710 --> 00:01:01,020
+Done!
+
+20
+00:01:01,020 --> 00:01:03,960
+A figure you care about is kept month by month.
+
+21
+00:01:03,960 --> 00:01:07,570
+Every field on this screen is explained on this task's own
+
+22
+00:01:07,570 --> 00:01:08,820
+page on the website.
+
+23
+00:01:08,820 --> 00:01:12,570
+EA Explorer: your whole architecture practice, in one place.
+
+24
+00:01:12,570 --> 00:01:15,190
+Open source, and built for the whole team.

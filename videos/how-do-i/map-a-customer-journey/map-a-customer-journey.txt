@@ -1,0 +1,17 @@
+TITLE: How do I map a customer journey | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Stages, touchpoints and pain points of a customer's journey.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/map-a-customer-journey.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to map a customer journey. Why does it matter? A customer journey maps the stages a customer goes through, the touchpoints at each, and where it hurts.
+It grounds the architecture in what customers experience and shows which capabilities and systems matter most. In TOGAF terms: Phase B, Business Architecture: how customers experience the business. Ravi needs a role on the project (Architect or higher). The goal: you see the change through the customer's eyes. Let's do it together.
+First, we open the project, Business, then Customer journeys.
+Next, we add a journey; add its stages and touchpoints.
+And finally, we mark the pain points; Save.
+And we're done. You see the change through the customer's eyes. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

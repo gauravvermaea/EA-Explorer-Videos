@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:02,840
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,840 --> 00:00:04,790
+needs to map a customer journey.
+
+3
+00:00:04,790 --> 00:00:05,940
+Why does it matter?
+
+4
+00:00:05,940 --> 00:00:09,520
+A customer journey maps the stages a customer goes through,
+
+5
+00:00:09,520 --> 00:00:12,190
+the touchpoints at each, and where it hurts.
+
+6
+00:00:13,190 --> 00:00:16,780
+It grounds the architecture in what customers experience and
+
+7
+00:00:16,780 --> 00:00:19,710
+shows which capabilities and systems matter most.
+
+8
+00:00:19,710 --> 00:00:22,530
+In TOGAF terms: Phase B, Business Architecture:
+
+9
+00:00:22,530 --> 00:00:24,800
+how customers experience the business.
+
+10
+00:00:24,800 --> 00:00:28,090
+Ravi needs a role on the project (Architect or higher).
+
+11
+00:00:28,090 --> 00:00:31,500
+The goal: you see the change through the customer's eyes.
+
+12
+00:00:31,500 --> 00:00:32,760
+Let's do it together.
+
+13
+00:00:34,160 --> 00:00:37,880
+First, we open the project, Business, then Customer journeys.
+
+14
+00:00:40,560 --> 00:00:43,920
+Next, we add a journey; add its stages and touchpoints.
+
+15
+00:00:45,320 --> 00:00:47,890
+And finally, we mark the pain points; Save.
+
+16
+00:00:52,030 --> 00:00:52,930
+And we're done.
+
+17
+00:00:52,930 --> 00:00:55,740
+You see the change through the customer's eyes.
+
+18
+00:00:55,740 --> 00:00:59,210
+Every field on this screen is explained on this task's own
+
+19
+00:00:59,210 --> 00:01:00,410
+page on the website.
+
+20
+00:01:00,410 --> 00:01:03,880
+EA Explorer: less copying between spreadsheets and slides,
+
+21
+00:01:03,880 --> 00:01:05,490
+and more real architecture.

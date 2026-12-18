@@ -1,0 +1,19 @@
+TITLE: How do I push data with Python | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Bringing data in
+
+DESCRIPTION:
+A push source and its Python kit: your records sent in one call, relationships included, proposed as a delivery for review.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/push-data-with-python.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Daniel, a developer in Protea's integration team, needs to push data with Python. Why does it matter? Where a system can run a script, Python can read its data (a CMDB export, an HR list, a finance extract) and push it to a model in one call.
+EA Explorer works out what is new or changed since the last push and proposes it as a delivery: nothing goes into the model until a person has looked at it and accepted it. In TOGAF terms: Supports the content of phases B, C and D (baseline architectures), keeping the Architecture Landscape current from the systems that already know it. Before starting: someone who may change the model sets up a push source on its Import and export , The goal: a script sends records into a model, and a person accepts them as a delivery. Let's do it together.
+First, on the push source's panel choose Push with Python, then Download the Python kit (zip): push_to_eax.py, requirements.txt (pandas and requests), a README.md with this source's push address, and a sample CSV file for every entity type of the model.
+Next, unzip it and set up Python once: python -m venv .venv, then .\.venv\Scripts\Activate.ps1 (Windows) or source .venv/bin/activate (macOS, Linux), then pip install -r requirements.txt.
+Then, push the samples to see it work: python push_to_eax.py --url <push address> --token eaxt_...
+Now, we open the model's Deliveries: the push waits there as a delivery. Look at what is new, changed and kept, then Accept or Decline.
+And finally, replace the samples with your own job: read your data into DataFrames and call push_dataframes (below).
+Done! A script sends records into a model, and a person accepts them as a delivery. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

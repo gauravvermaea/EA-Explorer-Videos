@@ -1,0 +1,171 @@
+1
+00:00:00,600 --> 00:00:03,820
+Daniel, a developer in Protea's integration team,
+
+2
+00:00:03,820 --> 00:00:05,860
+needs to push data with Python.
+
+3
+00:00:05,860 --> 00:00:07,110
+Why does it matter?
+
+4
+00:00:07,110 --> 00:00:09,220
+Where a system can run a script,
+
+5
+00:00:09,220 --> 00:00:12,640
+Python can read its data (a CMDB export, an HR list,
+
+6
+00:00:12,640 --> 00:00:16,190
+a finance extract) and push it to a model in one call.
+
+7
+00:00:17,190 --> 00:00:20,830
+EA Explorer works out what is new or changed since the last
+
+8
+00:00:20,830 --> 00:00:22,980
+push and proposes it as a delivery:
+
+9
+00:00:22,980 --> 00:00:26,620
+nothing goes into the model until a person has looked at it
+
+10
+00:00:26,620 --> 00:00:27,610
+and accepted it.
+
+11
+00:00:27,610 --> 00:00:30,630
+In TOGAF terms: Supports the content of phases B,
+
+12
+00:00:30,630 --> 00:00:32,660
+C and D (baseline architectures),
+
+13
+00:00:32,660 --> 00:00:36,300
+keeping the Architecture Landscape current from the systems
+
+14
+00:00:36,300 --> 00:00:37,590
+that already know it.
+
+15
+00:00:37,590 --> 00:00:41,230
+Before starting: someone who may change the model sets up a
+
+16
+00:00:41,230 --> 00:00:44,190
+push source on its Import and export , The goal:
+
+17
+00:00:44,190 --> 00:00:46,410
+a script sends records into a model,
+
+18
+00:00:46,410 --> 00:00:48,870
+and a person accepts them as a delivery.
+
+19
+00:00:48,870 --> 00:00:50,170
+Let's do it together.
+
+20
+00:00:51,570 --> 00:00:55,550
+First, on the push source's panel choose Push with Python,
+
+21
+00:00:55,550 --> 00:00:57,950
+then Download the Python kit (zip):
+
+22
+00:00:57,950 --> 00:01:01,720
+push_to_eax.py, requirements.txt (pandas and requests),
+
+23
+00:01:01,720 --> 00:01:04,740
+a README.md with this source's push address,
+
+24
+00:01:04,740 --> 00:01:08,650
+and a sample CSV file for every entity type of the model.
+
+25
+00:01:15,990 --> 00:01:19,460
+Next, unzip it and set up Python once:
+
+26
+00:01:19,460 --> 00:01:24,480
+python -m venv .venv, then .\.venv\Scripts\Activate.ps1
+
+27
+00:01:24,480 --> 00:01:29,410
+(Windows) or source .venv/bin/activate (macOS, Linux),
+
+28
+00:01:29,410 --> 00:01:32,780
+then pip install -r requirements.txt.
+
+29
+00:01:34,180 --> 00:01:36,700
+Then, push the samples to see it work:
+
+30
+00:01:36,700 --> 00:01:40,600
+python push_to_eax.py --url <push address> --token eaxt_...
+
+31
+00:01:42,000 --> 00:01:44,180
+Now, we open the model's Deliveries:
+
+32
+00:01:44,180 --> 00:01:46,300
+the push waits there as a delivery.
+
+33
+00:01:46,300 --> 00:01:50,060
+Look at what is new, changed and kept, then Accept or Decline.
+
+34
+00:01:57,290 --> 00:02:00,520
+And finally, replace the samples with your own job:
+
+35
+00:02:00,520 --> 00:02:03,990
+read your data into DataFrames and call push_dataframes
+
+36
+00:02:03,990 --> 00:02:04,500
+(below).
+
+37
+00:02:06,100 --> 00:02:06,410
+Done!
+
+38
+00:02:06,410 --> 00:02:08,650
+A script sends records into a model,
+
+39
+00:02:08,650 --> 00:02:11,130
+and a person accepts them as a delivery.
+
+40
+00:02:11,130 --> 00:02:14,740
+Every field on this screen is explained on this task's own
+
+41
+00:02:14,740 --> 00:02:15,980
+page on the website.
+
+42
+00:02:15,980 --> 00:02:19,710
+EA Explorer: your whole architecture practice, in one place.
+
+43
+00:02:19,710 --> 00:02:22,320
+Open source, and built for the whole team.

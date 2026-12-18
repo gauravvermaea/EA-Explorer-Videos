@@ -1,0 +1,17 @@
+TITLE: How do I lock a model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Stop changes for a while (the metamodel, the content or everything), with a reason everyone sees.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/lock-a-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to lock a model. Why does it matter? Locking stops changes during a sensitive moment: a review, a merge, an audit.
+Unlike freezing it is temporary, and the reason is shown on the model. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Admin role on the model. The goal: nobody changes a model for a while, and everyone sees why. Let's do it together.
+First, we open Model Admin, then Wizards, Lock or unlock, and pick the model.
+Next, we choose what to lock: the metamodel, the content or everything.
+And finally, we give the reason; it is shown on the model. Lock.
+And there it is. Nobody changes a model for a while, and everyone sees why. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

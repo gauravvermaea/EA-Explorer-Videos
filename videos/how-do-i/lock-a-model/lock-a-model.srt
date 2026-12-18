@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,860
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,860 --> 00:00:05,240
+needs to lock a model.
+
+3
+00:00:05,240 --> 00:00:06,430
+Why does it matter?
+
+4
+00:00:06,430 --> 00:00:10,060
+Locking stops changes during a sensitive moment: a review,
+
+5
+00:00:10,060 --> 00:00:11,190
+a merge, an audit.
+
+6
+00:00:12,190 --> 00:00:14,170
+Unlike freezing it is temporary,
+
+7
+00:00:14,170 --> 00:00:16,470
+and the reason is shown on the model.
+
+8
+00:00:16,470 --> 00:00:20,310
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+9
+00:00:20,310 --> 00:00:23,100
+Repository: the models at strategic, segment,
+
+10
+00:00:23,100 --> 00:00:25,140
+capability and transition levels.
+
+11
+00:00:25,140 --> 00:00:28,060
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:28,060 --> 00:00:30,840
+The goal: nobody changes a model for a while,
+
+13
+00:00:30,840 --> 00:00:32,210
+and everyone sees why.
+
+14
+00:00:32,210 --> 00:00:33,510
+Let's do it together.
+
+15
+00:00:34,910 --> 00:00:38,650
+First, we open Model Admin, then Wizards, Lock or unlock,
+
+16
+00:00:38,650 --> 00:00:39,900
+and pick the model.
+
+17
+00:00:45,810 --> 00:00:48,420
+Next, we choose what to lock: the metamodel,
+
+18
+00:00:48,420 --> 00:00:49,970
+the content or everything.
+
+19
+00:00:51,370 --> 00:00:54,920
+And finally, we give the reason; it is shown on the model.
+
+20
+00:00:54,920 --> 00:00:55,220
+Lock.
+
+21
+00:00:59,320 --> 00:01:00,340
+And there it is.
+
+22
+00:01:00,340 --> 00:01:04,020
+Nobody changes a model for a while, and everyone sees why.
+
+23
+00:01:04,020 --> 00:01:07,700
+Every field on this screen is explained on this task's own
+
+24
+00:01:07,700 --> 00:01:08,970
+page on the website.
+
+25
+00:01:08,970 --> 00:01:12,650
+EA Explorer: less copying between spreadsheets and slides,
+
+26
+00:01:12,650 --> 00:01:14,370
+and more real architecture.

@@ -1,0 +1,123 @@
+1
+00:00:00,600 --> 00:00:04,200
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:04,200 --> 00:00:06,630
+needs to find and merge duplicates.
+
+3
+00:00:06,630 --> 00:00:07,940
+Why does it matter?
+
+4
+00:00:07,940 --> 00:00:12,170
+Duplicates creep in when several people and systems add data:
+
+5
+00:00:12,170 --> 00:00:15,630
+"CRM", "CRM System", "Customer Relationship Mgmt".
+
+6
+00:00:16,630 --> 00:00:19,000
+They split relationships between copies,
+
+7
+00:00:19,000 --> 00:00:21,310
+so impact analysis misses dependencies.
+
+8
+00:00:21,310 --> 00:00:24,090
+Finding and merging them keeps the model whole,
+
+9
+00:00:24,090 --> 00:00:26,630
+and the old IDs still find the kept entity.
+
+10
+00:00:26,630 --> 00:00:29,060
+In TOGAF terms: Supports every ADM phase:
+
+11
+00:00:29,060 --> 00:00:32,550
+the content framework is only useful if its building blocks
+
+12
+00:00:32,550 --> 00:00:34,030
+are complete and correct.
+
+13
+00:00:34,030 --> 00:00:36,760
+Pieter needs a role that may change the model.
+
+14
+00:00:36,760 --> 00:00:39,300
+The goal: each real thing is recorded once.
+
+15
+00:00:39,300 --> 00:00:40,540
+Let's do it together.
+
+16
+00:00:41,940 --> 00:00:45,170
+First, we open the model, Quality, then Duplicates.
+
+17
+00:00:48,050 --> 00:00:51,720
+Next, we choose an entity type (type a few letters to find it)
+
+18
+00:00:51,720 --> 00:00:53,610
+and how close the names must be.
+
+19
+00:00:53,610 --> 00:00:55,210
+Tick attributes to match on
+
+20
+00:00:56,610 --> 00:00:58,540
+Then, we press Find duplicates.
+
+21
+00:00:58,540 --> 00:01:02,280
+Download the result with Excel, or open a group with Compare
+
+22
+00:01:02,280 --> 00:01:02,900
+and merge.
+
+23
+00:01:10,640 --> 00:01:13,830
+Now, we choose the entity kept and each field's value;
+
+24
+00:01:13,830 --> 00:01:17,150
+relationships move to it, and its old IDs still find it.
+
+25
+00:01:18,550 --> 00:01:20,990
+And finally, we commit, as any change.
+
+26
+00:01:22,590 --> 00:01:23,810
+That's all it takes.
+
+27
+00:01:23,810 --> 00:01:25,820
+Each real thing is recorded once.
+
+28
+00:01:25,820 --> 00:01:29,350
+Every field on this screen is explained on this task's own
+
+29
+00:01:29,350 --> 00:01:30,570
+page on the website.
+
+30
+00:01:30,570 --> 00:01:34,110
+That's EA Explorer: from the first question to the board's
+
+31
+00:01:34,110 --> 00:01:35,750
+decision, all in one place.

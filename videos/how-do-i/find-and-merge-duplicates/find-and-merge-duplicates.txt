@@ -1,0 +1,19 @@
+TITLE: How do I find and merge duplicates | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Data quality
+
+DESCRIPTION:
+Entities that are the same thing under close names, found and merged into one, their relationships moved to it.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/find-and-merge-duplicates.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to find and merge duplicates. Why does it matter? Duplicates creep in when several people and systems add data: "CRM", "CRM System", "Customer Relationship Mgmt".
+They split relationships between copies, so impact analysis misses dependencies. Finding and merging them keeps the model whole, and the old IDs still find the kept entity. In TOGAF terms: Supports every ADM phase: the content framework is only useful if its building blocks are complete and correct. Pieter needs a role that may change the model. The goal: each real thing is recorded once. Let's do it together.
+First, we open the model, Quality, then Duplicates.
+Next, we choose an entity type (type a few letters to find it) and how close the names must be. Tick attributes to match on
+Then, we press Find duplicates. Download the result with Excel, or open a group with Compare and merge.
+Now, we choose the entity kept and each field's value; relationships move to it, and its old IDs still find it.
+And finally, we commit, as any change.
+That's all it takes. Each real thing is recorded once. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

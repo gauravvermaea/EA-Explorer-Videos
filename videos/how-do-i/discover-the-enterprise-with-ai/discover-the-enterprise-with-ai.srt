@@ -1,0 +1,123 @@
+1
+00:00:00,600 --> 00:00:03,070
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,070 --> 00:00:05,810
+needs to discover the enterprise with AI.
+
+3
+00:00:05,810 --> 00:00:07,080
+Why does it matter?
+
+4
+00:00:07,080 --> 00:00:10,480
+Much architecture knowledge is buried in documents:
+
+5
+00:00:10,480 --> 00:00:12,420
+designs, contracts, policies.
+
+6
+00:00:13,420 --> 00:00:17,160
+Discovery has your AI assistant read the sources you choose
+
+7
+00:00:17,160 --> 00:00:19,640
+and propose entities and relationships,
+
+8
+00:00:19,640 --> 00:00:23,120
+each with where it was found, for a person to accept or
+
+9
+00:00:23,120 --> 00:00:23,570
+reject.
+
+10
+00:00:23,570 --> 00:00:26,480
+In TOGAF terms: Outside the standard's method,
+
+11
+00:00:26,480 --> 00:00:30,420
+but in service of it: AI speeds up gathering content (phases B
+
+12
+00:00:30,420 --> 00:00:33,590
+to D), analysis (E) and reporting to stakeholders,
+
+13
+00:00:33,590 --> 00:00:35,810
+with people reviewing every change.
+
+14
+00:00:35,810 --> 00:00:39,420
+Before starting: a Discovery Admin has set up a discovery
+
+15
+00:00:39,420 --> 00:00:43,100
+project (AI (MCP), then Enterprise discovery) with its The
+
+16
+00:00:43,100 --> 00:00:46,910
+goal: the AI reads your documents and proposes what it finds
+
+17
+00:00:46,910 --> 00:00:47,790
+for the model.
+
+18
+00:00:47,790 --> 00:00:49,130
+Let's do it together.
+
+19
+00:00:50,530 --> 00:00:54,430
+First, we ask your AI assistant to run the discovery project.
+
+20
+00:00:55,830 --> 00:00:58,880
+Next, it reads the sources (mailboxes, folders,
+
+21
+00:00:58,880 --> 00:01:01,410
+SharePoint, Git, wikis, ticket systems,
+
+22
+00:01:01,410 --> 00:01:03,360
+database schemas and more) and
+
+23
+00:01:04,760 --> 00:01:08,500
+And finally, what it proposes is reviewed like any change.
+
+24
+00:01:08,500 --> 00:01:11,530
+Documents marked NOT FOR AI USE are never read.
+
+25
+00:01:13,130 --> 00:01:13,450
+Done!
+
+26
+00:01:13,450 --> 00:01:17,390
+The AI reads your documents and proposes what it finds for the
+
+27
+00:01:17,390 --> 00:01:17,770
+model.
+
+28
+00:01:17,770 --> 00:01:21,460
+Every field on this screen is explained on this task's own
+
+29
+00:01:21,460 --> 00:01:22,730
+page on the website.
+
+30
+00:01:22,730 --> 00:01:25,840
+EA Explorer: open-source enterprise architecture,
+
+31
+00:01:25,840 --> 00:01:27,050
+ready when you are.

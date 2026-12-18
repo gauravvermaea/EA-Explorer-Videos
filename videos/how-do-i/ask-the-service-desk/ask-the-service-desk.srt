@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:02,860
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,860 --> 00:00:05,550
+needs to ask the service desk for something.
+
+3
+00:00:05,550 --> 00:00:06,710
+Why does it matter?
+
+4
+00:00:06,710 --> 00:00:09,450
+The service desk is where you ask for access,
+
+5
+00:00:09,450 --> 00:00:11,710
+report a problem or request a change.
+
+6
+00:00:12,710 --> 00:00:16,400
+A request there is tracked, so nothing is lost in email and
+
+7
+00:00:16,400 --> 00:00:18,160
+you can see where it stands.
+
+8
+00:00:18,160 --> 00:00:20,660
+In TOGAF terms: General use of the tool,
+
+9
+00:00:20,660 --> 00:00:23,730
+across every part of the Architecture Repository.
+
+10
+00:00:23,730 --> 00:00:27,490
+The goal: the people who run EA Explorer know what you need.
+
+11
+00:00:27,490 --> 00:00:28,800
+Let's do it together.
+
+12
+00:00:30,200 --> 00:00:32,560
+First, we open Home, then Service desk,
+
+13
+00:00:32,560 --> 00:00:33,950
+then Ask for something.
+
+14
+00:00:36,370 --> 00:00:39,230
+Next, we say what you need; add a file if it helps.
+
+15
+00:00:40,630 --> 00:00:43,830
+And finally, we press Send; follow it in My requests.
+
+16
+00:00:49,550 --> 00:00:50,540
+And there it is.
+
+17
+00:00:50,540 --> 00:00:53,650
+The people who run EA Explorer know what you need.
+
+18
+00:00:53,650 --> 00:00:57,260
+Every field on this screen is explained on this task's own
+
+19
+00:00:57,260 --> 00:00:58,500
+page on the website.
+
+20
+00:00:58,500 --> 00:01:02,110
+That's EA Explorer: from the first question to the board's
+
+21
+00:01:02,110 --> 00:01:03,790
+decision, all in one place.

@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,450
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,450 --> 00:00:05,920
+needs to add a project's key questions.
+
+3
+00:00:05,920 --> 00:00:07,130
+Why does it matter?
+
+4
+00:00:07,130 --> 00:00:11,060
+Key questions are what stakeholders need answered to decide or
+
+5
+00:00:11,060 --> 00:00:11,310
+act.
+
+6
+00:00:12,310 --> 00:00:14,830
+Writing them down early focuses the project:
+
+7
+00:00:14,830 --> 00:00:17,640
+every view it produces should answer one of them,
+
+8
+00:00:17,640 --> 00:00:20,960
+and a question without a view shows where work is missing.
+
+9
+00:00:20,960 --> 00:00:23,530
+In TOGAF terms: Phase A, Architecture Vision:
+
+10
+00:00:23,530 --> 00:00:26,340
+stakeholders' concerns, which views will address.
+
+11
+00:00:26,340 --> 00:00:29,550
+Thabo needs a role on the project (Architect or higher),
+
+12
+00:00:29,550 --> 00:00:31,210
+unless a step says otherwise.
+
+13
+00:00:31,210 --> 00:00:34,470
+The goal: the project knows what its stakeholders need to
+
+14
+00:00:34,470 --> 00:00:34,760
+know.
+
+15
+00:00:34,760 --> 00:00:35,960
+Let's do it together.
+
+16
+00:00:37,360 --> 00:00:40,060
+First, we open the project, Key questions.
+
+17
+00:00:42,800 --> 00:00:45,240
+Next, we add each question and who asks it.
+
+18
+00:00:46,640 --> 00:00:50,020
+And finally, we point it at the views that answer it; Save.
+
+19
+00:00:54,070 --> 00:00:54,930
+And that's it.
+
+20
+00:00:54,930 --> 00:00:58,210
+The project knows what its stakeholders need to know.
+
+21
+00:00:58,210 --> 00:01:01,790
+Every field on this screen is explained on this task's own
+
+22
+00:01:01,790 --> 00:01:03,030
+page on the website.
+
+23
+00:01:03,030 --> 00:01:03,770
+EA Explorer.
+
+24
+00:01:03,770 --> 00:01:07,290
+Architecture you can trust, and decisions you can defend.

@@ -1,0 +1,17 @@
+TITLE: How do I add a project's key questions | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+The questions the project must answer, and the views that answer them.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-key-questions.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to add a project's key questions. Why does it matter? Key questions are what stakeholders need answered to decide or act.
+Writing them down early focuses the project: every view it produces should answer one of them, and a question without a view shows where work is missing. In TOGAF terms: Phase A, Architecture Vision: stakeholders' concerns, which views will address. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: the project knows what its stakeholders need to know. Let's do it together.
+First, we open the project, Key questions.
+Next, we add each question and who asks it.
+And finally, we point it at the views that answer it; Save.
+And that's it. The project knows what its stakeholders need to know. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

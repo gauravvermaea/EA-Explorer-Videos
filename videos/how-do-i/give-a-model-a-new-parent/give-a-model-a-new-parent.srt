@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,730
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,730 --> 00:00:05,840
+needs to give a model a new parent.
+
+3
+00:00:05,840 --> 00:00:06,980
+Why does it matter?
+
+4
+00:00:06,980 --> 00:00:10,590
+A model's parent decides what its work merges into and whose
+
+5
+00:00:10,590 --> 00:00:11,610
+changes it takes.
+
+6
+00:00:12,610 --> 00:00:16,340
+Giving it a new parent fixes a family that was set up wrongly,
+
+7
+00:00:16,340 --> 00:00:18,690
+or moves a model under a new reference.
+
+8
+00:00:18,690 --> 00:00:22,420
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+9
+00:00:22,420 --> 00:00:25,130
+Repository: the models at strategic, segment,
+
+10
+00:00:25,130 --> 00:00:27,120
+capability and transition levels.
+
+11
+00:00:27,120 --> 00:00:29,950
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:29,950 --> 00:00:33,440
+The goal: a model derives from the parent it belongs with.
+
+13
+00:00:33,440 --> 00:00:34,700
+Let's do it together.
+
+14
+00:00:36,100 --> 00:00:38,760
+First, we open Model Admin, then Wizards,
+
+15
+00:00:38,760 --> 00:00:41,290
+Detach or reparent, and pick the model.
+
+16
+00:00:47,190 --> 00:00:49,810
+Next, we choose the new parent; give a reason.
+
+17
+00:00:51,210 --> 00:00:53,020
+And finally, we confirm.
+
+18
+00:00:54,620 --> 00:00:54,930
+Done!
+
+19
+00:00:54,930 --> 00:00:57,920
+A model derives from the parent it belongs with.
+
+20
+00:00:57,920 --> 00:01:01,530
+Every field on this screen is explained on this task's own
+
+21
+00:01:01,530 --> 00:01:02,770
+page on the website.
+
+22
+00:01:02,770 --> 00:01:06,510
+EA Explorer: your whole architecture practice, in one place.
+
+23
+00:01:06,510 --> 00:01:09,120
+Open source, and built for the whole team.

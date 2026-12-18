@@ -1,0 +1,17 @@
+TITLE: How do I give a model a new parent | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Make a model derive from another model.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/give-a-model-a-new-parent.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to give a model a new parent. Why does it matter? A model's parent decides what its work merges into and whose changes it takes.
+Giving it a new parent fixes a family that was set up wrongly, or moves a model under a new reference. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Admin role on the model. The goal: a model derives from the parent it belongs with. Let's do it together.
+First, we open Model Admin, then Wizards, Detach or reparent, and pick the model.
+Next, we choose the new parent; give a reason.
+And finally, we confirm.
+Done! A model derives from the parent it belongs with. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

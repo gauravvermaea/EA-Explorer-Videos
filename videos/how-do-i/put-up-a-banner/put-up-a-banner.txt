@@ -1,0 +1,18 @@
+TITLE: How do I put up a banner | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+One short message under the top bar for everyone, or for admins only, with optional start and end times.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/put-up-a-banner.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to put up a banner. Why does it matter? A banner tells people about planned maintenance, a new release or an incident.
+It starts and ends by itself, so it never outstays its purpose. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: everyone sees an important message at the top of every screen. Let's do it together.
+First, we open System Admin, then Settings, then Banner.
+Next, we write the message, choose the level (information, notice or urgent), who sees it (everyone or admins only), and if
+Then, we press Save: it shows at once, and starts and ends by itself.
+And finally, we press Clear to show nothing.
+That's all it takes. Everyone sees an important message at the top of every screen. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

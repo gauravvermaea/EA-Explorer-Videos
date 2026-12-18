@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:02,920
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,920 --> 00:00:05,420
+needs to use a view as project evidence.
+
+3
+00:00:05,420 --> 00:00:06,610
+Why does it matter?
+
+4
+00:00:06,610 --> 00:00:09,120
+A deliverable is stronger with evidence.
+
+5
+00:00:10,120 --> 00:00:13,770
+Linking a view shows the model content behind a statement,
+
+6
+00:00:13,770 --> 00:00:16,230
+and stays current as the model changes.
+
+7
+00:00:16,230 --> 00:00:19,380
+In TOGAF terms: Architecture views and viewpoints:
+
+8
+00:00:19,380 --> 00:00:22,280
+artifacts that address stakeholders' concerns,
+
+9
+00:00:22,280 --> 00:00:23,350
+in any ADM phase.
+
+10
+00:00:23,350 --> 00:00:25,870
+The goal: a view backs up a deliverable.
+
+11
+00:00:25,870 --> 00:00:27,190
+Let's do it together.
+
+12
+00:00:28,590 --> 00:00:30,200
+First, we open the view.
+
+13
+00:00:31,600 --> 00:00:34,040
+Next, we press Use as project evidence:
+
+14
+00:00:34,040 --> 00:00:36,360
+pick the project and the deliverable.
+
+15
+00:00:40,340 --> 00:00:42,180
+And finally, we press Save.
+
+16
+00:00:43,780 --> 00:00:44,790
+And there it is.
+
+17
+00:00:44,790 --> 00:00:46,690
+A view backs up a deliverable.
+
+18
+00:00:46,690 --> 00:00:50,370
+Every field on this screen is explained on this task's own
+
+19
+00:00:50,370 --> 00:00:51,640
+page on the website.
+
+20
+00:00:51,640 --> 00:00:55,310
+EA Explorer: less copying between spreadsheets and slides,
+
+21
+00:00:55,310 --> 00:00:57,020
+and more real architecture.

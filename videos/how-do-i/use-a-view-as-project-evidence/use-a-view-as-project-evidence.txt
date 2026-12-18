@@ -1,0 +1,17 @@
+TITLE: How do I use a view as project evidence | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+Link a view to a project's deliverable as its evidence.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/use-a-view-as-project-evidence.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to use a view as project evidence. Why does it matter? A deliverable is stronger with evidence.
+Linking a view shows the model content behind a statement, and stays current as the model changes. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. The goal: a view backs up a deliverable. Let's do it together.
+First, we open the view.
+Next, we press Use as project evidence: pick the project and the deliverable.
+And finally, we press Save.
+And there it is. A view backs up a deliverable. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

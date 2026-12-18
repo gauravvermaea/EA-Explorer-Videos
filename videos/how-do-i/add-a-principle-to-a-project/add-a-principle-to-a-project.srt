@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,430
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,430 --> 00:00:05,820
+needs to add a principle to a project.
+
+3
+00:00:05,820 --> 00:00:07,020
+Why does it matter?
+
+4
+00:00:07,020 --> 00:00:10,290
+Principles are the lasting rules behind architecture
+
+5
+00:00:10,290 --> 00:00:10,920
+decisions.
+
+6
+00:00:11,920 --> 00:00:15,390
+Adding one to a project makes it part of what the project must
+
+7
+00:00:15,390 --> 00:00:17,570
+respect, what compliance reviews check,
+
+8
+00:00:17,570 --> 00:00:20,030
+and what a dispensation is measured against.
+
+9
+00:00:20,030 --> 00:00:22,940
+In TOGAF terms: The Preliminary phase's architecture
+
+10
+00:00:22,940 --> 00:00:25,900
+principles, applied in phase A and every phase after.
+
+11
+00:00:25,900 --> 00:00:29,040
+Thabo needs a role on the project (Architect or higher),
+
+12
+00:00:29,040 --> 00:00:30,660
+unless a step says otherwise.
+
+13
+00:00:30,660 --> 00:00:33,460
+The goal: the project follows an agreed principle,
+
+14
+00:00:33,460 --> 00:00:35,920
+and its decisions can be checked against it.
+
+15
+00:00:35,920 --> 00:00:37,090
+Let's do it together.
+
+16
+00:00:38,490 --> 00:00:40,950
+First, we open the project, Principles.
+
+17
+00:00:43,700 --> 00:00:46,890
+Next, we press Add a principle: pick from the library,
+
+18
+00:00:46,890 --> 00:00:49,900
+or write the statement, rationale and implications.
+
+19
+00:00:51,300 --> 00:00:53,140
+And finally, we press Save.
+
+20
+00:00:57,290 --> 00:00:58,260
+And there it is.
+
+21
+00:00:58,260 --> 00:01:00,690
+The project follows an agreed principle,
+
+22
+00:01:00,690 --> 00:01:03,360
+and its decisions can be checked against it.
+
+23
+00:01:03,360 --> 00:01:06,870
+Every field on this screen is explained on this task's own
+
+24
+00:01:06,870 --> 00:01:08,090
+page on the website.
+
+25
+00:01:08,090 --> 00:01:11,730
+EA Explorer: your whole architecture practice, in one place.
+
+26
+00:01:11,730 --> 00:01:14,280
+Open source, and built for the whole team.

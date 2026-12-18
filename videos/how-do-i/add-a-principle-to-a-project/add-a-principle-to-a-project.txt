@@ -1,0 +1,17 @@
+TITLE: How do I add a principle to a project | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A principle from the library, or one of your own.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-a-principle-to-a-project.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to add a principle to a project. Why does it matter? Principles are the lasting rules behind architecture decisions.
+Adding one to a project makes it part of what the project must respect, what compliance reviews check, and what a dispensation is measured against. In TOGAF terms: The Preliminary phase's architecture principles, applied in phase A and every phase after. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: the project follows an agreed principle, and its decisions can be checked against it. Let's do it together.
+First, we open the project, Principles.
+Next, we press Add a principle: pick from the library, or write the statement, rationale and implications.
+And finally, we press Save.
+And there it is. The project follows an agreed principle, and its decisions can be checked against it. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

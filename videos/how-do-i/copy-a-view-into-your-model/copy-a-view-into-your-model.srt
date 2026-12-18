@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:02,920
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,920 --> 00:00:05,230
+needs to copy a view into your model.
+
+3
+00:00:05,230 --> 00:00:06,420
+Why does it matter?
+
+4
+00:00:06,420 --> 00:00:08,990
+Standard views are shared by every model.
+
+5
+00:00:09,990 --> 00:00:13,660
+Copying one into your model lets you change it (other types,
+
+6
+00:00:13,660 --> 00:00:17,390
+other colours, another layout) without affecting anyone else.
+
+7
+00:00:17,390 --> 00:00:20,450
+In TOGAF terms: Architecture views and viewpoints:
+
+8
+00:00:20,450 --> 00:00:23,260
+artifacts that address stakeholders' concerns,
+
+9
+00:00:23,260 --> 00:00:24,300
+in any ADM phase.
+
+10
+00:00:24,300 --> 00:00:27,350
+The goal: a standard view becomes yours to change.
+
+11
+00:00:27,350 --> 00:00:28,640
+Let's do it together.
+
+12
+00:00:30,040 --> 00:00:31,650
+First, we open the view.
+
+13
+00:00:33,050 --> 00:00:36,550
+Next, we press Copy as my model's view; name it; Save.
+
+14
+00:00:38,850 --> 00:00:42,090
+And finally, we change the copy; other models are not
+
+15
+00:00:42,090 --> 00:00:42,650
+affected.
+
+16
+00:00:44,250 --> 00:00:45,460
+That's all it takes.
+
+17
+00:00:45,460 --> 00:00:47,890
+A standard view becomes yours to change.
+
+18
+00:00:47,890 --> 00:00:51,420
+Every field on this screen is explained on this task's own
+
+19
+00:00:51,420 --> 00:00:52,630
+page on the website.
+
+20
+00:00:52,630 --> 00:00:56,150
+That's EA Explorer: from the first question to the board's
+
+21
+00:00:56,150 --> 00:00:57,790
+decision, all in one place.

@@ -1,0 +1,17 @@
+TITLE: How do I see earlier versions of a document | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Every version kept; download any of them.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-earlier-versions-of-a-document.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to see earlier versions of a document. Why does it matter? Every check-in keeps the version before it.
+Seeing earlier versions shows how a document developed, and any version can be made current again. In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. The goal: any earlier version of a document can be read or brought back. Let's do it together.
+First, we open the document, Versions.
+Next, we download any version; the newest is current.
+And finally, we press Make it the latest version to go back to an earlier one.
+And we're done. Any earlier version of a document can be read or brought back. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

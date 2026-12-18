@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:03,360
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,360 --> 00:00:06,060
+needs to see earlier versions of a document.
+
+3
+00:00:06,060 --> 00:00:07,230
+Why does it matter?
+
+4
+00:00:07,230 --> 00:00:09,860
+Every check-in keeps the version before it.
+
+5
+00:00:10,860 --> 00:00:14,290
+Seeing earlier versions shows how a document developed,
+
+6
+00:00:14,290 --> 00:00:16,920
+and any version can be made current again.
+
+7
+00:00:16,920 --> 00:00:19,600
+In TOGAF terms: The ADM itself: the phases,
+
+8
+00:00:19,600 --> 00:00:23,410
+steps, deliverables and sign-offs of an architecture project.
+
+9
+00:00:23,410 --> 00:00:27,030
+The goal: any earlier version of a document can be read or
+
+10
+00:00:27,030 --> 00:00:27,840
+brought back.
+
+11
+00:00:27,840 --> 00:00:29,160
+Let's do it together.
+
+12
+00:00:30,560 --> 00:00:32,930
+First, we open the document, Versions.
+
+13
+00:00:36,850 --> 00:00:40,090
+Next, we download any version; the newest is current.
+
+14
+00:00:41,490 --> 00:00:44,900
+And finally, we press Make it the latest version to go back to
+
+15
+00:00:44,900 --> 00:00:45,720
+an earlier one.
+
+16
+00:00:49,840 --> 00:00:50,750
+And we're done.
+
+17
+00:00:50,750 --> 00:00:54,520
+Any earlier version of a document can be read or brought back.
+
+18
+00:00:54,520 --> 00:00:58,050
+Every field on this screen is explained on this task's own
+
+19
+00:00:58,050 --> 00:00:59,260
+page on the website.
+
+20
+00:00:59,260 --> 00:01:02,910
+EA Explorer: your whole architecture practice, in one place.
+
+21
+00:01:02,910 --> 00:01:05,460
+Open source, and built for the whole team.

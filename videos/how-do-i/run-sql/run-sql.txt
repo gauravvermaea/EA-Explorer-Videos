@@ -1,0 +1,17 @@
+TITLE: How do I run a SQL query | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Read the database with SQL, as your own sign-in allows.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/run-sql.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to run a SQL query. Why does it matter? Sometimes a question needs the database directly.
+The SQL page lets an administrator query it with their own sign-in deciding what they may see. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: you can answer an unusual question straight from the database. Let's do it together.
+First, we open System Admin, then SQL.
+Next, we pick the database; write the query.
+And finally, we press Run; download the result.
+And that's it. You can answer an unusual question straight from the database. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

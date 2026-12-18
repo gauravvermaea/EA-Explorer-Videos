@@ -1,0 +1,17 @@
+TITLE: How do I set up a grid column | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Rename, hide, filter or sort a column of the grid.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/set-up-a-grid-column.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to set up a grid column. Why does it matter? A type can have many attributes, and most jobs need only a few.
+Renaming, hiding, filtering and sorting columns makes the grid fit the job in front of you (all applications missing an owner, sorted by cost), and your layout is remembered for next time. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. The goal: the grid shows what you need, the way you need it. Let's do it together.
+First, we open the model's Grid and click a column's header.
+Next, we rename, hide, filter or sort it.
+And finally, your columns are kept for you.
+Done! The grid shows what you need, the way you need it. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

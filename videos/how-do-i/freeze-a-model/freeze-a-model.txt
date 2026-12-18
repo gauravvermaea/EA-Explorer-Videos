@@ -1,0 +1,16 @@
+TITLE: How do I freeze a model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Make a model read only for good; it can still be copied, compared and reported on.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/freeze-a-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to freeze a model. Why does it matter? Some models must stay exactly as they were: an approved baseline, a record submitted to a regulator, the state at an acquisition.
+Freezing makes the model read only for good, while it can still be copied, compared and reported on. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Admin role on the model. The goal: a model can never change again, and everyone can trust that. Let's do it together.
+First, we open Model Admin, then Wizards on the model and choose Freeze.
+And finally, we read what it means and confirm.
+And that's it. A model can never change again, and everyone can trust that. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

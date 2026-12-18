@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,750
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,750 --> 00:00:05,200
+needs to freeze a model.
+
+3
+00:00:05,200 --> 00:00:06,350
+Why does it matter?
+
+4
+00:00:06,350 --> 00:00:08,950
+Some models must stay exactly as they were:
+
+5
+00:00:08,950 --> 00:00:12,340
+an approved baseline, a record submitted to a regulator,
+
+6
+00:00:12,340 --> 00:00:14,040
+the state at an acquisition.
+
+7
+00:00:15,040 --> 00:00:17,650
+Freezing makes the model read only for good,
+
+8
+00:00:17,650 --> 00:00:20,920
+while it can still be copied, compared and reported on.
+
+9
+00:00:20,920 --> 00:00:24,600
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+10
+00:00:24,600 --> 00:00:27,270
+Repository: the models at strategic, segment,
+
+11
+00:00:27,270 --> 00:00:29,230
+capability and transition levels.
+
+12
+00:00:29,230 --> 00:00:32,020
+Pieter needs the Model Admin role on the model.
+
+13
+00:00:32,020 --> 00:00:34,460
+The goal: a model can never change again,
+
+14
+00:00:34,460 --> 00:00:36,120
+and everyone can trust that.
+
+15
+00:00:36,120 --> 00:00:37,360
+Let's do it together.
+
+16
+00:00:38,760 --> 00:00:42,250
+First, we open Model Admin, then Wizards on the model and
+
+17
+00:00:42,250 --> 00:00:43,110
+choose Freeze.
+
+18
+00:00:49,220 --> 00:00:51,900
+And finally, we read what it means and confirm.
+
+19
+00:00:53,500 --> 00:00:54,370
+And that's it.
+
+20
+00:00:54,370 --> 00:00:58,080
+A model can never change again, and everyone can trust that.
+
+21
+00:00:58,080 --> 00:01:01,680
+Every field on this screen is explained on this task's own
+
+22
+00:01:01,680 --> 00:01:02,920
+page on the website.
+
+23
+00:01:02,920 --> 00:01:06,510
+EA Explorer: less copying between spreadsheets and slides,
+
+24
+00:01:06,510 --> 00:01:08,180
+and more real architecture.

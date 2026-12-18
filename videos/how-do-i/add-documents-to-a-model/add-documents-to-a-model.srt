@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,000
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,000 --> 00:00:05,200
+needs to add documents to a model.
+
+3
+00:00:05,200 --> 00:00:06,430
+Why does it matter?
+
+4
+00:00:06,430 --> 00:00:10,120
+Some knowledge belongs in documents rather than entities:
+
+5
+00:00:10,120 --> 00:00:13,620
+a design rationale, a vendor contract, workshop notes.
+
+6
+00:00:14,620 --> 00:00:17,570
+Keeping them with the model, classified and linked to
+
+7
+00:00:17,570 --> 00:00:21,020
+entities, means they are found where they are relevant instead
+
+8
+00:00:21,020 --> 00:00:22,250
+of on someone's drive.
+
+9
+00:00:22,250 --> 00:00:24,140
+In TOGAF terms: Phases B, C and D:
+
+10
+00:00:24,140 --> 00:00:27,150
+recording the building blocks and relationships of the
+
+11
+00:00:27,150 --> 00:00:29,040
+baseline and target architectures.
+
+12
+00:00:29,040 --> 00:00:32,050
+Ravi needs a role on the model that may change content
+
+13
+00:00:32,050 --> 00:00:33,270
+(Architect or higher).
+
+14
+00:00:33,270 --> 00:00:36,500
+The goal: documents that explain a model are kept with it.
+
+15
+00:00:36,500 --> 00:00:37,670
+Let's do it together.
+
+16
+00:00:39,070 --> 00:00:41,470
+First, we open the model, Documents.
+
+17
+00:00:44,040 --> 00:00:46,640
+Next, we press Add a document: the file,
+
+18
+00:00:46,640 --> 00:00:48,320
+its class and title; Save.
+
+19
+00:00:55,480 --> 00:00:57,670
+And finally, we link it from an entity.
+
+20
+00:00:59,270 --> 00:01:00,510
+That's all it takes.
+
+21
+00:01:00,510 --> 00:01:03,480
+Documents that explain a model are kept with it.
+
+22
+00:01:03,480 --> 00:01:07,070
+Every field on this screen is explained on this task's own
+
+23
+00:01:07,070 --> 00:01:08,310
+page on the website.
+
+24
+00:01:08,310 --> 00:01:11,340
+EA Explorer: open-source enterprise architecture,
+
+25
+00:01:11,340 --> 00:01:12,520
+ready when you are.

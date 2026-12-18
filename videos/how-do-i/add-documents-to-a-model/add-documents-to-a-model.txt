@@ -1,0 +1,17 @@
+TITLE: How do I add documents to a model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Files kept with a model and linked to its entities.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-documents-to-a-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to add documents to a model. Why does it matter? Some knowledge belongs in documents rather than entities: a design rationale, a vendor contract, workshop notes.
+Keeping them with the model, classified and linked to entities, means they are found where they are relevant instead of on someone's drive. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: documents that explain a model are kept with it. Let's do it together.
+First, we open the model, Documents.
+Next, we press Add a document: the file, its class and title; Save.
+And finally, we link it from an entity.
+That's all it takes. Documents that explain a model are kept with it. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

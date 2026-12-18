@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,460
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,460 --> 00:00:05,560
+needs to run a compliance review.
+
+3
+00:00:05,560 --> 00:00:06,770
+Why does it matter?
+
+4
+00:00:06,770 --> 00:00:09,380
+A compliance review, part of ADM phase G,
+
+5
+00:00:09,380 --> 00:00:13,000
+checks that what is being built matches the architecture,
+
+6
+00:00:13,000 --> 00:00:15,040
+principles and standards agreed.
+
+7
+00:00:16,040 --> 00:00:19,450
+Findings become actions, and agreed exceptions become
+
+8
+00:00:19,450 --> 00:00:20,350
+dispensations.
+
+9
+00:00:20,350 --> 00:00:23,630
+In TOGAF terms: Phase G, Implementation Governance:
+
+10
+00:00:23,630 --> 00:00:25,620
+architecture compliance review.
+
+11
+00:00:25,620 --> 00:00:29,230
+Thabo needs a role on the project (Architect or higher),
+
+12
+00:00:29,230 --> 00:00:31,090
+unless a step says otherwise.
+
+13
+00:00:31,090 --> 00:00:34,500
+The goal: a solution or change is checked against the
+
+14
+00:00:34,500 --> 00:00:35,340
+architecture.
+
+15
+00:00:35,340 --> 00:00:36,690
+Let's do it together.
+
+16
+00:00:38,090 --> 00:00:41,520
+First, we open the project, Governance, Compliance review.
+
+17
+00:00:44,310 --> 00:00:47,140
+Next, we name what is reviewed; answer each check.
+
+18
+00:00:48,540 --> 00:00:51,880
+And finally, we record the outcome and actions; send for
+
+19
+00:00:51,880 --> 00:00:52,420
+sign-off.
+
+20
+00:00:54,020 --> 00:00:54,950
+And we're done.
+
+21
+00:00:54,950 --> 00:00:58,490
+A solution or change is checked against the architecture.
+
+22
+00:00:58,490 --> 00:01:02,090
+Every field on this screen is explained on this task's own
+
+23
+00:01:02,090 --> 00:01:03,330
+page on the website.
+
+24
+00:01:03,330 --> 00:01:06,370
+EA Explorer: open-source enterprise architecture,
+
+25
+00:01:06,370 --> 00:01:07,540
+ready when you are.

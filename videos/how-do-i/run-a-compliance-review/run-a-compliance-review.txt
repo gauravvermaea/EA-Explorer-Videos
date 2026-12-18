@@ -1,0 +1,17 @@
+TITLE: How do I run a compliance review | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Check a solution or change against the architecture, principles and standards.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/run-a-compliance-review.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to run a compliance review. Why does it matter? A compliance review, part of ADM phase G, checks that what is being built matches the architecture, principles and standards agreed.
+Findings become actions, and agreed exceptions become dispensations. In TOGAF terms: Phase G, Implementation Governance: architecture compliance review. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: a solution or change is checked against the architecture. Let's do it together.
+First, we open the project, Governance, Compliance review.
+Next, we name what is reviewed; answer each check.
+And finally, we record the outcome and actions; send for sign-off.
+And we're done. A solution or change is checked against the architecture. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

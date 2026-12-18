@@ -1,0 +1,17 @@
+TITLE: How do I find what an error code means | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Look up a code such as EAX-AUTH-001: what it means, its usual cause and what to do.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/find-what-an-error-code-means.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to find what an error code means. Why does it matter? Every problem EA Explorer finds has a code of the form EAX-AREA-NNN.
+The code is the quickest way from "something is wrong" to "this is what to do": it is the same in the screens, the API, the logs, health, alerts and eax status, and it never changes its meaning. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Before starting: anyone can look a code up; putting it right usually needs the Super Admin or IT Admin role. The goal: you know what the problem is and what to do next. Let's do it together.
+First, we find the code: at the end of an error message in brackets, in System Admin, then Running, then Health or, then Alerts, or in eax status.
+Next, we look it up in the Error codes guide (Documentation, then Website, then Guides), or on the machine run eax errors <code>, for example eax errors EAX-AUTH-001.
+And finally, we do what it says, in order. If the problem stays, run eax diag and send its report with the code.
+That's all it takes. You know what the problem is and what to do next. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

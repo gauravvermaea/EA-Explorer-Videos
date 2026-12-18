@@ -1,0 +1,123 @@
+1
+00:00:00,600 --> 00:00:03,200
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,200 --> 00:00:05,870
+needs to find what an error code means.
+
+3
+00:00:05,870 --> 00:00:07,170
+Why does it matter?
+
+4
+00:00:07,170 --> 00:00:10,870
+Every problem EA Explorer finds has a code of the form
+
+5
+00:00:10,870 --> 00:00:11,760
+EAX-AREA-NNN.
+
+6
+00:00:12,760 --> 00:00:16,260
+The code is the quickest way from "something is wrong" to
+
+7
+00:00:16,260 --> 00:00:19,460
+"this is what to do": it is the same in the screens,
+
+8
+00:00:19,460 --> 00:00:22,470
+the API, the logs, health, alerts and eax status,
+
+9
+00:00:22,470 --> 00:00:24,500
+and it never changes its meaning.
+
+10
+00:00:24,500 --> 00:00:26,650
+In TOGAF terms: Outside the method:
+
+11
+00:00:26,650 --> 00:00:30,210
+this keeps the tool that holds the Architecture Repository
+
+12
+00:00:30,210 --> 00:00:30,700
+running.
+
+13
+00:00:30,700 --> 00:00:34,390
+Before starting: anyone can look a code up; putting it right
+
+14
+00:00:34,390 --> 00:00:37,280
+usually needs the Super Admin or IT Admin role.
+
+15
+00:00:37,280 --> 00:00:40,900
+The goal: you know what the problem is and what to do next.
+
+16
+00:00:40,900 --> 00:00:42,190
+Let's do it together.
+
+17
+00:00:43,590 --> 00:00:47,180
+First, we find the code: at the end of an error message in
+
+18
+00:00:47,180 --> 00:00:50,650
+brackets, in System Admin, then Running, then Health or,
+
+19
+00:00:50,650 --> 00:00:52,510
+then Alerts, or in eax status.
+
+20
+00:00:56,830 --> 00:01:01,060
+Next, we look it up in the Error codes guide (Documentation,
+
+21
+00:01:01,060 --> 00:01:05,290
+then Website, then Guides), or on the machine run eax errors
+
+22
+00:01:05,290 --> 00:01:08,390
+<code>, for example eax errors EAX-AUTH-001.
+
+23
+00:01:12,250 --> 00:01:14,780
+And finally, we do what it says, in order.
+
+24
+00:01:14,780 --> 00:01:18,330
+If the problem stays, run eax diag and send its report with
+
+25
+00:01:18,330 --> 00:01:18,870
+the code.
+
+26
+00:01:20,470 --> 00:01:21,670
+That's all it takes.
+
+27
+00:01:21,670 --> 00:01:24,630
+You know what the problem is and what to do next.
+
+28
+00:01:24,630 --> 00:01:28,120
+Every field on this screen is explained on this task's own
+
+29
+00:01:28,120 --> 00:01:29,330
+page on the website.
+
+30
+00:01:29,330 --> 00:01:30,050
+EA Explorer.
+
+31
+00:01:30,050 --> 00:01:33,480
+Architecture you can trust, and decisions you can defend.

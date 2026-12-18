@@ -1,0 +1,111 @@
+1
+00:00:00,600 --> 00:00:03,190
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,190 --> 00:00:06,050
+needs to restore part of the installation.
+
+3
+00:00:06,050 --> 00:00:07,350
+Why does it matter?
+
+4
+00:00:07,350 --> 00:00:10,480
+Damage is often partial: a database corrupted,
+
+5
+00:00:10,480 --> 00:00:12,660
+files deleted, a setting broken.
+
+6
+00:00:13,660 --> 00:00:16,730
+Restoring only that part from a backup fixes it while
+
+7
+00:00:16,730 --> 00:00:20,140
+everything else (including work done since) stays as it is.
+
+8
+00:00:20,140 --> 00:00:23,380
+A backup of now is taken first, and the maintenance page
+
+9
+00:00:23,380 --> 00:00:25,340
+warning is shown before it starts.
+
+10
+00:00:25,340 --> 00:00:27,370
+In TOGAF terms: Outside the method:
+
+11
+00:00:27,370 --> 00:00:30,200
+this protects the Architecture Repository itself,
+
+12
+00:00:30,200 --> 00:00:32,340
+the record every ADM phase relies on.
+
+13
+00:00:32,340 --> 00:00:34,310
+Kagiso needs the Super Admin role.
+
+14
+00:00:34,310 --> 00:00:37,890
+The goal: the databases, the files or the config are back from
+
+15
+00:00:37,890 --> 00:00:38,410
+a backup.
+
+16
+00:00:38,410 --> 00:00:39,630
+Let's do it together.
+
+17
+00:00:41,030 --> 00:00:43,930
+First, we open System Admin, then Restores.
+
+18
+00:00:46,710 --> 00:00:50,160
+Next, we pick the backup; tick the parts: databases,
+
+19
+00:00:50,160 --> 00:00:51,220
+files or config.
+
+20
+00:00:52,620 --> 00:00:56,360
+And finally, we read the maintenance page warning and accept
+
+21
+00:00:56,360 --> 00:00:57,420
+it; type RESTORE.
+
+22
+00:00:57,420 --> 00:00:59,360
+A backup of now is taken first.
+
+23
+00:01:00,960 --> 00:01:01,960
+And there it is.
+
+24
+00:01:01,960 --> 00:01:05,810
+The databases, the files or the config are back from a backup.
+
+25
+00:01:05,810 --> 00:01:09,420
+Every field on this screen is explained on this task's own
+
+26
+00:01:09,420 --> 00:01:10,660
+page on the website.
+
+27
+00:01:10,660 --> 00:01:14,390
+EA Explorer: your whole architecture practice, in one place.
+
+28
+00:01:14,390 --> 00:01:17,010
+Open source, and built for the whole team.

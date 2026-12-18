@@ -1,0 +1,18 @@
+TITLE: How do I move a model to the archive database | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Take a model out of the working database, whole with its history; its admins can bring it back.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/move-a-model-to-the-archive-database.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to move a model to the archive database. Why does it matter? Old models slow nothing much, but they clutter lists and backups.
+Moving one to the archive database keeps it with its history, out of everyday work, and its admins can bring it back. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Admin role on the model. The goal: a model is out of the working database but kept whole. Let's do it together.
+First, we open Model Admin, then Wizards on the model and choose Move to the archive.
+Next, we read what refers to it: a model another derives from, or a project uses, cannot move.
+Then, we type its name to confirm.
+And finally, to bring it back: Model Admin, then Archive.
+And there it is. A model is out of the working database but kept whole. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

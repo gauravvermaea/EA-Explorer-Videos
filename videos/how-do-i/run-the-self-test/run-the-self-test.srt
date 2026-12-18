@@ -1,0 +1,107 @@
+1
+00:00:00,600 --> 00:00:02,990
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,990 --> 00:00:04,690
+needs to run the self-test.
+
+3
+00:00:04,690 --> 00:00:05,890
+Why does it matter?
+
+4
+00:00:05,890 --> 00:00:08,970
+The self-test checks that every role can sign in,
+
+5
+00:00:08,970 --> 00:00:11,860
+every area answers and the main journeys work,
+
+6
+00:00:11,860 --> 00:00:14,700
+in its own fixtures, so nothing real changes.
+
+7
+00:00:15,700 --> 00:00:18,780
+Run it after an update or a change of settings.
+
+8
+00:00:18,780 --> 00:00:21,070
+In TOGAF terms: Outside the method:
+
+9
+00:00:21,070 --> 00:00:24,870
+this keeps the tool that holds the Architecture Repository
+
+10
+00:00:24,870 --> 00:00:25,390
+running.
+
+11
+00:00:25,390 --> 00:00:28,410
+Kagiso needs the Super Admin or IT Admin role.
+
+12
+00:00:28,410 --> 00:00:31,940
+The goal: you know the installation works, end to end.
+
+13
+00:00:31,940 --> 00:00:33,320
+Let's do it together.
+
+14
+00:00:34,720 --> 00:00:38,600
+First, we open System Admin, then Tools, then Self-test.
+
+15
+00:00:41,710 --> 00:00:44,830
+Next, we press Smoke test: every role signs in,
+
+16
+00:00:44,830 --> 00:00:48,940
+every main area answers, every page opens and the key journeys
+
+17
+00:00:48,940 --> 00:00:49,740
+work once (a
+
+18
+00:00:51,170 --> 00:00:52,730
+And finally, we start it.
+
+19
+00:00:52,730 --> 00:00:54,860
+It makes its own test data, tests,
+
+20
+00:00:54,860 --> 00:00:58,240
+writes a report and removes what it made; nothing else
+
+21
+00:00:58,240 --> 00:00:58,740
+changes.
+
+22
+00:01:00,340 --> 00:01:01,340
+And there it is.
+
+23
+00:01:01,340 --> 00:01:04,090
+You know the installation works, end to end.
+
+24
+00:01:04,090 --> 00:01:07,720
+Every field on this screen is explained on this task's own
+
+25
+00:01:07,720 --> 00:01:08,970
+page on the website.
+
+26
+00:01:08,970 --> 00:01:12,600
+EA Explorer: less copying between spreadsheets and slides,
+
+27
+00:01:12,600 --> 00:01:14,280
+and more real architecture.

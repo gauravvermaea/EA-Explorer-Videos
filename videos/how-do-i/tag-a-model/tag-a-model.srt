@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,800
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,800 --> 00:00:05,090
+needs to tag a model.
+
+3
+00:00:05,090 --> 00:00:06,260
+Why does it matter?
+
+4
+00:00:06,260 --> 00:00:08,850
+Tags mark moments that matter: a baseline,
+
+5
+00:00:08,850 --> 00:00:10,630
+a submission, before a merge.
+
+6
+00:00:11,630 --> 00:00:14,500
+Projects compare tags, KPIs are kept at them,
+
+7
+00:00:14,500 --> 00:00:16,660
+and you can always go back to one.
+
+8
+00:00:16,660 --> 00:00:20,230
+In TOGAF terms: Phase H and the Architecture Repository:
+
+9
+00:00:20,230 --> 00:00:24,180
+change to the baseline is controlled, recorded and reversible.
+
+10
+00:00:24,180 --> 00:00:26,850
+Pieter needs the Committer role or higher.
+
+11
+00:00:26,850 --> 00:00:29,340
+The goal: a moment in a model is named,
+
+12
+00:00:29,340 --> 00:00:31,190
+to compare with or return to.
+
+13
+00:00:31,190 --> 00:00:32,520
+Let's do it together.
+
+14
+00:00:33,920 --> 00:00:37,460
+First, we open Model Admin, then Wizards, Tag a model now,
+
+15
+00:00:37,460 --> 00:00:38,620
+and pick the model.
+
+16
+00:00:44,490 --> 00:00:47,460
+And finally, we name the tag (e.g.
+
+17
+00:00:47,460 --> 00:00:49,210
+Baseline 2026); Tag.
+
+18
+00:00:53,300 --> 00:00:53,620
+Done!
+
+19
+00:00:53,620 --> 00:00:57,430
+A moment in a model is named, to compare with or return to.
+
+20
+00:00:57,430 --> 00:01:01,170
+Every field on this screen is explained on this task's own
+
+21
+00:01:01,170 --> 00:01:02,460
+page on the website.
+
+22
+00:01:02,460 --> 00:01:03,230
+EA Explorer.
+
+23
+00:01:03,230 --> 00:01:06,910
+Architecture you can trust, and decisions you can defend.

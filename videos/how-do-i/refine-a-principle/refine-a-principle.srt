@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,470
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,470 --> 00:00:05,250
+needs to refine a principle.
+
+3
+00:00:05,250 --> 00:00:06,470
+Why does it matter?
+
+4
+00:00:06,470 --> 00:00:10,100
+Broad principles sometimes need sharpening for a context:
+
+5
+00:00:10,100 --> 00:00:13,610
+"Reuse before buy" might become "Reuse the group claims
+
+6
+00:00:13,610 --> 00:00:15,140
+platform before buying".
+
+7
+00:00:16,140 --> 00:00:19,150
+A refinement keeps the link to the broader rule.
+
+8
+00:00:19,150 --> 00:00:21,650
+In TOGAF terms: Architecture principles,
+
+9
+00:00:21,650 --> 00:00:23,900
+refined for one architecture effort.
+
+10
+00:00:23,900 --> 00:00:27,410
+Thabo needs a role on the project (Architect or higher),
+
+11
+00:00:27,410 --> 00:00:29,230
+unless a step says otherwise.
+
+12
+00:00:29,230 --> 00:00:32,730
+The goal: a broad principle has a specific form for this
+
+13
+00:00:32,730 --> 00:00:33,230
+project.
+
+14
+00:00:33,230 --> 00:00:34,550
+Let's do it together.
+
+15
+00:00:35,950 --> 00:00:38,410
+First, we open the project, Principles.
+
+16
+00:00:41,860 --> 00:00:44,220
+Next, on the broader principle, Refine it.
+
+17
+00:00:45,620 --> 00:00:47,990
+And finally, we write the statement; Save.
+
+18
+00:00:52,080 --> 00:00:52,970
+And that's it.
+
+19
+00:00:52,970 --> 00:00:56,460
+A broad principle has a specific form for this project.
+
+20
+00:00:56,460 --> 00:01:00,140
+Every field on this screen is explained on this task's own
+
+21
+00:01:00,140 --> 00:01:01,400
+page on the website.
+
+22
+00:01:01,400 --> 00:01:02,170
+EA Explorer.
+
+23
+00:01:02,170 --> 00:01:05,780
+Architecture you can trust, and decisions you can defend.

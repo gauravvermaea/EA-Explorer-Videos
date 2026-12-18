@@ -1,0 +1,17 @@
+TITLE: How do I refine a principle | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A principle that makes a broader one more specific.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/refine-a-principle.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to refine a principle. Why does it matter? Broad principles sometimes need sharpening for a context: "Reuse before buy" might become "Reuse the group claims platform before buying".
+A refinement keeps the link to the broader rule. In TOGAF terms: Architecture principles, refined for one architecture effort. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: a broad principle has a specific form for this project. Let's do it together.
+First, we open the project, Principles.
+Next, on the broader principle, Refine it.
+And finally, we write the statement; Save.
+And that's it. A broad principle has a specific form for this project. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

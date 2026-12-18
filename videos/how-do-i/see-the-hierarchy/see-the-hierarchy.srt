@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:03,000
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,000 --> 00:00:05,330
+needs to see a model as a hierarchy.
+
+3
+00:00:05,330 --> 00:00:06,560
+Why does it matter?
+
+4
+00:00:06,560 --> 00:00:08,830
+Many architectures are hierarchies:
+
+5
+00:00:08,830 --> 00:00:12,780
+capabilities within capabilities, processes within processes.
+
+6
+00:00:13,780 --> 00:00:17,340
+The hierarchy shows them nested, like a capability map,
+
+7
+00:00:17,340 --> 00:00:19,350
+so gaps and overlaps stand out.
+
+8
+00:00:19,350 --> 00:00:22,580
+In TOGAF terms: Architecture views and viewpoints:
+
+9
+00:00:22,580 --> 00:00:25,560
+artifacts that address stakeholders' concerns,
+
+10
+00:00:25,560 --> 00:00:26,660
+in any ADM phase.
+
+11
+00:00:26,660 --> 00:00:29,440
+The goal: you see a model as a nested tree.
+
+12
+00:00:29,440 --> 00:00:30,800
+Let's do it together.
+
+13
+00:00:32,200 --> 00:00:35,380
+First, we open the model, Content, then Hierarchy.
+
+14
+00:00:39,120 --> 00:00:41,690
+Next, we choose the type; open the levels.
+
+15
+00:00:43,090 --> 00:00:45,620
+And finally, we click an entity to open it.
+
+16
+00:00:47,220 --> 00:00:48,240
+And there it is.
+
+17
+00:00:48,240 --> 00:00:50,330
+You see a model as a nested tree.
+
+18
+00:00:50,330 --> 00:00:54,020
+Every field on this screen is explained on this task's own
+
+19
+00:00:54,020 --> 00:00:55,290
+page on the website.
+
+20
+00:00:55,290 --> 00:00:58,980
+EA Explorer: less copying between spreadsheets and slides,
+
+21
+00:00:58,980 --> 00:01:00,700
+and more real architecture.

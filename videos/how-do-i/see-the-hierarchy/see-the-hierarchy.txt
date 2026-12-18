@@ -1,0 +1,17 @@
+TITLE: How do I see a model as a hierarchy | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+Entities nested under their parents, like a capability map.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-the-hierarchy.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to see a model as a hierarchy. Why does it matter? Many architectures are hierarchies: capabilities within capabilities, processes within processes.
+The hierarchy shows them nested, like a capability map, so gaps and overlaps stand out. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. The goal: you see a model as a nested tree. Let's do it together.
+First, we open the model, Content, then Hierarchy.
+Next, we choose the type; open the levels.
+And finally, we click an entity to open it.
+And there it is. You see a model as a nested tree. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:02,960
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,960 --> 00:00:04,760
+needs to map a Keycloak role.
+
+3
+00:00:04,760 --> 00:00:05,940
+Why does it matter?
+
+4
+00:00:05,940 --> 00:00:09,730
+Mapping a role means people get their EA Explorer access from
+
+5
+00:00:09,730 --> 00:00:13,090
+the groups they are already in, so access follows your
+
+6
+00:00:13,090 --> 00:00:16,630
+organisation's joiners, movers and leavers without manual
+
+7
+00:00:16,630 --> 00:00:16,940
+work.
+
+8
+00:00:17,940 --> 00:00:21,410
+In TOGAF terms: The Preliminary phase's architecture
+
+9
+00:00:21,410 --> 00:00:24,870
+capability: who does architecture work and with what
+
+10
+00:00:24,870 --> 00:00:25,540
+authority.
+
+11
+00:00:25,540 --> 00:00:27,740
+Kagiso needs the User Admin role.
+
+12
+00:00:27,740 --> 00:00:31,270
+The goal: a directory group gives an EA Explorer role
+
+13
+00:00:31,270 --> 00:00:32,200
+automatically.
+
+14
+00:00:32,200 --> 00:00:33,600
+Let's do it together.
+
+15
+00:00:35,000 --> 00:00:38,300
+First, we open System Admin, then Users and roles,
+
+16
+00:00:38,300 --> 00:00:39,620
+Map a Keycloak role.
+
+17
+00:00:45,370 --> 00:00:47,370
+Next, we pick the group and the role.
+
+18
+00:00:48,770 --> 00:00:52,070
+And finally, we press Save; people in the group get the role
+
+19
+00:00:52,070 --> 00:00:53,280
+at their next sign-in.
+
+20
+00:00:57,360 --> 00:00:58,260
+And that's it.
+
+21
+00:00:58,260 --> 00:01:01,970
+A directory group gives an EA Explorer role automatically.
+
+22
+00:01:01,970 --> 00:01:05,680
+Every field on this screen is explained on this task's own
+
+23
+00:01:05,680 --> 00:01:06,960
+page on the website.
+
+24
+00:01:06,960 --> 00:01:10,670
+EA Explorer: less copying between spreadsheets and slides,
+
+25
+00:01:10,670 --> 00:01:12,390
+and more real architecture.

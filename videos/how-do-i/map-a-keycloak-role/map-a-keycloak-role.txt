@@ -1,0 +1,17 @@
+TITLE: How do I map a Keycloak role | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, People and access
+
+DESCRIPTION:
+Turn a directory group into an EA Explorer role.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/map-a-keycloak-role.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to map a Keycloak role. Why does it matter? Mapping a role means people get their EA Explorer access from the groups they are already in, so access follows your organisation's joiners, movers and leavers without manual work.
+In TOGAF terms: The Preliminary phase's architecture capability: who does architecture work and with what authority. Kagiso needs the User Admin role. The goal: a directory group gives an EA Explorer role automatically. Let's do it together.
+First, we open System Admin, then Users and roles, Map a Keycloak role.
+Next, we pick the group and the role.
+And finally, we press Save; people in the group get the role at their next sign-in.
+And that's it. A directory group gives an EA Explorer role automatically. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:02,890
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,890 --> 00:00:04,580
+needs to make a pairing key.
+
+3
+00:00:04,580 --> 00:00:05,720
+Why does it matter?
+
+4
+00:00:05,720 --> 00:00:09,340
+A pairing key is how another site proves it may send to this
+
+5
+00:00:09,340 --> 00:00:09,580
+one.
+
+6
+00:00:10,580 --> 00:00:14,080
+It is shown once and only its fingerprint is kept here,
+
+7
+00:00:14,080 --> 00:00:17,270
+so a copied key cannot be read back from the site.
+
+8
+00:00:17,270 --> 00:00:19,500
+In TOGAF terms: Outside the method:
+
+9
+00:00:19,500 --> 00:00:23,190
+this keeps the tool that holds the Architecture Repository
+
+10
+00:00:23,190 --> 00:00:23,700
+running.
+
+11
+00:00:23,700 --> 00:00:26,630
+Kagiso needs the Super Admin or IT Admin role.
+
+12
+00:00:26,630 --> 00:00:29,560
+The goal: another site can pair with this one.
+
+13
+00:00:29,560 --> 00:00:30,900
+Let's do it together.
+
+14
+00:00:32,300 --> 00:00:35,360
+First, we open System Admin, then Site pairings,
+
+15
+00:00:35,360 --> 00:00:36,580
+Make a pairing key.
+
+16
+00:00:46,180 --> 00:00:47,650
+Next, we name it; Make.
+
+17
+00:00:53,660 --> 00:00:57,090
+And finally, we copy it now: only its fingerprint is kept
+
+18
+00:00:57,090 --> 00:00:57,390
+here.
+
+19
+00:00:58,990 --> 00:00:59,310
+Done!
+
+20
+00:00:59,310 --> 00:01:01,580
+Another site can pair with this one.
+
+21
+00:01:01,580 --> 00:01:05,240
+Every field on this screen is explained on this task's own
+
+22
+00:01:05,240 --> 00:01:06,510
+page on the website.
+
+23
+00:01:06,510 --> 00:01:10,170
+EA Explorer: less copying between spreadsheets and slides,
+
+24
+00:01:10,170 --> 00:01:11,880
+and more real architecture.

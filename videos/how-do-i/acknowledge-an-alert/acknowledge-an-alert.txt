@@ -1,0 +1,16 @@
+TITLE: How do I acknowledge an alert | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Say you have seen it, so it stops repeating.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/acknowledge-an-alert.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to acknowledge an alert. Why does it matter? Alerts tell the System Admins that a check failed: a service down, a disk filling, backups late.
+Acknowledging says a person has seen it, so it stops repeating and nobody else starts on the same problem. The check keeps running, so the alert closes by itself when the cause is fixed. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: the alert stops repeating, and others see someone is on it. Let's do it together.
+First, we open System Admin, then Running, then Alerts.
+And finally, we open the alert; Acknowledge, with a note if you like.
+And we're done. The alert stops repeating, and others see someone is on it. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

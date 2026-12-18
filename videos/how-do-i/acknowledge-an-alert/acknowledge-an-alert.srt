@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:02,970
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,970 --> 00:00:04,830
+needs to acknowledge an alert.
+
+3
+00:00:04,830 --> 00:00:06,020
+Why does it matter?
+
+4
+00:00:06,020 --> 00:00:09,130
+Alerts tell the System Admins that a check failed:
+
+5
+00:00:09,130 --> 00:00:11,930
+a service down, a disk filling, backups late.
+
+6
+00:00:12,930 --> 00:00:15,260
+Acknowledging says a person has seen it,
+
+7
+00:00:15,260 --> 00:00:18,530
+so it stops repeating and nobody else starts on the same
+
+8
+00:00:18,530 --> 00:00:18,990
+problem.
+
+9
+00:00:18,990 --> 00:00:22,430
+The check keeps running, so the alert closes by itself when
+
+10
+00:00:22,430 --> 00:00:23,540
+the cause is fixed.
+
+11
+00:00:23,540 --> 00:00:25,580
+In TOGAF terms: Outside the method:
+
+12
+00:00:25,580 --> 00:00:28,960
+this keeps the tool that holds the Architecture Repository
+
+13
+00:00:28,960 --> 00:00:29,430
+running.
+
+14
+00:00:29,430 --> 00:00:32,110
+Kagiso needs the Super Admin or IT Admin role.
+
+15
+00:00:32,110 --> 00:00:34,210
+The goal: the alert stops repeating,
+
+16
+00:00:34,210 --> 00:00:36,080
+and others see someone is on it.
+
+17
+00:00:36,080 --> 00:00:37,300
+Let's do it together.
+
+18
+00:00:38,700 --> 00:00:42,170
+First, we open System Admin, then Running, then Alerts.
+
+19
+00:00:45,350 --> 00:00:47,960
+And finally, we open the alert; Acknowledge,
+
+20
+00:00:47,960 --> 00:00:49,380
+with a note if you like.
+
+21
+00:00:50,980 --> 00:00:51,880
+And we're done.
+
+22
+00:00:51,880 --> 00:00:55,420
+The alert stops repeating, and others see someone is on it.
+
+23
+00:00:55,420 --> 00:00:58,900
+Every field on this screen is explained on this task's own
+
+24
+00:00:58,900 --> 00:01:00,100
+page on the website.
+
+25
+00:01:00,100 --> 00:01:03,590
+That's EA Explorer: from the first question to the board's
+
+26
+00:01:03,590 --> 00:01:05,210
+decision, all in one place.

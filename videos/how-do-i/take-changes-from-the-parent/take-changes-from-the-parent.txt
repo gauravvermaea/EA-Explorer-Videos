@@ -1,0 +1,17 @@
+TITLE: How do I take changes from the parent | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Versions and merging
+
+DESCRIPTION:
+Bring the parent's newer metamodel and content down into a child.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/take-changes-from-the-parent.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to take changes from the parent. Why does it matter? While a child is worked on, its parent may change.
+Taking the changes keeps the child current, and where both changed the same thing you choose which wins. In TOGAF terms: Phase H and the Architecture Repository: change to the baseline is controlled, recorded and reversible. Pieter needs the Model Admin role on the model. The goal: a child model is up to date with its parent. Let's do it together.
+First, we open Model Admin, then Wizards, Propagate changes from the parent, and pick the child.
+Next, we see what changed in the parent; where both changed, choose which wins.
+And finally, we confirm.
+And we're done. A child model is up to date with its parent. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

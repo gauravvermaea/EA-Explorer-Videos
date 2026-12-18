@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,650
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,650 --> 00:00:05,880
+needs to take changes from the parent.
+
+3
+00:00:05,880 --> 00:00:06,990
+Why does it matter?
+
+4
+00:00:06,990 --> 00:00:09,930
+While a child is worked on, its parent may change.
+
+5
+00:00:10,930 --> 00:00:13,540
+Taking the changes keeps the child current,
+
+6
+00:00:13,540 --> 00:00:17,190
+and where both changed the same thing you choose which wins.
+
+7
+00:00:17,190 --> 00:00:20,600
+In TOGAF terms: Phase H and the Architecture Repository:
+
+8
+00:00:20,600 --> 00:00:24,370
+change to the baseline is controlled, recorded and reversible.
+
+9
+00:00:24,370 --> 00:00:27,220
+Pieter needs the Model Admin role on the model.
+
+10
+00:00:27,220 --> 00:00:30,510
+The goal: a child model is up to date with its parent.
+
+11
+00:00:30,510 --> 00:00:31,780
+Let's do it together.
+
+12
+00:00:33,180 --> 00:00:35,710
+First, we open Model Admin, then Wizards,
+
+13
+00:00:35,710 --> 00:00:39,030
+Propagate changes from the parent, and pick the child.
+
+14
+00:00:42,110 --> 00:00:45,420
+Next, we see what changed in the parent; where both changed,
+
+15
+00:00:45,420 --> 00:00:46,410
+choose which wins.
+
+16
+00:00:47,810 --> 00:00:49,610
+And finally, we confirm.
+
+17
+00:00:51,210 --> 00:00:52,140
+And we're done.
+
+18
+00:00:52,140 --> 00:00:54,860
+A child model is up to date with its parent.
+
+19
+00:00:54,860 --> 00:00:58,450
+Every field on this screen is explained on this task's own
+
+20
+00:00:58,450 --> 00:00:59,690
+page on the website.
+
+21
+00:00:59,690 --> 00:01:02,730
+EA Explorer: open-source enterprise architecture,
+
+22
+00:01:02,730 --> 00:01:03,900
+ready when you are.

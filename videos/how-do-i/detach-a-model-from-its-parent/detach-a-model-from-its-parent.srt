@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,770
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,770 --> 00:00:06,210
+needs to detach a model from its parent.
+
+3
+00:00:06,210 --> 00:00:07,360
+Why does it matter?
+
+4
+00:00:07,360 --> 00:00:10,710
+A child model merges back into its parent and takes its
+
+5
+00:00:10,710 --> 00:00:11,200
+changes.
+
+6
+00:00:12,200 --> 00:00:15,780
+When that link no longer makes sense (the work went its own
+
+7
+00:00:15,780 --> 00:00:19,530
+way, the parent is retired), detaching makes it an independent
+
+8
+00:00:19,530 --> 00:00:19,900
+model.
+
+9
+00:00:19,900 --> 00:00:23,660
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+10
+00:00:23,660 --> 00:00:26,380
+Repository: the models at strategic, segment,
+
+11
+00:00:26,380 --> 00:00:28,380
+capability and transition levels.
+
+12
+00:00:28,380 --> 00:00:31,230
+Pieter needs the Model Admin role on the model.
+
+13
+00:00:31,230 --> 00:00:33,780
+The goal: a child model stands on its own.
+
+14
+00:00:33,780 --> 00:00:35,050
+Let's do it together.
+
+15
+00:00:36,450 --> 00:00:39,130
+First, we open Model Admin, then Wizards,
+
+16
+00:00:39,130 --> 00:00:41,680
+Detach or reparent, and pick the child.
+
+17
+00:00:47,550 --> 00:00:49,960
+Next, we choose Detach; give a reason.
+
+18
+00:00:53,860 --> 00:00:55,660
+And finally, we confirm.
+
+19
+00:00:57,260 --> 00:00:58,300
+And there it is.
+
+20
+00:00:58,300 --> 00:01:00,370
+A child model stands on its own.
+
+21
+00:01:00,370 --> 00:01:04,130
+Every field on this screen is explained on this task's own
+
+22
+00:01:04,130 --> 00:01:05,430
+page on the website.
+
+23
+00:01:05,430 --> 00:01:08,600
+EA Explorer: open-source enterprise architecture,
+
+24
+00:01:08,600 --> 00:01:09,830
+ready when you are.

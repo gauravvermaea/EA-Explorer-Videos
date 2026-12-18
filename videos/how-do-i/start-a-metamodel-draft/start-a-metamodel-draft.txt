@@ -1,0 +1,17 @@
+TITLE: How do I start a metamodel draft | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Metamodels
+
+DESCRIPTION:
+Changes to a model's types, attributes and relationships, reviewed before they apply.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/start-a-metamodel-draft.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to start a metamodel draft. Why does it matter? Changing a metamodel changes what everyone can record.
+A draft collects the changes and sends them for review before they apply. In TOGAF terms: The content framework and content metamodel: what building blocks and relationships the architecture may hold. Pieter needs the Model Admin role on the model. The goal: a metamodel change starts as a draft for review. Let's do it together.
+First, we open Model Admin, then Metamodel drafts, New metamodel draft.
+Next, we name it; add the changes.
+And finally, we press Send for review.
+Done! A metamodel change starts as a draft for review. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,730
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,730 --> 00:00:05,720
+needs to start a metamodel draft.
+
+3
+00:00:05,720 --> 00:00:06,860
+Why does it matter?
+
+4
+00:00:06,860 --> 00:00:10,110
+Changing a metamodel changes what everyone can record.
+
+5
+00:00:11,110 --> 00:00:14,830
+A draft collects the changes and sends them for review before
+
+6
+00:00:14,830 --> 00:00:15,500
+they apply.
+
+7
+00:00:15,500 --> 00:00:19,160
+In TOGAF terms: The content framework and content metamodel:
+
+8
+00:00:19,160 --> 00:00:22,750
+what building blocks and relationships the architecture may
+
+9
+00:00:22,750 --> 00:00:23,060
+hold.
+
+10
+00:00:23,060 --> 00:00:25,920
+Pieter needs the Model Admin role on the model.
+
+11
+00:00:25,920 --> 00:00:29,460
+The goal: a metamodel change starts as a draft for review.
+
+12
+00:00:29,460 --> 00:00:30,740
+Let's do it together.
+
+13
+00:00:32,140 --> 00:00:35,490
+First, we open Model Admin, then Metamodel drafts,
+
+14
+00:00:35,490 --> 00:00:36,840
+New metamodel draft.
+
+15
+00:00:42,500 --> 00:00:44,760
+Next, we name it; add the changes.
+
+16
+00:00:46,160 --> 00:00:48,500
+And finally, we press Send for review.
+
+17
+00:00:52,570 --> 00:00:52,890
+Done!
+
+18
+00:00:52,890 --> 00:00:55,970
+A metamodel change starts as a draft for review.
+
+19
+00:00:55,970 --> 00:00:59,690
+Every field on this screen is explained on this task's own
+
+20
+00:00:59,690 --> 00:01:00,970
+page on the website.
+
+21
+00:01:00,970 --> 00:01:01,740
+EA Explorer.
+
+22
+00:01:01,740 --> 00:01:05,400
+Architecture you can trust, and decisions you can defend.

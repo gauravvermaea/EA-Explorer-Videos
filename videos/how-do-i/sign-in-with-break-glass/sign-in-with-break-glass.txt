@@ -1,0 +1,17 @@
+TITLE: How do I sign in with break glass | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Security
+
+DESCRIPTION:
+When sign-in itself is down: the break-glass password.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/sign-in-with-break-glass.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to sign in with break glass. Why does it matter? If Keycloak itself fails, nobody can sign in the usual way.
+The break-glass password, kept safe outside EA Explorer, gets an administrator in to fix it; every use is logged. In TOGAF terms: Outside the method: this protects the repository and who reaches it. Kagiso needs the break-glass password. The goal: you can get in when normal sign-in is down. Let's do it together.
+First, we open https://<your EA Explorer address>/#/break-glass.
+Next, we give the break-glass password, kept safe outside EA Explorer.
+And finally, we fix sign-in; every break-glass sign-in is logged.
+And there it is. You can get in when normal sign-in is down. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

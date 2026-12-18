@@ -1,0 +1,18 @@
+TITLE: How do I get help on any screen | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Getting around
+
+DESCRIPTION:
+What the screen in front of you is for, and how to use it.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/get-help-on-any-screen.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to get help on any screen. Why does it matter? Every screen, tab, pop-up and button in EA Explorer has help that explains what it is for and how to use it, one key press away.
+It is the quickest way to learn the tool as you work. In TOGAF terms: General use of the tool, across every part of the Architecture Repository. The goal: you understand the screen in front of you. Let's do it together.
+First, we press F1, or ?, then Help for this page: a panel beside the page explains what is on the
+Next, we hover over a button, tab or field for a short tooltip.
+Then, we go to ?, then Questions (or Documentation, then How do I, then Questions): every question for your role, with its quick steps, the guide to read
+And finally, we go to ?, then Documentation: every document that ships with your version, each printable; ?, then Website for every How
+That's all it takes. You understand the screen in front of you. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

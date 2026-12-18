@@ -1,0 +1,107 @@
+1
+00:00:00,600 --> 00:00:02,940
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,940 --> 00:00:04,960
+needs to get help on any screen.
+
+3
+00:00:04,960 --> 00:00:06,160
+Why does it matter?
+
+4
+00:00:06,160 --> 00:00:09,960
+Every screen, tab, pop-up and button in EA Explorer has help
+
+5
+00:00:09,960 --> 00:00:12,930
+that explains what it is for and how to use it,
+
+6
+00:00:12,930 --> 00:00:14,130
+one key press away.
+
+7
+00:00:15,130 --> 00:00:18,380
+It is the quickest way to learn the tool as you work.
+
+8
+00:00:18,380 --> 00:00:20,840
+In TOGAF terms: General use of the tool,
+
+9
+00:00:20,840 --> 00:00:23,840
+across every part of the Architecture Repository.
+
+10
+00:00:23,840 --> 00:00:27,040
+The goal: you understand the screen in front of you.
+
+11
+00:00:27,040 --> 00:00:28,320
+Let's do it together.
+
+12
+00:00:29,720 --> 00:00:32,910
+First, we press F1, or ?, then Help for this page:
+
+13
+00:00:32,910 --> 00:00:35,920
+a panel beside the page explains what is on the
+
+14
+00:00:40,340 --> 00:00:43,670
+Next, we hover over a button, tab or field for a short
+
+15
+00:00:43,670 --> 00:00:44,170
+tooltip.
+
+16
+00:00:45,570 --> 00:00:48,730
+Then, we go to ?, then Questions (or Documentation,
+
+17
+00:00:48,730 --> 00:00:52,510
+then How do I, then Questions): every question for your role,
+
+18
+00:00:52,510 --> 00:00:54,920
+with its quick steps, the guide to read
+
+19
+00:00:56,320 --> 00:00:58,970
+And finally, we go to ?, then Documentation:
+
+20
+00:00:58,970 --> 00:01:01,630
+every document that ships with your version,
+
+21
+00:01:01,630 --> 00:01:04,340
+each printable; ?, then Website for every How
+
+22
+00:01:05,960 --> 00:01:07,150
+That's all it takes.
+
+23
+00:01:07,150 --> 00:01:09,650
+You understand the screen in front of you.
+
+24
+00:01:09,650 --> 00:01:13,090
+Every field on this screen is explained on this task's own
+
+25
+00:01:13,090 --> 00:01:14,280
+page on the website.
+
+26
+00:01:14,280 --> 00:01:17,190
+EA Explorer: open-source enterprise architecture,
+
+27
+00:01:17,190 --> 00:01:18,320
+ready when you are.

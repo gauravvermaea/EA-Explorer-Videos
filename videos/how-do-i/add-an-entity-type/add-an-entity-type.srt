@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,700
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,700 --> 00:00:05,380
+needs to add an entity type.
+
+3
+00:00:05,380 --> 00:00:06,510
+Why does it matter?
+
+4
+00:00:06,510 --> 00:00:09,610
+An entity type is a kind of thing the model records:
+
+5
+00:00:09,610 --> 00:00:12,060
+a capability, an application, a contract.
+
+6
+00:00:13,060 --> 00:00:16,290
+A new type is needed when the organisation wants to answer
+
+7
+00:00:16,290 --> 00:00:19,460
+questions about something the metamodel has no place for.
+
+8
+00:00:19,460 --> 00:00:22,740
+Like any metamodel change it is reviewed before it applies.
+
+9
+00:00:22,740 --> 00:00:26,080
+In TOGAF terms: The content framework and content metamodel:
+
+10
+00:00:26,080 --> 00:00:29,360
+what building blocks and relationships the architecture may
+
+11
+00:00:29,360 --> 00:00:29,640
+hold.
+
+12
+00:00:29,640 --> 00:00:32,260
+Pieter needs the Model Admin role on the model.
+
+13
+00:00:32,260 --> 00:00:35,210
+The goal: the metamodel can hold a new kind of thing.
+
+14
+00:00:35,210 --> 00:00:36,380
+Let's do it together.
+
+15
+00:00:37,780 --> 00:00:40,900
+First, we open the model, Metamodel, then Types.
+
+16
+00:00:43,620 --> 00:00:47,640
+Next, we press New: name, description, domain and icon.
+
+17
+00:00:51,540 --> 00:00:54,130
+And finally, we add its attributes; Save.
+
+18
+00:00:54,130 --> 00:00:55,960
+It is a draft until accepted.
+
+19
+00:01:00,030 --> 00:01:00,900
+And we're done.
+
+20
+00:01:00,900 --> 00:01:03,400
+The metamodel can hold a new kind of thing.
+
+21
+00:01:03,400 --> 00:01:06,760
+Every field on this screen is explained on this task's own
+
+22
+00:01:06,760 --> 00:01:07,930
+page on the website.
+
+23
+00:01:07,930 --> 00:01:11,290
+That's EA Explorer: from the first question to the board's
+
+24
+00:01:11,290 --> 00:01:12,860
+decision, all in one place.

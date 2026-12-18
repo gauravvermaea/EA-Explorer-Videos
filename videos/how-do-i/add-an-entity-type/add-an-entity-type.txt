@@ -1,0 +1,17 @@
+TITLE: How do I add an entity type | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Metamodels
+
+DESCRIPTION:
+A new kind of element in a model's metamodel.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-an-entity-type.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to add an entity type. Why does it matter? An entity type is a kind of thing the model records: a capability, an application, a contract.
+A new type is needed when the organisation wants to answer questions about something the metamodel has no place for. Like any metamodel change it is reviewed before it applies. In TOGAF terms: The content framework and content metamodel: what building blocks and relationships the architecture may hold. Pieter needs the Model Admin role on the model. The goal: the metamodel can hold a new kind of thing. Let's do it together.
+First, we open the model, Metamodel, then Types.
+Next, we press New: name, description, domain and icon.
+And finally, we add its attributes; Save. It is a draft until accepted.
+And we're done. The metamodel can hold a new kind of thing. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

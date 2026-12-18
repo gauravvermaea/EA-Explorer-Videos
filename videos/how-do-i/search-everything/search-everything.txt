@@ -1,0 +1,17 @@
+TITLE: How do I search everything | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Getting around
+
+DESCRIPTION:
+Every model, entity, project, document and page you may see, at once.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/search-everything.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to search everything. Why does it matter? Search looks across everything you have access to at once, so you do not need to know which model or project holds what you are looking for.
+In TOGAF terms: General use of the tool, across every part of the Architecture Repository. The goal: you find any model, entity, project or document you may see. Let's do it together.
+First, we open Home, then Search everything (or press / and choose search).
+Next, we type the words; filter by kind or model.
+And finally, we open a result.
+And there it is. You find any model, entity, project or document you may see. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

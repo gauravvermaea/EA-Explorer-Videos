@@ -1,0 +1,16 @@
+TITLE: How do I undo a load | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Bringing data in
+
+DESCRIPTION:
+Take back everything one load brought in.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/undo-a-load.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to undo a load. Why does it matter? If a load turns out to be wrong, undoing it removes everything it brought in at once, so a bad file never needs cleaning up by hand.
+In TOGAF terms: Supports the content of phases B, C and D (baseline architectures), keeping the Architecture Landscape current from the systems that already know it. Ravi needs a role on the model that may change content (Architect or higher). The goal: everything one load brought in is taken back. Let's do it together.
+First, we open the model, Import and export, its loads.
+And finally, we open the load; Undo.
+And there it is. Everything one load brought in is taken back. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

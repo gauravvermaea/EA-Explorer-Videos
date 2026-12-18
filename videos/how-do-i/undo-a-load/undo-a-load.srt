@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:04,240
+Ravi, a solution architect at Protea, needs to undo a load.
+
+2
+00:00:04,240 --> 00:00:05,410
+Why does it matter?
+
+3
+00:00:05,410 --> 00:00:07,390
+If a load turns out to be wrong,
+
+4
+00:00:07,390 --> 00:00:10,600
+undoing it removes everything it brought in at once,
+
+5
+00:00:10,600 --> 00:00:13,440
+so a bad file never needs cleaning up by hand.
+
+6
+00:00:14,440 --> 00:00:17,420
+In TOGAF terms: Supports the content of phases B,
+
+7
+00:00:17,420 --> 00:00:19,420
+C and D (baseline architectures),
+
+8
+00:00:19,420 --> 00:00:23,010
+keeping the Architecture Landscape current from the systems
+
+9
+00:00:23,010 --> 00:00:24,280
+that already know it.
+
+10
+00:00:24,280 --> 00:00:27,570
+Ravi needs a role on the model that may change content
+
+11
+00:00:27,570 --> 00:00:28,900
+(Architect or higher).
+
+12
+00:00:28,900 --> 00:00:32,250
+The goal: everything one load brought in is taken back.
+
+13
+00:00:32,250 --> 00:00:33,520
+Let's do it together.
+
+14
+00:00:34,920 --> 00:00:38,340
+First, we open the model, Import and export, its loads.
+
+15
+00:00:41,120 --> 00:00:43,430
+And finally, we open the load; Undo.
+
+16
+00:00:47,560 --> 00:00:48,560
+And there it is.
+
+17
+00:00:48,560 --> 00:00:51,360
+Everything one load brought in is taken back.
+
+18
+00:00:51,360 --> 00:00:54,970
+Every field on this screen is explained on this task's own
+
+19
+00:00:54,970 --> 00:00:56,210
+page on the website.
+
+20
+00:00:56,210 --> 00:00:56,960
+EA Explorer.
+
+21
+00:00:56,960 --> 00:01:00,510
+Architecture you can trust, and decisions you can defend.

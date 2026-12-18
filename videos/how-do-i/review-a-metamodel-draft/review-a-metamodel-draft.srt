@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,710
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,710 --> 00:00:05,750
+needs to review a metamodel draft.
+
+3
+00:00:05,750 --> 00:00:06,890
+Why does it matter?
+
+4
+00:00:06,890 --> 00:00:10,000
+A metamodel change changes what everyone may record,
+
+5
+00:00:10,000 --> 00:00:12,220
+so a second pair of eyes is worth it:
+
+6
+00:00:12,220 --> 00:00:15,210
+does the type make sense, is the attribute needed,
+
+7
+00:00:15,210 --> 00:00:16,890
+will the reports still work?
+
+8
+00:00:17,890 --> 00:00:21,640
+In TOGAF terms: The content framework and content metamodel:
+
+9
+00:00:21,640 --> 00:00:25,340
+what building blocks and relationships the architecture may
+
+10
+00:00:25,340 --> 00:00:25,650
+hold.
+
+11
+00:00:25,650 --> 00:00:28,590
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:28,590 --> 00:00:32,340
+The goal: a metamodel change is checked before it applies to
+
+13
+00:00:32,340 --> 00:00:32,910
+everyone.
+
+14
+00:00:32,910 --> 00:00:34,220
+Let's do it together.
+
+15
+00:00:35,620 --> 00:00:39,330
+First, we open Model Admin, then Metamodel drafts and the
+
+16
+00:00:39,330 --> 00:00:39,720
+draft.
+
+17
+00:00:42,230 --> 00:00:45,500
+Next, we read the summary; Comment on the draft if you need
+
+18
+00:00:45,500 --> 00:00:45,660
+to.
+
+19
+00:00:49,580 --> 00:00:52,710
+And finally, we press Accept the metamodel changes,
+
+20
+00:00:52,710 --> 00:00:54,190
+or Reject with a reason.
+
+21
+00:01:03,820 --> 00:01:05,050
+That's all it takes.
+
+22
+00:01:05,050 --> 00:01:08,730
+A metamodel change is checked before it applies to everyone.
+
+23
+00:01:08,730 --> 00:01:12,290
+Every field on this screen is explained on this task's own
+
+24
+00:01:12,290 --> 00:01:13,510
+page on the website.
+
+25
+00:01:13,510 --> 00:01:16,520
+EA Explorer: open-source enterprise architecture,
+
+26
+00:01:16,520 --> 00:01:17,690
+ready when you are.

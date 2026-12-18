@@ -1,0 +1,17 @@
+TITLE: How do I review a metamodel draft | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Metamodels
+
+DESCRIPTION:
+Comment, accept or reject proposed metamodel changes.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/review-a-metamodel-draft.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to review a metamodel draft. Why does it matter? A metamodel change changes what everyone may record, so a second pair of eyes is worth it: does the type make sense, is the attribute needed, will the reports still work?
+In TOGAF terms: The content framework and content metamodel: what building blocks and relationships the architecture may hold. Pieter needs the Model Admin role on the model. The goal: a metamodel change is checked before it applies to everyone. Let's do it together.
+First, we open Model Admin, then Metamodel drafts and the draft.
+Next, we read the summary; Comment on the draft if you need to.
+And finally, we press Accept the metamodel changes, or Reject with a reason.
+That's all it takes. A metamodel change is checked before it applies to everyone. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

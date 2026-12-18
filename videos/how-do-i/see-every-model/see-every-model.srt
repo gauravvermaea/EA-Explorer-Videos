@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:03,930
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,930 --> 00:00:06,420
+needs to see every model and its state.
+
+3
+00:00:06,420 --> 00:00:07,640
+Why does it matter?
+
+4
+00:00:07,640 --> 00:00:10,900
+Model Admins and System Admins need the whole list:
+
+5
+00:00:10,900 --> 00:00:12,760
+kinds, levels, owners, locks.
+
+6
+00:00:13,760 --> 00:00:17,340
+It is where to spot models nobody owns or that have gone
+
+7
+00:00:17,340 --> 00:00:17,720
+stale.
+
+8
+00:00:17,720 --> 00:00:21,680
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+9
+00:00:21,680 --> 00:00:24,550
+Repository: the models at strategic, segment,
+
+10
+00:00:24,550 --> 00:00:26,660
+capability and transition levels.
+
+11
+00:00:26,660 --> 00:00:29,470
+The goal: you see every model and its state.
+
+12
+00:00:29,470 --> 00:00:30,810
+Let's do it together.
+
+13
+00:00:32,210 --> 00:00:34,830
+First, we open Model Admin, then Models.
+
+14
+00:00:38,010 --> 00:00:40,850
+Next, we filter by kind, level or state.
+
+15
+00:00:42,250 --> 00:00:45,300
+And finally, we open a model's wizards from its row.
+
+16
+00:00:46,900 --> 00:00:48,140
+That's all it takes.
+
+17
+00:00:48,140 --> 00:00:50,250
+You see every model and its state.
+
+18
+00:00:50,250 --> 00:00:53,860
+Every field on this screen is explained on this task's own
+
+19
+00:00:53,860 --> 00:00:55,100
+page on the website.
+
+20
+00:00:55,100 --> 00:00:58,700
+EA Explorer: less copying between spreadsheets and slides,
+
+21
+00:00:58,700 --> 00:01:00,380
+and more real architecture.

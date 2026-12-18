@@ -1,0 +1,17 @@
+TITLE: How do I see every model and its state | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Every model with its kind, level, owner and locks.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-every-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to see every model and its state. Why does it matter? Model Admins and System Admins need the whole list: kinds, levels, owners, locks.
+It is where to spot models nobody owns or that have gone stale. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. The goal: you see every model and its state. Let's do it together.
+First, we open Model Admin, then Models.
+Next, we filter by kind, level or state.
+And finally, we open a model's wizards from its row.
+That's all it takes. You see every model and its state. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

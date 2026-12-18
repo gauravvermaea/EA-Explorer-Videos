@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,540
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,540 --> 00:00:05,300
+needs to add a stakeholder.
+
+3
+00:00:05,300 --> 00:00:06,550
+Why does it matter?
+
+4
+00:00:06,550 --> 00:00:09,880
+Every architecture project serves people: sponsors,
+
+5
+00:00:09,880 --> 00:00:11,770
+users, operators, regulators.
+
+6
+00:00:12,770 --> 00:00:16,430
+Writing them down with their concerns is the first step of the
+
+7
+00:00:16,430 --> 00:00:20,040
+ADM's Architecture Vision, and it decides which views and key
+
+8
+00:00:20,040 --> 00:00:21,690
+questions the project needs.
+
+9
+00:00:21,690 --> 00:00:24,350
+In TOGAF terms: Phase A, Architecture Vision:
+
+10
+00:00:24,350 --> 00:00:26,950
+identifying stakeholders and their concerns.
+
+11
+00:00:26,950 --> 00:00:30,260
+Thabo needs a role on the project (Architect or higher),
+
+12
+00:00:30,260 --> 00:00:31,980
+unless a step says otherwise.
+
+13
+00:00:31,980 --> 00:00:35,290
+The goal: the project knows who it must keep informed or
+
+14
+00:00:35,290 --> 00:00:35,880
+satisfied.
+
+15
+00:00:35,880 --> 00:00:37,120
+Let's do it together.
+
+16
+00:00:38,520 --> 00:00:41,090
+First, we open the project, Stakeholders.
+
+17
+00:00:43,710 --> 00:00:47,980
+Next, we press Add a stakeholder: name, role and organisation.
+
+18
+00:00:49,380 --> 00:00:51,770
+And finally, we fill in their position,
+
+19
+00:00:51,770 --> 00:00:53,600
+concerns and engagement; Save.
+
+20
+00:00:57,730 --> 00:00:58,610
+And that's it.
+
+21
+00:00:58,610 --> 00:01:02,190
+The project knows who it must keep informed or satisfied.
+
+22
+00:01:02,190 --> 00:01:05,840
+Every field on this screen is explained on this task's own
+
+23
+00:01:05,840 --> 00:01:07,100
+page on the website.
+
+24
+00:01:07,100 --> 00:01:10,870
+EA Explorer: your whole architecture practice, in one place.
+
+25
+00:01:10,870 --> 00:01:13,510
+Open source, and built for the whole team.

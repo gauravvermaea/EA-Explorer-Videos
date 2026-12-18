@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:02,860
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,860 --> 00:00:04,680
+needs to comment on an entity.
+
+3
+00:00:04,680 --> 00:00:05,840
+Why does it matter?
+
+4
+00:00:05,840 --> 00:00:09,500
+Comments keep conversations beside the thing they are about,
+
+5
+00:00:09,500 --> 00:00:10,720
+instead of in email.
+
+6
+00:00:11,720 --> 00:00:13,940
+Those following the entity are told,
+
+7
+00:00:13,940 --> 00:00:16,650
+and the comment is resolved when dealt with,
+
+8
+00:00:16,650 --> 00:00:18,490
+so open questions are visible.
+
+9
+00:00:18,490 --> 00:00:20,590
+In TOGAF terms: Phases B, C and D:
+
+10
+00:00:20,590 --> 00:00:23,910
+recording the building blocks and relationships of the
+
+11
+00:00:23,910 --> 00:00:26,010
+baseline and target architectures.
+
+12
+00:00:26,010 --> 00:00:29,700
+The goal: a question or note sits on the entity it is about.
+
+13
+00:00:29,700 --> 00:00:30,990
+Let's do it together.
+
+14
+00:00:32,390 --> 00:00:34,560
+First, we open the entity; Comment.
+
+15
+00:00:38,470 --> 00:00:40,060
+Next, we write it; Comment.
+
+16
+00:00:40,060 --> 00:00:41,780
+Those who follow it are told.
+
+17
+00:00:45,680 --> 00:00:48,790
+And finally, we press Resolve it when it is dealt with.
+
+18
+00:00:52,900 --> 00:00:54,150
+That's all it takes.
+
+19
+00:00:54,150 --> 00:00:57,290
+A question or note sits on the entity it is about.
+
+20
+00:00:57,290 --> 00:01:00,930
+Every field on this screen is explained on this task's own
+
+21
+00:01:00,930 --> 00:01:02,180
+page on the website.
+
+22
+00:01:02,180 --> 00:01:05,250
+EA Explorer: open-source enterprise architecture,
+
+23
+00:01:05,250 --> 00:01:06,450
+ready when you are.

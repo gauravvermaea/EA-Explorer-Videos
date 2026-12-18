@@ -1,0 +1,17 @@
+TITLE: How do I see what your AI assistant did | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, AI
+
+DESCRIPTION:
+Every call your AI assistant made in your name.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-your-ai-activity.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to see what your AI assistant did. Why does it matter? Every call your AI assistant makes is recorded: the tool, what it read, what it changed.
+You can check its work and undo anything it changed. In TOGAF terms: Outside the standard's method, but in service of it: AI speeds up gathering content (phases B to D), analysis (E) and reporting to stakeholders, with people reviewing every change. The goal: you see what your AI assistant did in your name. Let's do it together.
+First, we open AI, then My AI activity.
+Next, we read each call: the tool, what it read or changed.
+And finally, anything it changed is an uncommitted change you can undo.
+Done! You see what your AI assistant did in your name. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

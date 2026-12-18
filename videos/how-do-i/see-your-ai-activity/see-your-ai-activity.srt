@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,040
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,040 --> 00:00:05,680
+needs to see what your AI assistant did.
+
+3
+00:00:05,680 --> 00:00:06,930
+Why does it matter?
+
+4
+00:00:06,930 --> 00:00:10,690
+Every call your AI assistant makes is recorded: the tool,
+
+5
+00:00:10,690 --> 00:00:12,670
+what it read, what it changed.
+
+6
+00:00:13,670 --> 00:00:16,900
+You can check its work and undo anything it changed.
+
+7
+00:00:16,900 --> 00:00:19,760
+In TOGAF terms: Outside the standard's method,
+
+8
+00:00:19,760 --> 00:00:23,610
+but in service of it: AI speeds up gathering content (phases B
+
+9
+00:00:23,610 --> 00:00:26,720
+to D), analysis (E) and reporting to stakeholders,
+
+10
+00:00:26,720 --> 00:00:28,890
+with people reviewing every change.
+
+11
+00:00:28,890 --> 00:00:32,500
+The goal: you see what your AI assistant did in your name.
+
+12
+00:00:32,500 --> 00:00:33,800
+Let's do it together.
+
+13
+00:00:35,200 --> 00:00:38,240
+First, we open AI, then My AI activity.
+
+14
+00:00:42,150 --> 00:00:45,750
+Next, we read each call: the tool, what it read or changed.
+
+15
+00:00:47,150 --> 00:00:50,890
+And finally, anything it changed is an uncommitted change you
+
+16
+00:00:50,890 --> 00:00:51,450
+can undo.
+
+17
+00:00:53,050 --> 00:00:53,360
+Done!
+
+18
+00:00:53,360 --> 00:00:56,300
+You see what your AI assistant did in your name.
+
+19
+00:00:56,300 --> 00:00:59,860
+Every field on this screen is explained on this task's own
+
+20
+00:00:59,860 --> 00:01:01,090
+page on the website.
+
+21
+00:01:01,090 --> 00:01:04,770
+EA Explorer: your whole architecture practice, in one place.
+
+22
+00:01:04,770 --> 00:01:07,350
+Open source, and built for the whole team.

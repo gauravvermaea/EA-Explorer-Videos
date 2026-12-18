@@ -1,0 +1,17 @@
+TITLE: How do I read the logs | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Every service's log, and the web log.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/read-the-logs.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to read the logs. Why does it matter? Logs are where the detail of a failure lives.
+Reading them, or downloading them for support, is usually the fastest way to the cause. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: you see what a service did and why something failed. Let's do it together.
+First, we open System Admin, then Logs.
+Next, we pick the service; filter by level or words.
+And finally, we download them for support.
+Done! You see what a service did and why something failed. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

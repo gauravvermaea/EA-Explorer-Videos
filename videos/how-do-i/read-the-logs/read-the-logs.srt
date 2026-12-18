@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:04,470
+Kagiso, Protea's system administrator, needs to read the logs.
+
+2
+00:00:04,470 --> 00:00:05,650
+Why does it matter?
+
+3
+00:00:05,650 --> 00:00:08,460
+Logs are where the detail of a failure lives.
+
+4
+00:00:09,460 --> 00:00:12,370
+Reading them, or downloading them for support,
+
+5
+00:00:12,370 --> 00:00:14,910
+is usually the fastest way to the cause.
+
+6
+00:00:14,910 --> 00:00:17,130
+In TOGAF terms: Outside the method:
+
+7
+00:00:17,130 --> 00:00:20,800
+this keeps the tool that holds the Architecture Repository
+
+8
+00:00:20,800 --> 00:00:21,310
+running.
+
+9
+00:00:21,310 --> 00:00:24,220
+Kagiso needs the Super Admin or IT Admin role.
+
+10
+00:00:24,220 --> 00:00:28,150
+The goal: you see what a service did and why something failed.
+
+11
+00:00:28,150 --> 00:00:29,480
+Let's do it together.
+
+12
+00:00:30,880 --> 00:00:33,630
+First, we open System Admin, then Logs.
+
+13
+00:00:36,550 --> 00:00:39,890
+Next, we pick the service; filter by level or words.
+
+14
+00:00:41,290 --> 00:00:43,830
+And finally, we download them for support.
+
+15
+00:00:45,430 --> 00:00:45,740
+Done!
+
+16
+00:00:45,740 --> 00:00:48,960
+You see what a service did and why something failed.
+
+17
+00:00:48,960 --> 00:00:52,540
+Every field on this screen is explained on this task's own
+
+18
+00:00:52,540 --> 00:00:53,780
+page on the website.
+
+19
+00:00:53,780 --> 00:00:56,810
+EA Explorer: open-source enterprise architecture,
+
+20
+00:00:56,810 --> 00:00:57,990
+ready when you are.

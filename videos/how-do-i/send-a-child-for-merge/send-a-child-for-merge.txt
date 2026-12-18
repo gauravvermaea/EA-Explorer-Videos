@@ -1,0 +1,17 @@
+TITLE: How do I send a child model for merge | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Versions and merging
+
+DESCRIPTION:
+Send the child's changes to the parent's admins to review.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/send-a-child-for-merge.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to send a child model for merge. Why does it matter? When work in a child model is ready, sending it for merge shows the parent's admins what changed and asks them to review.
+In TOGAF terms: Phase H and the Architecture Repository: change to the baseline is controlled, recorded and reversible. Pieter needs the Model Admin role on the model. The goal: a child's work goes to the parent's admins to review. Let's do it together.
+First, we open Model Admin, then Wizards, Send for merge into the parent, and pick the child.
+Next, we see the preview of the changes; add a note for the reviewers.
+And finally, we press Send.
+And we're done. A child's work goes to the parent's admins to review. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

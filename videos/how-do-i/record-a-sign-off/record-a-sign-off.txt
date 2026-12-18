@@ -1,0 +1,17 @@
+TITLE: How do I record a sign-off decision | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A stakeholder's approval or rejection, with its evidence.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/record-a-sign-off.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to record a sign-off decision. Why does it matter? Not every approver uses the app: some approve by email or in a meeting.
+Recording their decision with the evidence keeps the sign-off record complete. In TOGAF terms: Architecture governance: approval of deliverables. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: a decision made outside EA Explorer is on the record, with its evidence. Let's do it together.
+First, we open the project, Sign-off, and the deliverable.
+Next, we press Record a sign-off decision: approved or rejected, who decided.
+And finally, we attach the evidence (the email, the minutes); Save.
+And that's it. A decision made outside EA Explorer is on the record, with its evidence. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

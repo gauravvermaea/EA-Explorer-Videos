@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,510
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,510 --> 00:00:05,840
+needs to record a sign-off decision.
+
+3
+00:00:05,840 --> 00:00:07,070
+Why does it matter?
+
+4
+00:00:07,070 --> 00:00:09,140
+Not every approver uses the app:
+
+5
+00:00:09,140 --> 00:00:11,600
+some approve by email or in a meeting.
+
+6
+00:00:12,600 --> 00:00:16,330
+Recording their decision with the evidence keeps the sign-off
+
+7
+00:00:16,330 --> 00:00:17,300
+record complete.
+
+8
+00:00:17,300 --> 00:00:19,750
+In TOGAF terms: Architecture governance:
+
+9
+00:00:19,750 --> 00:00:21,280
+approval of deliverables.
+
+10
+00:00:21,280 --> 00:00:24,700
+Thabo needs a role on the project (Architect or higher),
+
+11
+00:00:24,700 --> 00:00:26,470
+unless a step says otherwise.
+
+12
+00:00:26,470 --> 00:00:29,830
+The goal: a decision made outside EA Explorer is on the
+
+13
+00:00:29,830 --> 00:00:31,420
+record, with its evidence.
+
+14
+00:00:31,420 --> 00:00:32,700
+Let's do it together.
+
+15
+00:00:34,100 --> 00:00:37,470
+First, we open the project, Sign-off, and the deliverable.
+
+16
+00:00:42,430 --> 00:00:45,160
+Next, we press Record a sign-off decision:
+
+17
+00:00:45,160 --> 00:00:47,380
+approved or rejected, who decided.
+
+18
+00:00:51,000 --> 00:00:53,760
+And finally, we attach the evidence (the email,
+
+19
+00:00:53,760 --> 00:00:54,870
+the minutes); Save.
+
+20
+00:00:58,970 --> 00:00:59,860
+And that's it.
+
+21
+00:00:59,860 --> 00:01:03,220
+A decision made outside EA Explorer is on the record,
+
+22
+00:01:03,220 --> 00:01:04,360
+with its evidence.
+
+23
+00:01:04,360 --> 00:01:08,030
+Every field on this screen is explained on this task's own
+
+24
+00:01:08,030 --> 00:01:09,300
+page on the website.
+
+25
+00:01:09,300 --> 00:01:12,970
+EA Explorer: less copying between spreadsheets and slides,
+
+26
+00:01:12,970 --> 00:01:14,690
+and more real architecture.

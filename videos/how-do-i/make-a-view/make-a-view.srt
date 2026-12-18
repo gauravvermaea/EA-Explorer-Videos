@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:02,820
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,820 --> 00:00:04,490
+needs to make your own view.
+
+3
+00:00:04,490 --> 00:00:05,630
+Why does it matter?
+
+4
+00:00:05,630 --> 00:00:09,160
+A view chooses what to show from the model for one purpose.
+
+5
+00:00:10,160 --> 00:00:13,780
+Making your own lets you answer questions the standard views
+
+6
+00:00:13,780 --> 00:00:14,200
+do not.
+
+7
+00:00:14,200 --> 00:00:17,210
+In TOGAF terms: Architecture views and viewpoints:
+
+8
+00:00:17,210 --> 00:00:19,980
+artifacts that address stakeholders' concerns,
+
+9
+00:00:19,980 --> 00:00:21,010
+in any ADM phase.
+
+10
+00:00:21,010 --> 00:00:24,260
+Ravi needs a role on the model that may change content
+
+11
+00:00:24,260 --> 00:00:25,590
+(Architect or higher).
+
+12
+00:00:25,590 --> 00:00:28,840
+The goal: a view of the model for one question and one
+
+13
+00:00:28,840 --> 00:00:29,380
+audience.
+
+14
+00:00:29,380 --> 00:00:30,650
+Let's do it together.
+
+15
+00:00:32,050 --> 00:00:34,630
+First, we open the model, Views, New view.
+
+16
+00:00:40,750 --> 00:00:44,250
+Next, we name it; pick the types and relationships it shows.
+
+17
+00:00:45,650 --> 00:00:47,630
+And finally, we press Save view.
+
+18
+00:00:51,710 --> 00:00:52,020
+Done!
+
+19
+00:00:52,020 --> 00:00:55,360
+A view of the model for one question and one audience.
+
+20
+00:00:55,360 --> 00:00:58,940
+Every field on this screen is explained on this task's own
+
+21
+00:00:58,940 --> 00:01:00,180
+page on the website.
+
+22
+00:01:00,180 --> 00:01:03,880
+EA Explorer: your whole architecture practice, in one place.
+
+23
+00:01:03,880 --> 00:01:06,480
+Open source, and built for the whole team.

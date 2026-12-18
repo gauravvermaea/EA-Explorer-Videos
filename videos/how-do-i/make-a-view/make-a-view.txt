@@ -1,0 +1,17 @@
+TITLE: How do I make your own view | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+A view of the model: name it and what it shows.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/make-a-view.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to make your own view. Why does it matter? A view chooses what to show from the model for one purpose.
+Making your own lets you answer questions the standard views do not. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. Ravi needs a role on the model that may change content (Architect or higher). The goal: a view of the model for one question and one audience. Let's do it together.
+First, we open the model, Views, New view.
+Next, we name it; pick the types and relationships it shows.
+And finally, we press Save view.
+Done! A view of the model for one question and one audience. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

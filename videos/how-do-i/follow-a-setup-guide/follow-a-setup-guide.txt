@@ -1,0 +1,17 @@
+TITLE: How do I follow a setup guide | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+A guide with your own values filled into every command.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/follow-a-setup-guide.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to follow a setup guide. Why does it matter? Installing on a server, setting up backups or a DR site, moving machines: each is a sequence of steps that must be right.
+The setup guides write every command with your server names and files filled in, for Windows or Linux, so you copy rather than compose. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: a set-up job is done right, with your own values in every command. Let's do it together.
+First, we open System Admin, then Setup and pick the guide.
+Next, we press Give your values: the server's name, the files, the folders.
+And finally, we copy each command, or download the whole guide.
+And that's it. A set-up job is done right, with your own values in every command. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

@@ -1,0 +1,111 @@
+1
+00:00:00,600 --> 00:00:03,020
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,020 --> 00:00:04,930
+needs to follow a setup guide.
+
+3
+00:00:04,930 --> 00:00:06,140
+Why does it matter?
+
+4
+00:00:06,140 --> 00:00:09,700
+Installing on a server, setting up backups or a DR site,
+
+5
+00:00:09,700 --> 00:00:13,320
+moving machines: each is a sequence of steps that must be
+
+6
+00:00:13,320 --> 00:00:13,710
+right.
+
+7
+00:00:14,710 --> 00:00:18,350
+The setup guides write every command with your server names
+
+8
+00:00:18,350 --> 00:00:20,950
+and files filled in, for Windows or Linux,
+
+9
+00:00:20,950 --> 00:00:22,920
+so you copy rather than compose.
+
+10
+00:00:22,920 --> 00:00:25,080
+In TOGAF terms: Outside the method:
+
+11
+00:00:25,080 --> 00:00:28,670
+this keeps the tool that holds the Architecture Repository
+
+12
+00:00:28,670 --> 00:00:29,160
+running.
+
+13
+00:00:29,160 --> 00:00:32,000
+Kagiso needs the Super Admin or IT Admin role.
+
+14
+00:00:32,000 --> 00:00:34,290
+The goal: a set-up job is done right,
+
+15
+00:00:34,290 --> 00:00:36,630
+with your own values in every command.
+
+16
+00:00:36,630 --> 00:00:37,930
+Let's do it together.
+
+17
+00:00:39,330 --> 00:00:43,000
+First, we open System Admin, then Setup and pick the guide.
+
+18
+00:00:45,280 --> 00:00:48,410
+Next, we press Give your values: the server's name,
+
+19
+00:00:48,410 --> 00:00:49,830
+the files, the folders.
+
+20
+00:00:53,740 --> 00:00:55,750
+And finally, we copy each command,
+
+21
+00:00:55,750 --> 00:00:57,410
+or download the whole guide.
+
+22
+00:00:59,010 --> 00:00:59,870
+And that's it.
+
+23
+00:00:59,870 --> 00:01:03,360
+A set-up job is done right, with your own values in every
+
+24
+00:01:03,360 --> 00:01:03,850
+command.
+
+25
+00:01:03,850 --> 00:01:07,400
+Every field on this screen is explained on this task's own
+
+26
+00:01:07,400 --> 00:01:08,620
+page on the website.
+
+27
+00:01:08,620 --> 00:01:12,170
+That's EA Explorer: from the first question to the board's
+
+28
+00:01:12,170 --> 00:01:13,820
+decision, all in one place.

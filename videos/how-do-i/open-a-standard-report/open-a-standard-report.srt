@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:02,990
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,990 --> 00:00:05,050
+needs to open a standard report.
+
+3
+00:00:05,050 --> 00:00:06,280
+Why does it matter?
+
+4
+00:00:06,280 --> 00:00:09,690
+Standard reports answer common questions (application
+
+5
+00:00:09,690 --> 00:00:13,630
+lifecycle, capability coverage, cost) on any model built on a
+
+6
+00:00:13,630 --> 00:00:15,880
+matching metamodel, with no set-up.
+
+7
+00:00:16,880 --> 00:00:20,210
+In TOGAF terms: Architecture views and viewpoints:
+
+8
+00:00:20,210 --> 00:00:23,260
+artifacts that address stakeholders' concerns,
+
+9
+00:00:23,260 --> 00:00:24,400
+in any ADM phase.
+
+10
+00:00:24,400 --> 00:00:28,120
+The goal: a ready-made report or dashboard on the model.
+
+11
+00:00:28,120 --> 00:00:29,520
+Let's do it together.
+
+12
+00:00:30,920 --> 00:00:34,060
+First, we open the model, Reports, then Reports.
+
+13
+00:00:36,910 --> 00:00:40,720
+And finally, we open a report; it opens its dashboard for this
+
+14
+00:00:40,720 --> 00:00:41,090
+model.
+
+15
+00:00:42,690 --> 00:00:43,710
+And there it is.
+
+16
+00:00:43,710 --> 00:00:46,660
+A ready-made report or dashboard on the model.
+
+17
+00:00:46,660 --> 00:00:50,370
+Every field on this screen is explained on this task's own
+
+18
+00:00:50,370 --> 00:00:51,650
+page on the website.
+
+19
+00:00:51,650 --> 00:00:52,420
+EA Explorer.
+
+20
+00:00:52,420 --> 00:00:56,070
+Architecture you can trust, and decisions you can defend.

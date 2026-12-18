@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,030
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,030 --> 00:00:05,000
+needs to check a document out.
+
+3
+00:00:05,000 --> 00:00:06,250
+Why does it matter?
+
+4
+00:00:06,250 --> 00:00:09,660
+Documents are edited outside EA Explorer, in Office.
+
+5
+00:00:10,660 --> 00:00:13,650
+Checking one out tells everyone it is yours for now,
+
+6
+00:00:13,650 --> 00:00:17,040
+so two people do not change the same document and lose each
+
+7
+00:00:17,040 --> 00:00:17,790
+other's work.
+
+8
+00:00:17,790 --> 00:00:20,260
+In TOGAF terms: The ADM itself: the phases,
+
+9
+00:00:20,260 --> 00:00:23,760
+steps, deliverables and sign-offs of an architecture project.
+
+10
+00:00:23,760 --> 00:00:26,930
+Ravi needs a role on the project (Architect or higher).
+
+11
+00:00:26,930 --> 00:00:30,200
+The goal: you can work on a document without someone else
+
+12
+00:00:30,200 --> 00:00:31,870
+changing it at the same time.
+
+13
+00:00:31,870 --> 00:00:33,080
+Let's do it together.
+
+14
+00:00:34,480 --> 00:00:36,430
+First, we open the document.
+
+15
+00:00:37,830 --> 00:00:40,190
+Next, we press Check out; it downloads.
+
+16
+00:00:44,100 --> 00:00:46,460
+And finally, we change it on your machine.
+
+17
+00:00:48,060 --> 00:00:48,880
+And that's it.
+
+18
+00:00:48,880 --> 00:00:52,520
+You can work on a document without someone else changing it at
+
+19
+00:00:52,520 --> 00:00:53,340
+the same time.
+
+20
+00:00:53,340 --> 00:00:56,750
+Every field on this screen is explained on this task's own
+
+21
+00:00:56,750 --> 00:00:57,920
+page on the website.
+
+22
+00:00:57,920 --> 00:01:01,440
+EA Explorer: your whole architecture practice, in one place.
+
+23
+00:01:01,440 --> 00:01:03,910
+Open source, and built for the whole team.

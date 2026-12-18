@@ -1,0 +1,17 @@
+TITLE: How do I review a merge request | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Versions and merging
+
+DESCRIPTION:
+Accept or reject, change by change, what a child sent.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/review-a-merge-request.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to review a merge request. Why does it matter? A merge request carries a child model's changes back to its parent.
+Reviewing each change, accepting or rejecting with a reason, is what keeps the parent trustworthy. In TOGAF terms: Phase H and the Architecture Repository: change to the baseline is controlled, recorded and reversible. Pieter needs the Model Admin role on the model. The goal: a child's changes are checked before they reach the parent. Let's do it together.
+First, we open Architecture Work, then Merge requests.
+Next, we open the request; accept or reject each change, with a reason.
+And finally, we press Merge: the parent is tagged first.
+Done! A child's changes are checked before they reach the parent. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

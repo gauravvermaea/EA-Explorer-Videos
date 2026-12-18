@@ -1,0 +1,16 @@
+TITLE: How do I see data quality across every model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Data quality
+
+DESCRIPTION:
+Each model's quality score side by side.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-quality-across-models.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to see data quality across every model. Why does it matter? Seeing every model's score side by side shows where the repository is strong and where it needs attention, and which owners to support.
+In TOGAF terms: Supports every ADM phase: the content framework is only useful if its building blocks are complete and correct. The goal: you compare data quality across every model. Let's do it together.
+First, we open System Admin, then Running, then Data quality.
+And finally, sort by score; open a model to fix it.
+And there it is. You compare data quality across every model. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

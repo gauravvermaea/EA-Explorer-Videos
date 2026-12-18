@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:02,980
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,980 --> 00:00:05,790
+needs to see data quality across every model.
+
+3
+00:00:05,790 --> 00:00:06,980
+Why does it matter?
+
+4
+00:00:06,980 --> 00:00:10,420
+Seeing every model's score side by side shows where the
+
+5
+00:00:10,420 --> 00:00:13,550
+repository is strong and where it needs attention,
+
+6
+00:00:13,550 --> 00:00:15,300
+and which owners to support.
+
+7
+00:00:16,300 --> 00:00:18,940
+In TOGAF terms: Supports every ADM phase:
+
+8
+00:00:18,940 --> 00:00:22,730
+the content framework is only useful if its building blocks
+
+9
+00:00:22,730 --> 00:00:24,340
+are complete and correct.
+
+10
+00:00:24,340 --> 00:00:27,810
+The goal: you compare data quality across every model.
+
+11
+00:00:27,810 --> 00:00:29,160
+Let's do it together.
+
+12
+00:00:30,560 --> 00:00:34,550
+First, we open System Admin, then Running, then Data quality.
+
+13
+00:00:37,660 --> 00:00:40,950
+And finally, sort by score; open a model to fix it.
+
+14
+00:00:42,550 --> 00:00:43,560
+And there it is.
+
+15
+00:00:43,560 --> 00:00:46,340
+You compare data quality across every model.
+
+16
+00:00:46,340 --> 00:00:50,000
+Every field on this screen is explained on this task's own
+
+17
+00:00:50,000 --> 00:00:51,270
+page on the website.
+
+18
+00:00:51,270 --> 00:00:52,030
+EA Explorer.
+
+19
+00:00:52,030 --> 00:00:55,630
+Architecture you can trust, and decisions you can defend.

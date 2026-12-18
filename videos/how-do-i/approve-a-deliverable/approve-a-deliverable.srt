@@ -1,0 +1,111 @@
+1
+00:00:00,600 --> 00:00:03,190
+Naledi, Protea's chief information officer,
+
+2
+00:00:03,190 --> 00:00:05,660
+needs to approve or reject a deliverable.
+
+3
+00:00:05,660 --> 00:00:06,810
+Why does it matter?
+
+4
+00:00:06,810 --> 00:00:10,300
+Sign-off is how a project shows the right people agreed to
+
+5
+00:00:10,300 --> 00:00:11,330
+what it produced.
+
+6
+00:00:12,330 --> 00:00:15,630
+Each deliverable has its sign-off people and how many must
+
+7
+00:00:15,630 --> 00:00:16,090
+approve.
+
+8
+00:00:16,090 --> 00:00:17,910
+Your decision, with any comment,
+
+9
+00:00:17,910 --> 00:00:20,080
+is kept with the version you approved,
+
+10
+00:00:20,080 --> 00:00:22,590
+so the record shows exactly what was agreed.
+
+11
+00:00:22,590 --> 00:00:24,870
+In TOGAF terms: Architecture governance:
+
+12
+00:00:24,870 --> 00:00:26,290
+approval of deliverables.
+
+13
+00:00:26,290 --> 00:00:29,590
+Before starting: you are one of the deliverable's sign-off
+
+14
+00:00:29,590 --> 00:00:29,990
+people.
+
+15
+00:00:29,990 --> 00:00:33,130
+The goal: your sign-off is recorded on the deliverable,
+
+16
+00:00:33,130 --> 00:00:33,920
+with the date.
+
+17
+00:00:33,920 --> 00:00:35,120
+Let's do it together.
+
+18
+00:00:36,520 --> 00:00:38,680
+First, we open the link you were sent,
+
+19
+00:00:38,680 --> 00:00:40,390
+or the project's Sign-off tab.
+
+20
+00:00:43,250 --> 00:00:46,590
+Next, we open the document and read it; check what it needs
+
+21
+00:00:46,590 --> 00:00:48,460
+(how many must approve, who has).
+
+22
+00:00:49,860 --> 00:00:53,100
+And finally, we press Approve, or Reject saying why.
+
+23
+00:01:00,570 --> 00:01:00,870
+Done!
+
+24
+00:01:00,870 --> 00:01:04,510
+Your sign-off is recorded on the deliverable, with the date.
+
+25
+00:01:04,510 --> 00:01:08,030
+Every field on this screen is explained on this task's own
+
+26
+00:01:08,030 --> 00:01:09,240
+page on the website.
+
+27
+00:01:09,240 --> 00:01:12,760
+That's EA Explorer: from the first question to the board's
+
+28
+00:01:12,760 --> 00:01:14,400
+decision, all in one place.

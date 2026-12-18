@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,310
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,310 --> 00:00:05,430
+needs to write the project charter.
+
+3
+00:00:05,430 --> 00:00:06,570
+Why does it matter?
+
+4
+00:00:06,570 --> 00:00:10,070
+The charter states why the project exists, what it covers,
+
+5
+00:00:10,070 --> 00:00:12,730
+its goals and outcomes, and who sponsors it.
+
+6
+00:00:13,730 --> 00:00:17,230
+It is the foundation the ADM's Architecture Vision builds,
+
+7
+00:00:17,230 --> 00:00:18,920
+and the sponsor approves it.
+
+8
+00:00:18,920 --> 00:00:21,640
+In TOGAF terms: Phase A, Architecture Vision:
+
+9
+00:00:21,640 --> 00:00:24,900
+the statement of architecture work the sponsor agrees.
+
+10
+00:00:24,900 --> 00:00:28,280
+Thabo needs a role on the project (Architect or higher),
+
+11
+00:00:28,280 --> 00:00:30,040
+unless a step says otherwise.
+
+12
+00:00:30,040 --> 00:00:33,720
+The goal: the project's purpose and scope are agreed with its
+
+13
+00:00:33,720 --> 00:00:34,200
+sponsor.
+
+14
+00:00:34,200 --> 00:00:35,470
+Let's do it together.
+
+15
+00:00:36,870 --> 00:00:39,210
+First, we open the project, Charter.
+
+16
+00:00:42,140 --> 00:00:44,530
+Next, we fill in the scope: breadth, depth,
+
+17
+00:00:44,530 --> 00:00:46,200
+time and what is out of scope.
+
+18
+00:00:47,600 --> 00:00:50,730
+Then, we add goals, and outcomes with how they are measured.
+
+19
+00:00:52,130 --> 00:00:55,180
+And finally, we pick the sponsor; send it to them for
+
+20
+00:00:55,180 --> 00:00:55,700
+approval.
+
+21
+00:00:57,300 --> 00:00:58,280
+And there it is.
+
+22
+00:00:58,280 --> 00:01:01,950
+The project's purpose and scope are agreed with its sponsor.
+
+23
+00:01:01,950 --> 00:01:05,500
+Every field on this screen is explained on this task's own
+
+24
+00:01:05,500 --> 00:01:06,730
+page on the website.
+
+25
+00:01:06,730 --> 00:01:10,400
+EA Explorer: your whole architecture practice, in one place.
+
+26
+00:01:10,400 --> 00:01:12,970
+Open source, and built for the whole team.

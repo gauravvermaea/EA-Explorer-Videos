@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,000
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,000 --> 00:00:04,700
+needs to take a backup now.
+
+3
+00:00:04,700 --> 00:00:05,890
+Why does it matter?
+
+4
+00:00:05,890 --> 00:00:08,420
+Scheduled backups cover the normal case.
+
+5
+00:00:09,420 --> 00:00:11,930
+Taking one now, with a tag that says why,
+
+6
+00:00:11,930 --> 00:00:14,070
+is the habit that makes an upgrade,
+
+7
+00:00:14,070 --> 00:00:17,550
+a big load or a restructure safe: if anything goes wrong,
+
+8
+00:00:17,550 --> 00:00:19,630
+you can go back to just before it.
+
+9
+00:00:19,630 --> 00:00:21,770
+In TOGAF terms: Outside the method:
+
+10
+00:00:21,770 --> 00:00:24,760
+this protects the Architecture Repository itself,
+
+11
+00:00:24,760 --> 00:00:27,030
+the record every ADM phase relies on.
+
+12
+00:00:27,030 --> 00:00:29,840
+Kagiso needs the Super Admin or IT Admin role.
+
+13
+00:00:29,840 --> 00:00:33,200
+The goal: a fresh backup exists before something risky.
+
+14
+00:00:33,200 --> 00:00:34,480
+Let's do it together.
+
+15
+00:00:35,880 --> 00:00:39,540
+First, we open System Admin, then Backups, Back up now.
+
+16
+00:00:42,570 --> 00:00:44,410
+Next, we give it a tag (why).
+
+17
+00:00:45,810 --> 00:00:49,370
+And finally, we press Back up now; it runs in the background.
+
+18
+00:00:50,970 --> 00:00:51,840
+And that's it.
+
+19
+00:00:51,840 --> 00:00:54,630
+A fresh backup exists before something risky.
+
+20
+00:00:54,630 --> 00:00:58,240
+Every field on this screen is explained on this task's own
+
+21
+00:00:58,240 --> 00:00:59,480
+page on the website.
+
+22
+00:00:59,480 --> 00:01:03,200
+EA Explorer: your whole architecture practice, in one place.
+
+23
+00:01:03,200 --> 00:01:05,810
+Open source, and built for the whole team.

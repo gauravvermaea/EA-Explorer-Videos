@@ -1,0 +1,17 @@
+TITLE: How do I take a backup now | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Backups and recovery
+
+DESCRIPTION:
+A backup straight away, with a tag that says why.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/back-up-now.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to take a backup now. Why does it matter? Scheduled backups cover the normal case.
+Taking one now, with a tag that says why, is the habit that makes an upgrade, a big load or a restructure safe: if anything goes wrong, you can go back to just before it. In TOGAF terms: Outside the method: this protects the Architecture Repository itself, the record every ADM phase relies on. Kagiso needs the Super Admin or IT Admin role. The goal: a fresh backup exists before something risky. Let's do it together.
+First, we open System Admin, then Backups, Back up now.
+Next, we give it a tag (why).
+And finally, we press Back up now; it runs in the background.
+And that's it. A fresh backup exists before something risky. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

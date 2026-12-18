@@ -1,0 +1,17 @@
+TITLE: How do I log a governance record | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A decision, dispensation, review or your own kind of record.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/log-a-governance-record.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to log a governance record. Why does it matter? Decisions forgotten get made again, often differently.
+Logging each one with the options considered, the reasons and the evidence means anyone later can see what was decided and why, and a dispensation carries its end date. In TOGAF terms: Architecture governance: the governance log in the Architecture Repository. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: a decision, dispensation or review is recorded with its reasons. Let's do it together.
+First, we open the project, Governance.
+Next, we press Log: pick the kind; fill in the title, status, owner and what was decided and why.
+And finally, we press Save, or send it for approval.
+Done! A decision, dispensation or review is recorded with its reasons. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

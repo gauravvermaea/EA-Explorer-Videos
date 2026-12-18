@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,390
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,390 --> 00:00:05,440
+needs to log a governance record.
+
+3
+00:00:05,440 --> 00:00:06,620
+Why does it matter?
+
+4
+00:00:06,620 --> 00:00:09,960
+Decisions forgotten get made again, often differently.
+
+5
+00:00:10,960 --> 00:00:13,630
+Logging each one with the options considered,
+
+6
+00:00:13,630 --> 00:00:17,190
+the reasons and the evidence means anyone later can see what
+
+7
+00:00:17,190 --> 00:00:20,810
+was decided and why, and a dispensation carries its end date.
+
+8
+00:00:20,810 --> 00:00:23,190
+In TOGAF terms: Architecture governance:
+
+9
+00:00:23,190 --> 00:00:26,150
+the governance log in the Architecture Repository.
+
+10
+00:00:26,150 --> 00:00:29,480
+Thabo needs a role on the project (Architect or higher),
+
+11
+00:00:29,480 --> 00:00:31,200
+unless a step says otherwise.
+
+12
+00:00:31,200 --> 00:00:34,820
+The goal: a decision, dispensation or review is recorded with
+
+13
+00:00:34,820 --> 00:00:35,530
+its reasons.
+
+14
+00:00:35,530 --> 00:00:36,780
+Let's do it together.
+
+15
+00:00:38,180 --> 00:00:40,620
+First, we open the project, Governance.
+
+16
+00:00:43,370 --> 00:00:46,870
+Next, we press Log: pick the kind; fill in the title,
+
+17
+00:00:46,870 --> 00:00:49,710
+status, owner and what was decided and why.
+
+18
+00:00:51,920 --> 00:00:55,030
+And finally, we press Save, or send it for approval.
+
+19
+00:00:59,110 --> 00:00:59,440
+Done!
+
+20
+00:00:59,440 --> 00:01:03,020
+A decision, dispensation or review is recorded with its
+
+21
+00:01:03,020 --> 00:01:03,540
+reasons.
+
+22
+00:01:03,540 --> 00:01:07,320
+Every field on this screen is explained on this task's own
+
+23
+00:01:07,320 --> 00:01:08,630
+page on the website.
+
+24
+00:01:08,630 --> 00:01:12,410
+EA Explorer: less copying between spreadsheets and slides,
+
+25
+00:01:12,410 --> 00:01:14,160
+and more real architecture.

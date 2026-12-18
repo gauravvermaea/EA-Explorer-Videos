@@ -1,0 +1,107 @@
+1
+00:00:00,600 --> 00:00:02,940
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,940 --> 00:00:05,140
+needs to edit entities in the grid.
+
+3
+00:00:05,140 --> 00:00:06,340
+Why does it matter?
+
+4
+00:00:06,340 --> 00:00:10,070
+The grid is the fastest way to work on many entities of one
+
+5
+00:00:10,070 --> 00:00:13,410
+type: fill in a column, fix values, paste from Excel.
+
+6
+00:00:14,410 --> 00:00:17,810
+It still checks the metamodel and quality rules as you go,
+
+7
+00:00:17,810 --> 00:00:20,390
+and changes are uncommitted until committed.
+
+8
+00:00:20,390 --> 00:00:22,390
+In TOGAF terms: Phases B, C and D:
+
+9
+00:00:22,390 --> 00:00:25,550
+recording the building blocks and relationships of the
+
+10
+00:00:25,550 --> 00:00:27,550
+baseline and target architectures.
+
+11
+00:00:27,550 --> 00:00:30,710
+Ravi needs a role on the model that may change content
+
+12
+00:00:30,710 --> 00:00:32,010
+(Architect or higher).
+
+13
+00:00:32,010 --> 00:00:34,590
+The goal: many entities are changed quickly,
+
+14
+00:00:34,590 --> 00:00:35,700
+like a spreadsheet.
+
+15
+00:00:35,700 --> 00:00:36,930
+Let's do it together.
+
+16
+00:00:38,330 --> 00:00:41,120
+First, we open the model, Content, then Grid,
+
+17
+00:00:41,120 --> 00:00:42,790
+and choose the entity type.
+
+18
+00:00:45,340 --> 00:00:50,190
+Next, we click a cell to edit; copy and paste from Excel with
+
+19
+00:00:50,190 --> 00:00:51,620
+Ctrl+C and Ctrl+V.
+
+20
+00:00:53,020 --> 00:00:55,880
+Then, we filter or sort a column from its header.
+
+21
+00:00:57,280 --> 00:01:00,670
+And finally, your changes are uncommitted until committed.
+
+22
+00:01:02,270 --> 00:01:03,180
+And we're done.
+
+23
+00:01:03,180 --> 00:01:06,460
+Many entities are changed quickly, like a spreadsheet.
+
+24
+00:01:06,460 --> 00:01:09,990
+Every field on this screen is explained on this task's own
+
+25
+00:01:09,990 --> 00:01:11,200
+page on the website.
+
+26
+00:01:11,200 --> 00:01:14,180
+EA Explorer: open-source enterprise architecture,
+
+27
+00:01:14,180 --> 00:01:15,340
+ready when you are.

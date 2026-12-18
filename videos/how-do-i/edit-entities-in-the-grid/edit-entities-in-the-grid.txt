@@ -1,0 +1,18 @@
+TITLE: How do I edit entities in the grid | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Change many entities at once in a table, like a spreadsheet.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/edit-entities-in-the-grid.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to edit entities in the grid. Why does it matter? The grid is the fastest way to work on many entities of one type: fill in a column, fix values, paste from Excel.
+It still checks the metamodel and quality rules as you go, and changes are uncommitted until committed. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: many entities are changed quickly, like a spreadsheet. Let's do it together.
+First, we open the model, Content, then Grid, and choose the entity type.
+Next, we click a cell to edit; copy and paste from Excel with Ctrl+C and Ctrl+V.
+Then, we filter or sort a column from its header.
+And finally, your changes are uncommitted until committed.
+And we're done. Many entities are changed quickly, like a spreadsheet. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

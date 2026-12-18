@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,610
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,610 --> 00:00:05,740
+needs to extend a model from another.
+
+3
+00:00:05,740 --> 00:00:06,840
+Why does it matter?
+
+4
+00:00:06,840 --> 00:00:09,210
+Rather than designing types from scratch,
+
+5
+00:00:09,210 --> 00:00:12,280
+you can take them from a model that already has them,
+
+6
+00:00:12,280 --> 00:00:14,360
+such as a well-tuned industry model.
+
+7
+00:00:15,360 --> 00:00:17,770
+The changes come as a draft for review.
+
+8
+00:00:17,770 --> 00:00:21,480
+In TOGAF terms: The content framework and content metamodel:
+
+9
+00:00:21,480 --> 00:00:25,130
+what building blocks and relationships the architecture may
+
+10
+00:00:25,130 --> 00:00:25,440
+hold.
+
+11
+00:00:25,440 --> 00:00:28,350
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:28,350 --> 00:00:32,190
+The goal: your model's metamodel takes types and relationships
+
+13
+00:00:32,190 --> 00:00:33,790
+another model already has.
+
+14
+00:00:33,790 --> 00:00:35,090
+Let's do it together.
+
+15
+00:00:36,490 --> 00:00:39,100
+First, we open Model Admin, then Wizards,
+
+16
+00:00:39,100 --> 00:00:40,760
+Extend from another model.
+
+17
+00:00:46,900 --> 00:00:49,460
+Next, we pick the source model and what to take.
+
+18
+00:00:50,860 --> 00:00:53,350
+And finally, a draft is made for review.
+
+19
+00:00:54,950 --> 00:00:56,180
+That's all it takes.
+
+20
+00:00:56,180 --> 00:00:59,880
+Your model's metamodel takes types and relationships another
+
+21
+00:00:59,880 --> 00:01:00,990
+model already has.
+
+22
+00:01:00,990 --> 00:01:04,570
+Every field on this screen is explained on this task's own
+
+23
+00:01:04,570 --> 00:01:05,800
+page on the website.
+
+24
+00:01:05,800 --> 00:01:09,380
+EA Explorer: less copying between spreadsheets and slides,
+
+25
+00:01:09,380 --> 00:01:11,040
+and more real architecture.

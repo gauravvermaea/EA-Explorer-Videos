@@ -1,0 +1,17 @@
+TITLE: How do I extend a model from another | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Metamodels
+
+DESCRIPTION:
+Take types and relationships from another model's metamodel.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/extend-from-another-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to extend a model from another. Why does it matter? Rather than designing types from scratch, you can take them from a model that already has them, such as a well-tuned industry model.
+The changes come as a draft for review. In TOGAF terms: The content framework and content metamodel: what building blocks and relationships the architecture may hold. Pieter needs the Model Admin role on the model. The goal: your model's metamodel takes types and relationships another model already has. Let's do it together.
+First, we open Model Admin, then Wizards, Extend from another model.
+Next, we pick the source model and what to take.
+And finally, a draft is made for review.
+That's all it takes. Your model's metamodel takes types and relationships another model already has. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

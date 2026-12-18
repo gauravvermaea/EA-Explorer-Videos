@@ -1,0 +1,17 @@
+TITLE: How do I accept an answer to your question | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+As the stakeholder: accept the answer, or say what is missing.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/accept-an-answer.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to accept an answer to your question. Why does it matter? A key question is something a stakeholder needs to know for the project to serve them.
+When the architects answer it, the person who asked is the right judge of whether it is answered. Accepting closes the loop; sending it back keeps the project honest. In TOGAF terms: Stakeholder management: confirming a concern is addressed. The goal: your question is closed, or sent back with what is missing. Let's do it together.
+First, we open the task you were sent (or the project's Key questions).
+Next, we read the answer and its views.
+And finally, we press Accept, or send it back saying what is missing.
+Done! Your question is closed, or sent back with what is missing. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

@@ -1,0 +1,17 @@
+TITLE: How do I push changes to a child | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Versions and merging
+
+DESCRIPTION:
+Copy changes from a model down to one of its children.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/push-changes-to-a-child.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to push changes to a child. Why does it matter? When the parent improves (a corrected capability map, a new attribute), pushing the changes to a child keeps it in step; the child's admins accept them.
+In TOGAF terms: Phase H and the Architecture Repository: change to the baseline is controlled, recorded and reversible. Pieter needs the Model Admin role on the model. The goal: a child model gets its parent's newer changes. Let's do it together.
+First, we open Model Admin, then Wizards, Propagate to a child.
+Next, we pick the child and what to copy.
+And finally, the child's admins accept them.
+And that's it. A child model gets its parent's newer changes. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

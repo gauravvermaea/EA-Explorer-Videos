@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:03,860
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,860 --> 00:00:05,930
+needs to push changes to a child.
+
+3
+00:00:05,930 --> 00:00:07,120
+Why does it matter?
+
+4
+00:00:07,120 --> 00:00:10,450
+When the parent improves (a corrected capability map,
+
+5
+00:00:10,450 --> 00:00:14,210
+a new attribute), pushing the changes to a child keeps it in
+
+6
+00:00:14,210 --> 00:00:16,530
+step; the child's admins accept them.
+
+7
+00:00:17,530 --> 00:00:21,230
+In TOGAF terms: Phase H and the Architecture Repository:
+
+8
+00:00:21,230 --> 00:00:25,330
+change to the baseline is controlled, recorded and reversible.
+
+9
+00:00:25,330 --> 00:00:28,440
+Pieter needs the Model Admin role on the model.
+
+10
+00:00:28,440 --> 00:00:32,140
+The goal: a child model gets its parent's newer changes.
+
+11
+00:00:32,140 --> 00:00:33,530
+Let's do it together.
+
+12
+00:00:34,930 --> 00:00:37,560
+First, we open Model Admin, then Wizards,
+
+13
+00:00:37,560 --> 00:00:38,900
+Propagate to a child.
+
+14
+00:00:41,870 --> 00:00:44,440
+Next, we pick the child and what to copy.
+
+15
+00:00:45,840 --> 00:00:48,550
+And finally, the child's admins accept them.
+
+16
+00:00:50,150 --> 00:00:51,030
+And that's it.
+
+17
+00:00:51,030 --> 00:00:53,910
+A child model gets its parent's newer changes.
+
+18
+00:00:53,910 --> 00:00:57,540
+Every field on this screen is explained on this task's own
+
+19
+00:00:57,540 --> 00:00:58,790
+page on the website.
+
+20
+00:00:58,790 --> 00:01:02,540
+EA Explorer: your whole architecture practice, in one place.
+
+21
+00:01:02,540 --> 00:01:05,170
+Open source, and built for the whole team.

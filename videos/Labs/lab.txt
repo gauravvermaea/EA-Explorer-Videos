@@ -1,0 +1,34 @@
+TITLE: Try EA Explorer in the Lab: your own copy in your browser | EA Explorer
+PLAYLIST: EA Explorer stories
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, GitHub Codespaces, Lab, demo
+
+DESCRIPTION:
+Try EA Explorer with nothing to install: your own copy, with the Protea Insurance sample data, in a GitHub Codespace on your own account. The first start takes 15 to 20 minutes; coming back takes a few.
+
+Launch the Lab: https://gauravvermaea.github.io/EA-Explorer/lab.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Want to try EA Explorer without installing anything? The Lab gives you your own copy, with sample data, right in your browser. Here is how to open it, and how to come back to it.
+On the EA Explorer website, press Launch the Lab, at the top of any page.
+Read the short notes. You need a free GitHub account, and the Lab runs on your account's free Codespaces hours. Then press: I understand, open the Lab on GitHub.
+GitHub asks you to sign in. Type your GitHub name and password.
+GitHub may email you a code to check it is you. Type it in, and press Verify.
+Then press Create new codespace. It is made on your own GitHub account.
+Now be patient. The first start builds everything, and takes about fifteen to twenty minutes.
+An editor opens in your browser. You do not need it. EA Explorer is starting in the background.
+While it starts, you may see: Disconnected, attempting to reconnect. That is normal. Press Reload Window. It can happen more than once.
+When it is ready, the Ports tab at the bottom lists three ports. Port eight thousand is EA Explorer.
+EA Explorer often opens in a new tab by itself. If it does not, open the Ports tab, point at port eight thousand, and press the globe icon: Open in Browser.
+And you are in. There is no sign-in, you have full admin rights, and the Protea Insurance sample data is there.
+The status at the top right shows what is still loading. The sample data comes in while you look around.
+A few features, such as merge requests and backups, are greyed out in the Lab to keep it light. Everything else works as in the full EA Explorer.
+Open a model from the menu. Reference models and templates are ready to explore.
+Here is the Banking reference model.
+Its views, reports and metamodel are all there to try.
+Coming back later is easy, and there are two ways. The first: press Launch the Lab again on our website, and GitHub offers to resume the codespace you already have.
+The second way: go to github dot com slash codespaces, where your Lab is listed.
+Open its menu, and choose Open in Browser.
+The second start is much quicker, only a few minutes, and everything you did is still there. If you see Disconnected, press Reload Window again.
+When you have finished with the Lab, delete the codespace from the same menu, so it stops using your free storage.
+EA Explorer. Open source, and built for the whole team. Launch the Lab from our website, and try it today.

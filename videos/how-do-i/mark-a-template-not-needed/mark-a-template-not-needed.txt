@@ -1,0 +1,17 @@
+TITLE: How do I mark a template not needed | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Say a deliverable is not needed in this project, and why.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/mark-a-template-not-needed.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to mark a template not needed. Why does it matter? Tailoring is normal: not every project needs every deliverable.
+Marking one not needed, with a reason, keeps the record honest and stops it being chased. In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: a deliverable the project will not produce is set aside, with the reason. Let's do it together.
+First, we open the template in the project.
+Next, we press Won't need: say why.
+And finally, it moves to Templates not in use.
+And that's it. A deliverable the project will not produce is set aside, with the reason. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

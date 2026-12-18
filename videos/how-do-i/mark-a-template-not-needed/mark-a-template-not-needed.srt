@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,420
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,420 --> 00:00:05,680
+needs to mark a template not needed.
+
+3
+00:00:05,680 --> 00:00:06,870
+Why does it matter?
+
+4
+00:00:06,870 --> 00:00:10,010
+Tailoring is normal: not every project needs every
+
+5
+00:00:10,010 --> 00:00:10,760
+deliverable.
+
+6
+00:00:11,760 --> 00:00:14,000
+Marking one not needed, with a reason,
+
+7
+00:00:14,000 --> 00:00:16,950
+keeps the record honest and stops it being chased.
+
+8
+00:00:16,950 --> 00:00:19,490
+In TOGAF terms: The ADM itself: the phases,
+
+9
+00:00:19,490 --> 00:00:23,090
+steps, deliverables and sign-offs of an architecture project.
+
+10
+00:00:23,090 --> 00:00:26,390
+Thabo needs a role on the project (Architect or higher),
+
+11
+00:00:26,390 --> 00:00:28,100
+unless a step says otherwise.
+
+12
+00:00:28,100 --> 00:00:31,590
+The goal: a deliverable the project will not produce is set
+
+13
+00:00:31,590 --> 00:00:32,940
+aside, with the reason.
+
+14
+00:00:32,940 --> 00:00:34,180
+Let's do it together.
+
+15
+00:00:35,580 --> 00:00:38,060
+First, we open the template in the project.
+
+16
+00:00:39,460 --> 00:00:41,820
+Next, we press Won't need: say why.
+
+17
+00:00:45,720 --> 00:00:48,470
+And finally, it moves to Templates not in use.
+
+18
+00:00:50,070 --> 00:00:50,930
+And that's it.
+
+19
+00:00:50,930 --> 00:00:54,370
+A deliverable the project will not produce is set aside,
+
+20
+00:00:54,370 --> 00:00:55,360
+with the reason.
+
+21
+00:00:55,360 --> 00:00:58,920
+Every field on this screen is explained on this task's own
+
+22
+00:00:58,920 --> 00:01:00,150
+page on the website.
+
+23
+00:01:00,150 --> 00:01:00,890
+EA Explorer.
+
+24
+00:01:00,890 --> 00:01:04,390
+Architecture you can trust, and decisions you can defend.

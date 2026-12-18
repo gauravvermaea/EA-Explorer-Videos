@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:02,950
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,950 --> 00:00:05,290
+needs to see a model's business view.
+
+3
+00:00:05,290 --> 00:00:06,500
+Why does it matter?
+
+4
+00:00:06,500 --> 00:00:09,280
+Business stakeholders think in capabilities,
+
+5
+00:00:09,280 --> 00:00:12,900
+value streams and teams, not in applications and servers.
+
+6
+00:00:13,900 --> 00:00:16,760
+The business view shows the model in those terms,
+
+7
+00:00:16,760 --> 00:00:20,320
+without technical detail, so a conversation with the business
+
+8
+00:00:20,320 --> 00:00:22,190
+starts from what they recognise.
+
+9
+00:00:22,190 --> 00:00:24,930
+It reads the same model the technical views do,
+
+10
+00:00:24,930 --> 00:00:26,440
+so the two never disagree.
+
+11
+00:00:26,440 --> 00:00:29,360
+In TOGAF terms: Architecture views and viewpoints:
+
+12
+00:00:29,360 --> 00:00:32,050
+artifacts that address stakeholders' concerns,
+
+13
+00:00:32,050 --> 00:00:33,040
+in any ADM phase.
+
+14
+00:00:33,040 --> 00:00:35,600
+The goal: the model in plain business terms.
+
+15
+00:00:35,600 --> 00:00:36,830
+Let's do it together.
+
+16
+00:00:38,230 --> 00:00:40,480
+First, we open the model, Business.
+
+17
+00:00:48,410 --> 00:00:51,050
+Next, we pick what to see: capabilities,
+
+18
+00:00:51,050 --> 00:00:52,900
+value streams, organisation.
+
+19
+00:00:54,300 --> 00:00:56,830
+And finally, we click an item to open it.
+
+20
+00:00:58,430 --> 00:00:58,750
+Done!
+
+21
+00:00:58,750 --> 00:01:00,930
+The model in plain business terms.
+
+22
+00:01:00,930 --> 00:01:04,660
+Every field on this screen is explained on this task's own
+
+23
+00:01:04,660 --> 00:01:05,940
+page on the website.
+
+24
+00:01:05,940 --> 00:01:09,670
+EA Explorer: less copying between spreadsheets and slides,
+
+25
+00:01:09,670 --> 00:01:11,400
+and more real architecture.

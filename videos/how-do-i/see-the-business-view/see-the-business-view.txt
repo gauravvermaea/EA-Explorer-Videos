@@ -1,0 +1,17 @@
+TITLE: How do I see a model's business view | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+Capabilities, value streams and the organisation in plain business terms.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-the-business-view.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to see a model's business view. Why does it matter? Business stakeholders think in capabilities, value streams and teams, not in applications and servers.
+The business view shows the model in those terms, without technical detail, so a conversation with the business starts from what they recognise. It reads the same model the technical views do, so the two never disagree. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. The goal: the model in plain business terms. Let's do it together.
+First, we open the model, Business.
+Next, we pick what to see: capabilities, value streams, organisation.
+And finally, we click an item to open it.
+Done! The model in plain business terms. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

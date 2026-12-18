@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:04,240
+Fatima, an industry specialist, needs to make a model from a
+
+2
+00:00:04,240 --> 00:00:05,400
+metamodel workbook.
+
+3
+00:00:05,400 --> 00:00:06,550
+Why does it matter?
+
+4
+00:00:06,550 --> 00:00:09,160
+Once a metamodel is designed in a workbook,
+
+5
+00:00:09,160 --> 00:00:12,020
+EA Explorer checks it and builds a model on it,
+
+6
+00:00:12,020 --> 00:00:13,110
+ready for content.
+
+7
+00:00:14,110 --> 00:00:17,910
+In TOGAF terms: The content framework and content metamodel:
+
+8
+00:00:17,910 --> 00:00:21,640
+what building blocks and relationships the architecture may
+
+9
+00:00:21,640 --> 00:00:21,950
+hold.
+
+10
+00:00:21,950 --> 00:00:24,230
+Fatima needs the Model Creator role.
+
+11
+00:00:24,230 --> 00:00:28,090
+The goal: a model is built from the metamodel you designed in
+
+12
+00:00:28,090 --> 00:00:28,470
+Excel.
+
+13
+00:00:28,470 --> 00:00:29,800
+Let's do it together.
+
+14
+00:00:31,200 --> 00:00:34,850
+First, we download the empty metamodel workbook; fill in the
+
+15
+00:00:34,850 --> 00:00:37,520
+types, attributes and allowed relationships.
+
+16
+00:00:38,920 --> 00:00:42,530
+Next, we press New model, A model from a metamodel workbook:
+
+17
+00:00:42,530 --> 00:00:43,500
+choose the file.
+
+18
+00:00:48,250 --> 00:00:51,080
+And finally, we read the checks; Create the model.
+
+19
+00:00:55,200 --> 00:00:56,210
+And there it is.
+
+20
+00:00:56,210 --> 00:00:59,880
+A model is built from the metamodel you designed in Excel.
+
+21
+00:00:59,880 --> 00:01:03,550
+Every field on this screen is explained on this task's own
+
+22
+00:01:03,550 --> 00:01:04,820
+page on the website.
+
+23
+00:01:04,820 --> 00:01:08,490
+EA Explorer: less copying between spreadsheets and slides,
+
+24
+00:01:08,490 --> 00:01:10,200
+and more real architecture.

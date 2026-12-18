@@ -1,0 +1,17 @@
+TITLE: How do I make a model from a metamodel workbook | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Metamodels
+
+DESCRIPTION:
+A new model whose metamodel comes from a workbook.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/make-a-model-from-a-metamodel-workbook.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Fatima, an industry specialist, needs to make a model from a metamodel workbook. Why does it matter? Once a metamodel is designed in a workbook, EA Explorer checks it and builds a model on it, ready for content.
+In TOGAF terms: The content framework and content metamodel: what building blocks and relationships the architecture may hold. Fatima needs the Model Creator role. The goal: a model is built from the metamodel you designed in Excel. Let's do it together.
+First, we download the empty metamodel workbook; fill in the types, attributes and allowed relationships.
+Next, we press New model, A model from a metamodel workbook: choose the file.
+And finally, we read the checks; Create the model.
+And there it is. A model is built from the metamodel you designed in Excel. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

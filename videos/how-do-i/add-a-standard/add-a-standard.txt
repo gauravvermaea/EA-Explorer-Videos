@@ -1,0 +1,17 @@
+TITLE: How do I add a standard a project follows | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A standard from the library, or one you describe.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-a-standard.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to add a standard a project follows. Why does it matter? Standards are the organisation's chosen technologies, formats and practices.
+Listing the ones a project follows makes them part of its compliance reviews and stops each solution choosing afresh. In TOGAF terms: The Standards Information Base in the Architecture Repository. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: the project names the standards its solutions must follow. Let's do it together.
+First, we open the project, Standards.
+Next, we press Add a standard: pick from the library or describe your own.
+And finally, we press Save.
+Done! The project names the standards its solutions must follow. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

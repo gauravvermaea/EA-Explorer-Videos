@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,500
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,500 --> 00:00:06,200
+needs to add a standard a project follows.
+
+3
+00:00:06,200 --> 00:00:07,430
+Why does it matter?
+
+4
+00:00:07,430 --> 00:00:10,840
+Standards are the organisation's chosen technologies,
+
+5
+00:00:10,840 --> 00:00:12,260
+formats and practices.
+
+6
+00:00:13,260 --> 00:00:16,680
+Listing the ones a project follows makes them part of its
+
+7
+00:00:16,680 --> 00:00:20,220
+compliance reviews and stops each solution choosing afresh.
+
+8
+00:00:20,220 --> 00:00:23,410
+In TOGAF terms: The Standards Information Base in the
+
+9
+00:00:23,410 --> 00:00:24,850
+Architecture Repository.
+
+10
+00:00:24,850 --> 00:00:28,210
+Thabo needs a role on the project (Architect or higher),
+
+11
+00:00:28,210 --> 00:00:29,950
+unless a step says otherwise.
+
+12
+00:00:29,950 --> 00:00:33,550
+The goal: the project names the standards its solutions must
+
+13
+00:00:33,550 --> 00:00:33,970
+follow.
+
+14
+00:00:33,970 --> 00:00:35,230
+Let's do it together.
+
+15
+00:00:36,630 --> 00:00:39,010
+First, we open the project, Standards.
+
+16
+00:00:41,770 --> 00:00:45,000
+Next, we press Add a standard: pick from the library or
+
+17
+00:00:45,000 --> 00:00:46,060
+describe your own.
+
+18
+00:00:47,460 --> 00:00:49,290
+And finally, we press Save.
+
+19
+00:00:53,420 --> 00:00:53,730
+Done!
+
+20
+00:00:53,730 --> 00:00:57,300
+The project names the standards its solutions must follow.
+
+21
+00:00:57,300 --> 00:01:00,870
+Every field on this screen is explained on this task's own
+
+22
+00:01:00,870 --> 00:01:02,100
+page on the website.
+
+23
+00:01:02,100 --> 00:01:05,680
+That's EA Explorer: from the first question to the board's
+
+24
+00:01:05,680 --> 00:01:07,340
+decision, all in one place.

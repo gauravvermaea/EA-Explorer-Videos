@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:03,740
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,740 --> 00:00:06,040
+needs to reactivate an archived model.
+
+3
+00:00:06,040 --> 00:00:07,190
+Why does it matter?
+
+4
+00:00:07,190 --> 00:00:10,270
+Reactivating brings back a model that was archived,
+
+5
+00:00:10,270 --> 00:00:14,020
+exactly as it was, for when the work it holds is needed again.
+
+6
+00:00:15,020 --> 00:00:19,010
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+7
+00:00:19,010 --> 00:00:21,900
+Repository: the models at strategic, segment,
+
+8
+00:00:21,900 --> 00:00:24,030
+capability and transition levels.
+
+9
+00:00:24,030 --> 00:00:27,050
+Pieter needs the Model Admin role on the model.
+
+10
+00:00:27,050 --> 00:00:30,200
+The goal: an archived model is back in the lists.
+
+11
+00:00:30,200 --> 00:00:31,550
+Let's do it together.
+
+12
+00:00:32,950 --> 00:00:35,660
+First, we open Model Admin, then Wizards,
+
+13
+00:00:35,660 --> 00:00:39,030
+Archive or reactivate, and pick the archived model.
+
+14
+00:00:45,350 --> 00:00:47,600
+And finally, we press Reactivate.
+
+15
+00:00:51,690 --> 00:00:52,700
+And there it is.
+
+16
+00:00:52,700 --> 00:00:55,150
+An archived model is back in the lists.
+
+17
+00:00:55,150 --> 00:00:58,790
+Every field on this screen is explained on this task's own
+
+18
+00:00:58,790 --> 00:01:00,050
+page on the website.
+
+19
+00:01:00,050 --> 00:01:00,800
+EA Explorer.
+
+20
+00:01:00,800 --> 00:01:04,380
+Architecture you can trust, and decisions you can defend.

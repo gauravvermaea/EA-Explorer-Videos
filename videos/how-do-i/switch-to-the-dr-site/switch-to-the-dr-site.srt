@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:02,940
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,940 --> 00:00:04,840
+needs to switch to the DR site.
+
+3
+00:00:04,840 --> 00:00:06,010
+Why does it matter?
+
+4
+00:00:06,010 --> 00:00:09,090
+When the main site cannot be brought back quickly,
+
+5
+00:00:09,090 --> 00:00:12,410
+the DR site stops following and becomes the main site.
+
+6
+00:00:13,410 --> 00:00:15,720
+People are pointed at its address.
+
+7
+00:00:15,720 --> 00:00:18,090
+In TOGAF terms: Outside the method:
+
+8
+00:00:18,090 --> 00:00:21,410
+this protects the Architecture Repository itself,
+
+9
+00:00:21,410 --> 00:00:23,920
+the record every ADM phase relies on.
+
+10
+00:00:23,920 --> 00:00:26,230
+Kagiso needs the Super Admin role.
+
+11
+00:00:26,230 --> 00:00:30,300
+The goal: the DR site takes over when the main site is lost.
+
+12
+00:00:30,300 --> 00:00:31,720
+Let's do it together.
+
+13
+00:00:33,120 --> 00:00:36,910
+First, on the DR site: System Admin, then Site pairings.
+
+14
+00:00:43,120 --> 00:00:46,880
+Next, we press Stop and take over: read what happens; accept.
+
+15
+00:00:50,800 --> 00:00:54,090
+And finally, we point people at the DR site's address.
+
+16
+00:00:55,690 --> 00:00:56,590
+And that's it.
+
+17
+00:00:56,590 --> 00:00:59,810
+The DR site takes over when the main site is lost.
+
+18
+00:00:59,810 --> 00:01:03,550
+Every field on this screen is explained on this task's own
+
+19
+00:01:03,550 --> 00:01:04,840
+page on the website.
+
+20
+00:01:04,840 --> 00:01:07,990
+EA Explorer: open-source enterprise architecture,
+
+21
+00:01:07,990 --> 00:01:09,210
+ready when you are.

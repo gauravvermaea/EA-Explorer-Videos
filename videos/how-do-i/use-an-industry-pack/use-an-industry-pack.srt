@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:04,340
+Fatima, an industry specialist, needs to use an industry pack.
+
+2
+00:00:04,340 --> 00:00:05,480
+Why does it matter?
+
+3
+00:00:05,480 --> 00:00:08,430
+An industry pack holds a reference model's files:
+
+4
+00:00:08,430 --> 00:00:10,720
+the book, the workbook, the metamodel.
+
+5
+00:00:11,720 --> 00:00:15,130
+Looking through it first shows whether it fits before you
+
+6
+00:00:15,130 --> 00:00:16,450
+start a model from it.
+
+7
+00:00:16,450 --> 00:00:18,910
+In TOGAF terms: The Enterprise Continuum:
+
+8
+00:00:18,910 --> 00:00:22,140
+moving from generic and industry architectures to your
+
+9
+00:00:22,140 --> 00:00:25,260
+organisation's own, and back as reusable references.
+
+10
+00:00:25,260 --> 00:00:28,850
+The goal: you see what an industry's reference brings before
+
+11
+00:00:28,850 --> 00:00:29,510
+you use it.
+
+12
+00:00:29,510 --> 00:00:30,770
+Let's do it together.
+
+13
+00:00:32,170 --> 00:00:35,150
+First, we go to Model Admin, then Model library,
+
+14
+00:00:35,150 --> 00:00:37,640
+then External reference models: Banking,
+
+15
+00:00:37,640 --> 00:00:39,750
+Government, Healthcare, Logistics,
+
+16
+00:00:43,680 --> 00:00:47,200
+And finally, we open one; its Pack tab has the industry's
+
+17
+00:00:47,200 --> 00:00:49,610
+files as tiles: the book, the workbook,
+
+18
+00:00:49,610 --> 00:00:51,220
+the metamodel Excel it was
+
+19
+00:00:53,580 --> 00:00:54,420
+And that's it.
+
+20
+00:00:54,420 --> 00:00:58,160
+You see what an industry's reference brings before you use it.
+
+21
+00:00:58,160 --> 00:01:01,650
+Every field on this screen is explained on this task's own
+
+22
+00:01:01,650 --> 00:01:02,860
+page on the website.
+
+23
+00:01:02,860 --> 00:01:05,810
+EA Explorer: open-source enterprise architecture,
+
+24
+00:01:05,810 --> 00:01:06,960
+ready when you are.

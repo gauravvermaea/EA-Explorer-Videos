@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,450
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,450 --> 00:00:05,920
+needs to bring a model back from the archive.
+
+3
+00:00:05,920 --> 00:00:06,960
+Why does it matter?
+
+4
+00:00:06,960 --> 00:00:09,930
+Moving a model to the archive database takes it out of
+
+5
+00:00:09,930 --> 00:00:11,950
+everyday work while keeping it whole.
+
+6
+00:00:12,950 --> 00:00:15,720
+Bringing it back restores it with its history,
+
+7
+00:00:15,720 --> 00:00:19,090
+for when an old programme restarts or an audit needs it.
+
+8
+00:00:19,090 --> 00:00:22,820
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+9
+00:00:22,820 --> 00:00:25,530
+Repository: the models at strategic, segment,
+
+10
+00:00:25,530 --> 00:00:27,520
+capability and transition levels.
+
+11
+00:00:27,520 --> 00:00:30,350
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:30,350 --> 00:00:33,780
+The goal: a model moved to the archive database is in use
+
+13
+00:00:33,780 --> 00:00:34,140
+again.
+
+14
+00:00:34,140 --> 00:00:35,400
+Let's do it together.
+
+15
+00:00:36,800 --> 00:00:39,490
+First, we open Model Admin, then Archive.
+
+16
+00:00:40,890 --> 00:00:43,120
+Next, we find the model; Bring it back.
+
+17
+00:00:47,020 --> 00:00:49,820
+And finally, it returns whole, with its history.
+
+18
+00:00:51,420 --> 00:00:52,270
+And that's it.
+
+19
+00:00:52,270 --> 00:00:55,550
+A model moved to the archive database is in use again.
+
+20
+00:00:55,550 --> 00:00:59,080
+Every field on this screen is explained on this task's own
+
+21
+00:00:59,080 --> 00:01:00,290
+page on the website.
+
+22
+00:01:00,290 --> 00:01:03,810
+That's EA Explorer: from the first question to the board's
+
+23
+00:01:03,810 --> 00:01:05,460
+decision, all in one place.

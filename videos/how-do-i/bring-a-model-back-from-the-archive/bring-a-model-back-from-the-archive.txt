@@ -1,0 +1,17 @@
+TITLE: How do I bring a model back from the archive | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+A model moved to the archive database, back in the working one.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/bring-a-model-back-from-the-archive.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to bring a model back from the archive. Why does it matter? Moving a model to the archive database takes it out of everyday work while keeping it whole.
+Bringing it back restores it with its history, for when an old programme restarts or an audit needs it. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Admin role on the model. The goal: a model moved to the archive database is in use again. Let's do it together.
+First, we open Model Admin, then Archive.
+Next, we find the model; Bring it back.
+And finally, it returns whole, with its history.
+And that's it. A model moved to the archive database is in use again. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

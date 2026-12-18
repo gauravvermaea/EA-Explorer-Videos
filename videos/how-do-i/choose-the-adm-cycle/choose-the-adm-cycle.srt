@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,630
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,630 --> 00:00:06,320
+needs to choose the project's ADM cycle.
+
+3
+00:00:06,320 --> 00:00:07,600
+Why does it matter?
+
+4
+00:00:07,600 --> 00:00:11,230
+Not every project needs every ADM phase at full depth.
+
+5
+00:00:12,230 --> 00:00:15,350
+Choosing the iteration cycle (full, capability,
+
+6
+00:00:15,350 --> 00:00:19,070
+development, transition planning or governance) sets the
+
+7
+00:00:19,070 --> 00:00:20,930
+phases the project will run.
+
+8
+00:00:20,930 --> 00:00:23,790
+In TOGAF terms: The ADM's iteration cycles:
+
+9
+00:00:23,790 --> 00:00:25,850
+which phases this project runs.
+
+10
+00:00:25,850 --> 00:00:28,110
+Thabo needs a role on the project.
+
+11
+00:00:28,110 --> 00:00:32,090
+The goal: the project runs the ADM phases it needs, no more.
+
+12
+00:00:32,090 --> 00:00:33,490
+Let's do it together.
+
+13
+00:00:34,890 --> 00:00:36,600
+First, we open the project.
+
+14
+00:00:36,600 --> 00:00:39,260
+On its page, choose the cycle: Full cycle,
+
+15
+00:00:39,260 --> 00:00:41,720
+one of TOGAF's iterations (Architecture
+
+16
+00:00:45,700 --> 00:00:49,580
+Next, phases left out are frozen on the ADM wheel and the
+
+17
+00:00:49,580 --> 00:00:52,100
+phase tabs: read only, never deleted.
+
+18
+00:00:52,100 --> 00:00:53,800
+Choose again at any time.
+
+19
+00:00:55,200 --> 00:00:58,330
+And finally, in each phase, tick steps as they are done and
+
+20
+00:00:58,330 --> 00:01:00,500
+add your own; put them in your own order.
+
+21
+00:01:02,100 --> 00:01:03,040
+And that's it.
+
+22
+00:01:03,040 --> 00:01:06,370
+The project runs the ADM phases it needs, no more.
+
+23
+00:01:06,370 --> 00:01:10,250
+Every field on this screen is explained on this task's own
+
+24
+00:01:10,250 --> 00:01:11,580
+page on the website.
+
+25
+00:01:11,580 --> 00:01:12,390
+EA Explorer.
+
+26
+00:01:12,390 --> 00:01:16,190
+Architecture you can trust, and decisions you can defend.

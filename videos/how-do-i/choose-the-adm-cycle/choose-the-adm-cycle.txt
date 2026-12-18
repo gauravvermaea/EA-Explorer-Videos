@@ -1,0 +1,17 @@
+TITLE: How do I choose the project's ADM cycle | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A full ADM cycle, one of TOGAF's iterations, or your own set of phases.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/choose-the-adm-cycle.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to choose the project's ADM cycle. Why does it matter? Not every project needs every ADM phase at full depth.
+Choosing the iteration cycle (full, capability, development, transition planning or governance) sets the phases the project will run. In TOGAF terms: The ADM's iteration cycles: which phases this project runs. Thabo needs a role on the project. The goal: the project runs the ADM phases it needs, no more. Let's do it together.
+First, we open the project. On its page, choose the cycle: Full cycle, one of TOGAF's iterations (Architecture
+Next, phases left out are frozen on the ADM wheel and the phase tabs: read only, never deleted. Choose again at any time.
+And finally, in each phase, tick steps as they are done and add your own; put them in your own order.
+And that's it. The project runs the ADM phases it needs, no more. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

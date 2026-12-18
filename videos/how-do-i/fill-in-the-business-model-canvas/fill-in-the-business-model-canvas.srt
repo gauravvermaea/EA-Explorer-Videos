@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,000
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,000 --> 00:00:05,790
+needs to fill in the business model canvas.
+
+3
+00:00:05,790 --> 00:00:07,020
+Why does it matter?
+
+4
+00:00:07,020 --> 00:00:10,580
+The business model canvas describes how an organisation
+
+5
+00:00:10,580 --> 00:00:13,950
+creates and delivers value in nine boxes: customers,
+
+6
+00:00:13,950 --> 00:00:16,810
+value propositions, channels, relationships,
+
+7
+00:00:16,810 --> 00:00:20,110
+revenue, resources, activities, partners and costs.
+
+8
+00:00:21,110 --> 00:00:24,770
+It anchors the business architecture in what the business is
+
+9
+00:00:24,770 --> 00:00:25,560
+actually for.
+
+10
+00:00:25,560 --> 00:00:28,420
+In TOGAF terms: Phase B, Business Architecture:
+
+11
+00:00:28,420 --> 00:00:30,680
+the business the architecture serves.
+
+12
+00:00:30,680 --> 00:00:34,030
+Ravi needs a role on the project (Architect or higher).
+
+13
+00:00:34,030 --> 00:00:37,810
+The goal: the business the architecture serves is described on
+
+14
+00:00:37,810 --> 00:00:38,350
+one page.
+
+15
+00:00:38,350 --> 00:00:39,630
+Let's do it together.
+
+16
+00:00:41,030 --> 00:00:43,360
+First, we open the project, Business,
+
+17
+00:00:43,360 --> 00:00:45,060
+then Business model canvas.
+
+18
+00:00:47,760 --> 00:00:49,460
+Next, we fill in each box.
+
+19
+00:00:50,860 --> 00:00:53,770
+And finally, we press Save; print it for workshops.
+
+20
+00:00:57,850 --> 00:00:58,710
+And that's it.
+
+21
+00:00:58,710 --> 00:01:02,490
+The business the architecture serves is described on one page.
+
+22
+00:01:02,490 --> 00:01:06,040
+Every field on this screen is explained on this task's own
+
+23
+00:01:06,040 --> 00:01:07,260
+page on the website.
+
+24
+00:01:07,260 --> 00:01:10,800
+That's EA Explorer: from the first question to the board's
+
+25
+00:01:10,800 --> 00:01:12,450
+decision, all in one place.

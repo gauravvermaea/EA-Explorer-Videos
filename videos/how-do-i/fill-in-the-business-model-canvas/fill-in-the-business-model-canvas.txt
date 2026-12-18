@@ -1,0 +1,17 @@
+TITLE: How do I fill in the business model canvas | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+The nine boxes of the business the project serves.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/fill-in-the-business-model-canvas.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to fill in the business model canvas. Why does it matter? The business model canvas describes how an organisation creates and delivers value in nine boxes: customers, value propositions, channels, relationships, revenue, resources, activities, partners and costs.
+It anchors the business architecture in what the business is actually for. In TOGAF terms: Phase B, Business Architecture: the business the architecture serves. Ravi needs a role on the project (Architect or higher). The goal: the business the architecture serves is described on one page. Let's do it together.
+First, we open the project, Business, then Business model canvas.
+Next, we fill in each box.
+And finally, we press Save; print it for workshops.
+And that's it. The business the architecture serves is described on one page. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

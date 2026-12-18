@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:03,310
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,310 --> 00:00:05,600
+needs to save a project as a template.
+
+3
+00:00:05,600 --> 00:00:06,750
+Why does it matter?
+
+4
+00:00:06,750 --> 00:00:08,920
+When a project's set-up worked well,
+
+5
+00:00:08,920 --> 00:00:12,350
+saving it as a template lets future projects of that kind
+
+6
+00:00:12,350 --> 00:00:13,490
+start the same way.
+
+7
+00:00:14,490 --> 00:00:17,380
+In TOGAF terms: The ADM itself: the phases,
+
+8
+00:00:17,380 --> 00:00:21,470
+steps, deliverables and sign-offs of an architecture project.
+
+9
+00:00:21,470 --> 00:00:23,820
+Thabo needs the Library Admin role.
+
+10
+00:00:23,820 --> 00:00:27,920
+The goal: a project that worked becomes the start for others.
+
+11
+00:00:27,920 --> 00:00:29,330
+Let's do it together.
+
+12
+00:00:30,730 --> 00:00:33,390
+First, we open Project Admin, then Wizards,
+
+13
+00:00:33,390 --> 00:00:35,180
+Save a project as a template.
+
+14
+00:00:41,330 --> 00:00:43,910
+Next, we pick the project; name the template.
+
+15
+00:00:45,310 --> 00:00:47,110
+And finally, we confirm.
+
+16
+00:00:48,710 --> 00:00:49,630
+And we're done.
+
+17
+00:00:49,630 --> 00:00:52,750
+A project that worked becomes the start for others.
+
+18
+00:00:52,750 --> 00:00:56,300
+Every field on this screen is explained on this task's own
+
+19
+00:00:56,300 --> 00:00:57,530
+page on the website.
+
+20
+00:00:57,530 --> 00:01:01,080
+EA Explorer: less copying between spreadsheets and slides,
+
+21
+00:01:01,080 --> 00:01:02,730
+and more real architecture.

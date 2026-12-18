@@ -1,0 +1,17 @@
+TITLE: How do I save a project as a template | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Make a project's set-up a template for new projects.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/save-a-project-as-a-template.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to save a project as a template. Why does it matter? When a project's set-up worked well, saving it as a template lets future projects of that kind start the same way.
+In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. Thabo needs the Library Admin role. The goal: a project that worked becomes the start for others. Let's do it together.
+First, we open Project Admin, then Wizards, Save a project as a template.
+Next, we pick the project; name the template.
+And finally, we confirm.
+And we're done. A project that worked becomes the start for others. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

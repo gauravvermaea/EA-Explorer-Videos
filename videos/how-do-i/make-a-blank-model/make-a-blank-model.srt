@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,720
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,720 --> 00:00:05,390
+needs to make a blank model.
+
+3
+00:00:05,390 --> 00:00:06,530
+Why does it matter?
+
+4
+00:00:06,530 --> 00:00:09,530
+A blank model is right when nothing existing fits:
+
+5
+00:00:09,530 --> 00:00:12,590
+a new area of the business, a new kind of analysis.
+
+6
+00:00:13,590 --> 00:00:17,150
+Choosing the metamodel it starts from decides what it can
+
+7
+00:00:17,150 --> 00:00:17,470
+hold.
+
+8
+00:00:17,470 --> 00:00:21,340
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+9
+00:00:21,340 --> 00:00:24,160
+Repository: the models at strategic, segment,
+
+10
+00:00:24,160 --> 00:00:26,220
+capability and transition levels.
+
+11
+00:00:26,220 --> 00:00:28,470
+Pieter needs the Model Creator role.
+
+12
+00:00:28,470 --> 00:00:32,040
+The goal: a new, empty model on the metamodel you choose.
+
+13
+00:00:32,040 --> 00:00:33,350
+Let's do it together.
+
+14
+00:00:34,750 --> 00:00:38,560
+First, we open Model Admin, then Wizards and choose New model.
+
+15
+00:00:41,650 --> 00:00:44,700
+Next, we name it and choose what it starts from:
+
+16
+00:00:44,700 --> 00:00:47,500
+ArchiMate 4, the TOGAF 10 content metamodel,
+
+17
+00:00:47,500 --> 00:00:49,860
+an industry's metamodel, or your own.
+
+18
+00:00:51,260 --> 00:00:53,200
+Then, we press Create the model.
+
+19
+00:00:57,130 --> 00:01:00,660
+And finally, we open it and give people their roles on its
+
+20
+00:01:00,660 --> 00:01:01,330
+People tab.
+
+21
+00:01:02,930 --> 00:01:03,940
+And there it is.
+
+22
+00:01:03,940 --> 00:01:06,910
+A new, empty model on the metamodel you choose.
+
+23
+00:01:06,910 --> 00:01:10,580
+Every field on this screen is explained on this task's own
+
+24
+00:01:10,580 --> 00:01:11,850
+page on the website.
+
+25
+00:01:11,850 --> 00:01:14,940
+EA Explorer: open-source enterprise architecture,
+
+26
+00:01:14,940 --> 00:01:16,140
+ready when you are.

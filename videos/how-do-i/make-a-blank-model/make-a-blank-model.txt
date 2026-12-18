@@ -1,0 +1,18 @@
+TITLE: How do I make a blank model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+A new, empty model on the metamodel you choose.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/make-a-blank-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to make a blank model. Why does it matter? A blank model is right when nothing existing fits: a new area of the business, a new kind of analysis.
+Choosing the metamodel it starts from decides what it can hold. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Creator role. The goal: a new, empty model on the metamodel you choose. Let's do it together.
+First, we open Model Admin, then Wizards and choose New model.
+Next, we name it and choose what it starts from: ArchiMate 4, the TOGAF 10 content metamodel, an industry's metamodel, or your own.
+Then, we press Create the model.
+And finally, we open it and give people their roles on its People tab.
+And there it is. A new, empty model on the metamodel you choose. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

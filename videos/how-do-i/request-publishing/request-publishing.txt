@@ -1,0 +1,17 @@
+TITLE: How do I ask for a library model to be published | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Industry models
+
+DESCRIPTION:
+Send a new version of a library model for approval.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/request-publishing.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Fatima, an industry specialist, needs to ask for a library model to be published. Why does it matter? Publishing makes a library model available to everyone, so it is approved first.
+Requesting it, with what changed, starts that review. In TOGAF terms: The Enterprise Continuum: moving from generic and industry architectures to your organisation's own, and back as reusable references. Fatima needs the Model Admin role on the model. The goal: a library model is sent for approval to publish. Let's do it together.
+First, we open Model Admin, then Wizards, Request publishing.
+Next, we pick the model; say what changed.
+And finally, we press Send.
+That's all it takes. A library model is sent for approval to publish. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

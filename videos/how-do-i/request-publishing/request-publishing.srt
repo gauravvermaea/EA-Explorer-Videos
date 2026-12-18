@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:04,140
+Fatima, an industry specialist, needs to ask for a library
+
+2
+00:00:04,140 --> 00:00:05,480
+model to be published.
+
+3
+00:00:05,480 --> 00:00:06,640
+Why does it matter?
+
+4
+00:00:06,640 --> 00:00:10,000
+Publishing makes a library model available to everyone,
+
+5
+00:00:10,000 --> 00:00:11,460
+so it is approved first.
+
+6
+00:00:12,460 --> 00:00:15,820
+Requesting it, with what changed, starts that review.
+
+7
+00:00:15,820 --> 00:00:18,430
+In TOGAF terms: The Enterprise Continuum:
+
+8
+00:00:18,430 --> 00:00:21,860
+moving from generic and industry architectures to your
+
+9
+00:00:21,860 --> 00:00:25,160
+organisation's own, and back as reusable references.
+
+10
+00:00:25,160 --> 00:00:28,140
+Fatima needs the Model Admin role on the model.
+
+11
+00:00:28,140 --> 00:00:31,820
+The goal: a library model is sent for approval to publish.
+
+12
+00:00:31,820 --> 00:00:33,160
+Let's do it together.
+
+13
+00:00:34,560 --> 00:00:38,380
+First, we open Model Admin, then Wizards, Request publishing.
+
+14
+00:00:45,970 --> 00:00:48,450
+Next, we pick the model; say what changed.
+
+15
+00:00:49,850 --> 00:00:51,640
+And finally, we press Send.
+
+16
+00:00:53,240 --> 00:00:54,500
+That's all it takes.
+
+17
+00:00:54,500 --> 00:00:57,540
+A library model is sent for approval to publish.
+
+18
+00:00:57,540 --> 00:01:01,200
+Every field on this screen is explained on this task's own
+
+19
+00:01:01,200 --> 00:01:02,470
+page on the website.
+
+20
+00:01:02,470 --> 00:01:05,560
+EA Explorer: open-source enterprise architecture,
+
+21
+00:01:05,560 --> 00:01:06,760
+ready when you are.

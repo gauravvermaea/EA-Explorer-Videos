@@ -1,0 +1,18 @@
+TITLE: How do I start a project from a template | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A new project set up by a project template: its steps, deliverables and settings.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/start-a-project-from-a-template.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to start a project from a template. Why does it matter? Templates set up a project for its kind: transformation, migration, rationalisation and others, each with the right phases, deliverables and models.
+In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. The goal: a project set up for its purpose from the start. Let's do it together.
+First, we open Project Admin, then Wizards and choose From a project template.
+Next, we choose the template.
+Then, we fill in Basics: name, purpose and description.
+And finally, we go through the steps and Review; finish.
+And there it is. A project set up for its purpose from the start. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

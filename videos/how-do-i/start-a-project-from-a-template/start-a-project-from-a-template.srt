@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:03,370
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,370 --> 00:00:05,890
+needs to start a project from a template.
+
+3
+00:00:05,890 --> 00:00:07,060
+Why does it matter?
+
+4
+00:00:07,060 --> 00:00:09,520
+Templates set up a project for its kind:
+
+5
+00:00:09,520 --> 00:00:12,840
+transformation, migration, rationalisation and others,
+
+6
+00:00:12,840 --> 00:00:16,040
+each with the right phases, deliverables and models.
+
+7
+00:00:17,040 --> 00:00:19,910
+In TOGAF terms: The ADM itself: the phases,
+
+8
+00:00:19,910 --> 00:00:23,990
+steps, deliverables and sign-offs of an architecture project.
+
+9
+00:00:23,990 --> 00:00:27,870
+The goal: a project set up for its purpose from the start.
+
+10
+00:00:27,870 --> 00:00:29,270
+Let's do it together.
+
+11
+00:00:30,670 --> 00:00:34,330
+First, we open Project Admin, then Wizards and choose From a
+
+12
+00:00:34,330 --> 00:00:35,370
+project template.
+
+13
+00:00:41,190 --> 00:00:42,830
+Next, we choose the template.
+
+14
+00:00:44,230 --> 00:00:47,640
+Then, we fill in Basics: name, purpose and description.
+
+15
+00:00:51,530 --> 00:00:54,560
+And finally, we go through the steps and Review; finish.
+
+16
+00:00:57,100 --> 00:00:58,090
+And there it is.
+
+17
+00:00:58,090 --> 00:01:01,040
+A project set up for its purpose from the start.
+
+18
+00:01:01,040 --> 00:01:04,620
+Every field on this screen is explained on this task's own
+
+19
+00:01:04,620 --> 00:01:05,850
+page on the website.
+
+20
+00:01:05,850 --> 00:01:09,550
+EA Explorer: your whole architecture practice, in one place.
+
+21
+00:01:09,550 --> 00:01:12,130
+Open source, and built for the whole team.

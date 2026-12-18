@@ -1,0 +1,17 @@
+TITLE: How do I work the service desk queue | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Getting around
+
+DESCRIPTION:
+Take, answer and close what people asked for.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/work-the-service-desk-queue.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to work the service desk queue. Why does it matter? The service desk queue is where requests to the team that runs EA Explorer wait.
+Taking and closing them keeps people unblocked. In TOGAF terms: General use of the tool, across every part of the Architecture Repository. Kagiso needs the Super Admin or IT Admin role. The goal: people's requests are answered and closed. Let's do it together.
+First, we open Home, then Service desk, then To work on.
+Next, we open a request; take it.
+And finally, we answer it; close it when done.
+Done! People's requests are answered and closed. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

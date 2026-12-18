@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:03,010
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,010 --> 00:00:05,360
+needs to work the service desk queue.
+
+3
+00:00:05,360 --> 00:00:06,560
+Why does it matter?
+
+4
+00:00:06,560 --> 00:00:10,490
+The service desk queue is where requests to the team that runs
+
+5
+00:00:10,490 --> 00:00:11,570
+EA Explorer wait.
+
+6
+00:00:12,570 --> 00:00:15,740
+Taking and closing them keeps people unblocked.
+
+7
+00:00:15,740 --> 00:00:18,430
+In TOGAF terms: General use of the tool,
+
+8
+00:00:18,430 --> 00:00:21,730
+across every part of the Architecture Repository.
+
+9
+00:00:21,730 --> 00:00:24,830
+Kagiso needs the Super Admin or IT Admin role.
+
+10
+00:00:24,830 --> 00:00:28,340
+The goal: people's requests are answered and closed.
+
+11
+00:00:28,340 --> 00:00:29,750
+Let's do it together.
+
+12
+00:00:31,150 --> 00:00:34,580
+First, we open Home, then Service desk, then To work on.
+
+13
+00:00:38,510 --> 00:00:40,640
+Next, we open a request; take it.
+
+14
+00:00:42,040 --> 00:00:44,630
+And finally, we answer it; close it when done.
+
+15
+00:00:46,230 --> 00:00:46,550
+Done!
+
+16
+00:00:46,550 --> 00:00:49,220
+People's requests are answered and closed.
+
+17
+00:00:49,220 --> 00:00:52,920
+Every field on this screen is explained on this task's own
+
+18
+00:00:52,920 --> 00:00:54,190
+page on the website.
+
+19
+00:00:54,190 --> 00:00:57,320
+EA Explorer: open-source enterprise architecture,
+
+20
+00:00:57,320 --> 00:00:58,530
+ready when you are.

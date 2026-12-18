@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,020
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,020 --> 00:00:06,080
+needs to accept a pairing on the receiving site.
+
+3
+00:00:06,080 --> 00:00:07,290
+Why does it matter?
+
+4
+00:00:07,290 --> 00:00:10,920
+A pairing links two EA Explorer sites so one sends to the
+
+5
+00:00:10,920 --> 00:00:13,210
+other: content between environments,
+
+6
+00:00:13,210 --> 00:00:15,880
+or everything to a disaster recovery site.
+
+7
+00:00:16,880 --> 00:00:19,900
+Nothing is sent until the receiving site accepts,
+
+8
+00:00:19,900 --> 00:00:23,410
+so a site can never be filled by someone else without its
+
+9
+00:00:23,410 --> 00:00:24,400
+admins agreeing.
+
+10
+00:00:24,400 --> 00:00:26,550
+In TOGAF terms: Outside the method:
+
+11
+00:00:26,550 --> 00:00:30,130
+this keeps the tool that holds the Architecture Repository
+
+12
+00:00:30,130 --> 00:00:30,620
+running.
+
+13
+00:00:30,620 --> 00:00:33,450
+Kagiso needs the Super Admin or IT Admin role.
+
+14
+00:00:33,450 --> 00:00:36,840
+The goal: the other site may start sending to this one.
+
+15
+00:00:36,840 --> 00:00:38,140
+Let's do it together.
+
+16
+00:00:39,540 --> 00:00:42,180
+First, on the receiving site: System Admin,
+
+17
+00:00:42,180 --> 00:00:43,350
+then Site pairings.
+
+18
+00:00:49,530 --> 00:00:52,760
+Next, we open the pairing waiting; check where it comes from.
+
+19
+00:00:54,160 --> 00:00:56,100
+And finally, we press Accept.
+
+20
+00:00:56,100 --> 00:00:58,790
+For DR sync this site becomes read only.
+
+21
+00:01:02,830 --> 00:01:03,690
+And that's it.
+
+22
+00:01:03,690 --> 00:01:06,460
+The other site may start sending to this one.
+
+23
+00:01:06,460 --> 00:01:10,040
+Every field on this screen is explained on this task's own
+
+24
+00:01:10,040 --> 00:01:11,270
+page on the website.
+
+25
+00:01:11,270 --> 00:01:14,290
+EA Explorer: open-source enterprise architecture,
+
+26
+00:01:14,290 --> 00:01:15,460
+ready when you are.

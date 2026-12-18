@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,210
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,210 --> 00:00:05,810
+needs to see the health of every part.
+
+3
+00:00:05,810 --> 00:00:07,120
+Why does it matter?
+
+4
+00:00:07,120 --> 00:00:10,480
+Health shows every part (API, databases, sign-in,
+
+5
+00:00:10,480 --> 00:00:12,740
+reports, documents) in one place.
+
+6
+00:00:13,740 --> 00:00:17,610
+Checking it first saves guessing when someone says something
+
+7
+00:00:17,610 --> 00:00:18,190
+is wrong.
+
+8
+00:00:18,190 --> 00:00:20,450
+In TOGAF terms: Outside the method:
+
+9
+00:00:20,450 --> 00:00:24,200
+this keeps the tool that holds the Architecture Repository
+
+10
+00:00:24,200 --> 00:00:24,710
+running.
+
+11
+00:00:24,710 --> 00:00:27,680
+Kagiso needs the Super Admin or IT Admin role.
+
+12
+00:00:27,680 --> 00:00:30,910
+The goal: you know whether EA Explorer is healthy.
+
+13
+00:00:30,910 --> 00:00:32,270
+Let's do it together.
+
+14
+00:00:33,670 --> 00:00:37,510
+First, we look at the dot in the top bar: green, amber or red.
+
+15
+00:00:38,910 --> 00:00:41,500
+Next, we open System Admin, then Running,
+
+16
+00:00:41,500 --> 00:00:43,210
+then Health for every part.
+
+17
+00:00:47,380 --> 00:00:50,080
+And finally, we open a red part for why.
+
+18
+00:00:51,680 --> 00:00:52,700
+And there it is.
+
+19
+00:00:52,700 --> 00:00:55,240
+You know whether EA Explorer is healthy.
+
+20
+00:00:55,240 --> 00:00:58,930
+Every field on this screen is explained on this task's own
+
+21
+00:00:58,930 --> 00:01:00,200
+page on the website.
+
+22
+00:01:00,200 --> 00:01:03,310
+EA Explorer: open-source enterprise architecture,
+
+23
+00:01:03,310 --> 00:01:04,520
+ready when you are.

@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,990
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,990 --> 00:00:06,280
+needs to see everything that happened to an entity.
+
+3
+00:00:06,280 --> 00:00:07,500
+Why does it matter?
+
+4
+00:00:07,500 --> 00:00:10,410
+Every change to an entity is kept: who, when,
+
+5
+00:00:10,410 --> 00:00:11,510
+before and after.
+
+6
+00:00:12,510 --> 00:00:16,160
+History answers "who changed this and why?" and lets you go
+
+7
+00:00:16,160 --> 00:00:16,460
+back.
+
+8
+00:00:16,460 --> 00:00:18,570
+In TOGAF terms: Phases B, C and D:
+
+9
+00:00:18,570 --> 00:00:21,900
+recording the building blocks and relationships of the
+
+10
+00:00:21,900 --> 00:00:24,000
+baseline and target architectures.
+
+11
+00:00:24,000 --> 00:00:27,460
+The goal: you see everything that happened to an entity.
+
+12
+00:00:27,460 --> 00:00:28,760
+Let's do it together.
+
+13
+00:00:30,160 --> 00:00:33,240
+First, we open the entity (or right-click it) and choose
+
+14
+00:00:33,240 --> 00:00:33,680
+History.
+
+15
+00:00:37,370 --> 00:00:41,130
+And finally, we read it newest first; open an entry for before
+
+16
+00:00:41,130 --> 00:00:41,730
+and after.
+
+17
+00:00:43,330 --> 00:00:43,630
+Done!
+
+18
+00:00:43,630 --> 00:00:46,440
+You see everything that happened to an entity.
+
+19
+00:00:46,440 --> 00:00:49,970
+Every field on this screen is explained on this task's own
+
+20
+00:00:49,970 --> 00:00:51,190
+page on the website.
+
+21
+00:00:51,190 --> 00:00:54,840
+EA Explorer: your whole architecture practice, in one place.
+
+22
+00:00:54,840 --> 00:00:57,400
+Open source, and built for the whole team.

@@ -1,0 +1,17 @@
+TITLE: How do I look after the principles library | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+The organisation's principles that projects pick from.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/principles-library.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to look after the principles library. Why does it matter? The principles library is the organisation's agreed set.
+Keeping it current means every project starts from the same rules. In TOGAF terms: The Preliminary phase: the organisation's architecture principles. Thabo needs the Library Admin role. The goal: the organisation's principles are kept in one place for every project. Let's do it together.
+First, we open Project Admin, then Principles.
+Next, we add or change a principle: statement, rationale, implications.
+And finally, we press Save; projects add them from the library.
+And we're done. The organisation's principles are kept in one place for every project. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

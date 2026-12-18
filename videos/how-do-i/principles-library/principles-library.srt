@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,440
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,440 --> 00:00:06,160
+needs to look after the principles library.
+
+3
+00:00:06,160 --> 00:00:07,360
+Why does it matter?
+
+4
+00:00:07,360 --> 00:00:10,900
+The principles library is the organisation's agreed set.
+
+5
+00:00:11,900 --> 00:00:15,660
+Keeping it current means every project starts from the same
+
+6
+00:00:15,660 --> 00:00:16,040
+rules.
+
+7
+00:00:16,040 --> 00:00:18,460
+In TOGAF terms: The Preliminary phase:
+
+8
+00:00:18,460 --> 00:00:21,200
+the organisation's architecture principles.
+
+9
+00:00:21,200 --> 00:00:23,440
+Thabo needs the Library Admin role.
+
+10
+00:00:23,440 --> 00:00:27,320
+The goal: the organisation's principles are kept in one place
+
+11
+00:00:27,320 --> 00:00:28,470
+for every project.
+
+12
+00:00:28,470 --> 00:00:29,810
+Let's do it together.
+
+13
+00:00:31,210 --> 00:00:34,250
+First, we open Project Admin, then Principles.
+
+14
+00:00:36,690 --> 00:00:39,700
+Next, we add or change a principle: statement,
+
+15
+00:00:39,700 --> 00:00:41,270
+rationale, implications.
+
+16
+00:00:42,670 --> 00:00:45,940
+And finally, we press Save; projects add them from the
+
+17
+00:00:45,940 --> 00:00:46,430
+library.
+
+18
+00:00:50,570 --> 00:00:51,500
+And we're done.
+
+19
+00:00:51,500 --> 00:00:55,260
+The organisation's principles are kept in one place for every
+
+20
+00:00:55,260 --> 00:00:55,760
+project.
+
+21
+00:00:55,760 --> 00:00:59,340
+Every field on this screen is explained on this task's own
+
+22
+00:00:59,340 --> 00:01:00,580
+page on the website.
+
+23
+00:01:00,580 --> 00:01:04,160
+EA Explorer: less copying between spreadsheets and slides,
+
+24
+00:01:04,160 --> 00:01:05,830
+and more real architecture.

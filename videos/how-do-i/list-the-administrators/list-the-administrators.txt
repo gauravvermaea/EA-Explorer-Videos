@@ -1,0 +1,15 @@
+TITLE: How do I list the administrators | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, People and access
+
+DESCRIPTION:
+Who the administrators are and whether each is enabled.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/list-the-administrators.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to list the administrators. Why does it matter? Knowing who holds administrator rights, and whether each account is enabled, is the first step of any access review or recovery.
+In TOGAF terms: The Preliminary phase's architecture capability: who does architecture work and with what authority. Kagiso needs to run commands on the machine. The goal: you know who the administrators are. Let's do it together.
+First, on the machine: eax access admins.
+That's all it takes. You know who the administrators are. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:02,920
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,920 --> 00:00:04,940
+needs to list the administrators.
+
+3
+00:00:04,940 --> 00:00:06,110
+Why does it matter?
+
+4
+00:00:06,110 --> 00:00:08,490
+Knowing who holds administrator rights,
+
+5
+00:00:08,490 --> 00:00:10,690
+and whether each account is enabled,
+
+6
+00:00:10,690 --> 00:00:13,810
+is the first step of any access review or recovery.
+
+7
+00:00:14,810 --> 00:00:18,050
+In TOGAF terms: The Preliminary phase's architecture
+
+8
+00:00:18,050 --> 00:00:21,300
+capability: who does architecture work and with what
+
+9
+00:00:21,300 --> 00:00:21,920
+authority.
+
+10
+00:00:21,920 --> 00:00:24,670
+Kagiso needs to run commands on the machine.
+
+11
+00:00:24,670 --> 00:00:27,540
+The goal: you know who the administrators are.
+
+12
+00:00:27,540 --> 00:00:28,850
+Let's do it together.
+
+13
+00:00:30,250 --> 00:00:33,010
+First, on the machine: eax access admins.
+
+14
+00:00:34,610 --> 00:00:35,810
+That's all it takes.
+
+15
+00:00:35,810 --> 00:00:37,970
+You know who the administrators are.
+
+16
+00:00:37,970 --> 00:00:41,460
+Every field on this screen is explained on this task's own
+
+17
+00:00:41,460 --> 00:00:42,660
+page on the website.
+
+18
+00:00:42,660 --> 00:00:46,260
+EA Explorer: your whole architecture practice, in one place.
+
+19
+00:00:46,260 --> 00:00:48,780
+Open source, and built for the whole team.

@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,000
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,000 --> 00:00:05,790
+needs to correct a row that failed to load.
+
+3
+00:00:05,790 --> 00:00:07,020
+Why does it matter?
+
+4
+00:00:07,020 --> 00:00:09,680
+When a load or delivery has problem rows,
+
+5
+00:00:09,680 --> 00:00:12,530
+the rest can still go in; the problems wait.
+
+6
+00:00:13,530 --> 00:00:17,230
+Correcting a row on screen and checking it again saves sending
+
+7
+00:00:17,230 --> 00:00:18,480
+the whole file again.
+
+8
+00:00:18,480 --> 00:00:21,400
+In TOGAF terms: Supports the content of phases B,
+
+9
+00:00:21,400 --> 00:00:23,370
+C and D (baseline architectures),
+
+10
+00:00:23,370 --> 00:00:26,890
+keeping the Architecture Landscape current from the systems
+
+11
+00:00:26,890 --> 00:00:28,140
+that already know it.
+
+12
+00:00:28,140 --> 00:00:31,360
+Ravi needs a role on the model that may change content
+
+13
+00:00:31,360 --> 00:00:32,670
+(Architect or higher).
+
+14
+00:00:32,670 --> 00:00:35,300
+The goal: a rejected row is fixed and loads.
+
+15
+00:00:35,300 --> 00:00:36,550
+Let's do it together.
+
+16
+00:00:37,950 --> 00:00:41,460
+First, we open the load or delivery; its problem rows.
+
+17
+00:00:42,860 --> 00:00:45,050
+And finally, we press Correct a row:
+
+18
+00:00:45,050 --> 00:00:47,250
+fix the value; Save and check again.
+
+19
+00:00:54,720 --> 00:00:55,760
+And there it is.
+
+20
+00:00:55,760 --> 00:00:57,980
+A rejected row is fixed and loads.
+
+21
+00:00:57,980 --> 00:01:01,760
+Every field on this screen is explained on this task's own
+
+22
+00:01:01,760 --> 00:01:03,060
+page on the website.
+
+23
+00:01:03,060 --> 00:01:06,840
+EA Explorer: less copying between spreadsheets and slides,
+
+24
+00:01:06,840 --> 00:01:08,600
+and more real architecture.

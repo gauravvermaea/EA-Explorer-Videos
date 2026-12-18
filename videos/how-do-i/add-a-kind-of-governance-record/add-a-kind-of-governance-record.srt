@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,400
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,400 --> 00:00:06,390
+needs to add your own kind of governance record.
+
+3
+00:00:06,390 --> 00:00:07,570
+Why does it matter?
+
+4
+00:00:07,570 --> 00:00:09,750
+The governance log holds decisions,
+
+5
+00:00:09,750 --> 00:00:12,300
+dispensations and reviews out of the box.
+
+6
+00:00:13,300 --> 00:00:15,970
+Many organisations have their own kinds too:
+
+7
+00:00:15,970 --> 00:00:18,690
+a risk acceptance, a design authority ruling,
+
+8
+00:00:18,690 --> 00:00:20,030
+an exception register.
+
+9
+00:00:20,030 --> 00:00:22,750
+Adding the kind keeps them in the same place,
+
+10
+00:00:22,750 --> 00:00:24,270
+searchable with the rest.
+
+11
+00:00:24,270 --> 00:00:27,900
+In TOGAF terms: Architecture governance: the governance log.
+
+12
+00:00:27,900 --> 00:00:30,930
+Thabo needs the Project Admin role on the project.
+
+13
+00:00:30,930 --> 00:00:34,510
+The goal: the governance log can hold the kinds of decision
+
+14
+00:00:34,510 --> 00:00:36,510
+your organisation actually makes.
+
+15
+00:00:36,510 --> 00:00:37,780
+Let's do it together.
+
+16
+00:00:39,180 --> 00:00:41,620
+First, we open the project, Governance.
+
+17
+00:00:44,200 --> 00:00:46,320
+Next, we press A new kind of record:
+
+18
+00:00:46,320 --> 00:00:48,140
+name it and say what it is for.
+
+19
+00:00:52,080 --> 00:00:53,920
+And finally, we press Save.
+
+20
+00:00:57,990 --> 00:00:58,290
+Done!
+
+21
+00:00:58,290 --> 00:01:01,510
+The governance log can hold the kinds of decision your
+
+22
+00:01:01,510 --> 00:01:03,180
+organisation actually makes.
+
+23
+00:01:03,180 --> 00:01:06,650
+Every field on this screen is explained on this task's own
+
+24
+00:01:06,650 --> 00:01:07,840
+page on the website.
+
+25
+00:01:07,840 --> 00:01:11,300
+That's EA Explorer: from the first question to the board's
+
+26
+00:01:11,300 --> 00:01:12,910
+decision, all in one place.

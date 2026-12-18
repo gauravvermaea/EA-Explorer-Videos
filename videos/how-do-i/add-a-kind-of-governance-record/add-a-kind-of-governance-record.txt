@@ -1,0 +1,17 @@
+TITLE: How do I add your own kind of governance record | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Beside decisions, dispensations and reviews.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-a-kind-of-governance-record.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to add your own kind of governance record. Why does it matter? The governance log holds decisions, dispensations and reviews out of the box.
+Many organisations have their own kinds too: a risk acceptance, a design authority ruling, an exception register. Adding the kind keeps them in the same place, searchable with the rest. In TOGAF terms: Architecture governance: the governance log. Thabo needs the Project Admin role on the project. The goal: the governance log can hold the kinds of decision your organisation actually makes. Let's do it together.
+First, we open the project, Governance.
+Next, we press A new kind of record: name it and say what it is for.
+And finally, we press Save.
+Done! The governance log can hold the kinds of decision your organisation actually makes. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

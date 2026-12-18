@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,460
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,460 --> 00:00:05,690
+needs to upload files to a project.
+
+3
+00:00:05,690 --> 00:00:06,900
+Why does it matter?
+
+4
+00:00:06,900 --> 00:00:10,650
+Projects collect material that is not a formal deliverable:
+
+5
+00:00:10,650 --> 00:00:13,260
+workshop photos, inputs from other teams,
+
+6
+00:00:13,260 --> 00:00:16,120
+evidence for a decision, a vendor's proposal.
+
+7
+00:00:17,120 --> 00:00:20,740
+Uploading it to the project keeps it with the work it informs,
+
+8
+00:00:20,740 --> 00:00:22,850
+findable by everyone on the project,
+
+9
+00:00:22,850 --> 00:00:25,600
+instead of scattered across drives and inboxes.
+
+10
+00:00:25,600 --> 00:00:28,110
+In TOGAF terms: The ADM itself: the phases,
+
+11
+00:00:28,110 --> 00:00:31,680
+steps, deliverables and sign-offs of an architecture project.
+
+12
+00:00:31,680 --> 00:00:34,950
+Thabo needs a role on the project (Architect or higher),
+
+13
+00:00:34,950 --> 00:00:36,650
+unless a step says otherwise.
+
+14
+00:00:36,650 --> 00:00:39,630
+The goal: files the project needs are kept with it.
+
+15
+00:00:39,630 --> 00:00:40,860
+Let's do it together.
+
+16
+00:00:42,260 --> 00:00:45,080
+First, we open the project, Other documents.
+
+17
+00:00:48,990 --> 00:00:52,360
+Next, we press Upload files: choose up to 20 files.
+
+18
+00:00:53,760 --> 00:00:57,090
+And finally, we add a title and description if you like;
+
+19
+00:00:57,090 --> 00:00:57,500
+Upload.
+
+20
+00:00:59,100 --> 00:00:59,410
+Done!
+
+21
+00:00:59,410 --> 00:01:01,930
+Files the project needs are kept with it.
+
+22
+00:01:01,930 --> 00:01:05,490
+Every field on this screen is explained on this task's own
+
+23
+00:01:05,490 --> 00:01:06,720
+page on the website.
+
+24
+00:01:06,720 --> 00:01:10,280
+That's EA Explorer: from the first question to the board's
+
+25
+00:01:10,280 --> 00:01:11,940
+decision, all in one place.

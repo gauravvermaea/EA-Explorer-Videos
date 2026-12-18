@@ -1,0 +1,17 @@
+TITLE: How do I say what a drawn shape is | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+Bind a shape on a drawn view to an entity, or make a new one.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/bind-a-drawn-shape.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to say what a drawn shape is. Why does it matter? A drawn view is more than a picture when each shape is bound to an entity: then the drawing stays consistent with the model, clicking a shape opens the entity, and impact analysis sees what the drawing shows.
+In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. Ravi needs a role on the model that may change content (Architect or higher). The goal: a shape on a drawing is a real entity in the model. Let's do it together.
+First, we drop a shape from the stencil onto the drawing.
+Next, we press What is this?: search for the entity (near spellings work), or create a new one.
+And finally, putting a shape inside another asks which relationship it means.
+And there it is. A shape on a drawing is a real entity in the model. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:02,810
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,810 --> 00:00:04,900
+needs to say what a drawn shape is.
+
+3
+00:00:04,900 --> 00:00:06,030
+Why does it matter?
+
+4
+00:00:06,030 --> 00:00:09,610
+A drawn view is more than a picture when each shape is bound
+
+5
+00:00:09,610 --> 00:00:12,960
+to an entity: then the drawing stays consistent with the
+
+6
+00:00:12,960 --> 00:00:15,400
+model, clicking a shape opens the entity,
+
+7
+00:00:15,400 --> 00:00:18,270
+and impact analysis sees what the drawing shows.
+
+8
+00:00:19,270 --> 00:00:22,440
+In TOGAF terms: Architecture views and viewpoints:
+
+9
+00:00:22,440 --> 00:00:25,360
+artifacts that address stakeholders' concerns,
+
+10
+00:00:25,360 --> 00:00:26,430
+in any ADM phase.
+
+11
+00:00:26,430 --> 00:00:29,860
+Ravi needs a role on the model that may change content
+
+12
+00:00:29,860 --> 00:00:31,250
+(Architect or higher).
+
+13
+00:00:31,250 --> 00:00:35,120
+The goal: a shape on a drawing is a real entity in the model.
+
+14
+00:00:35,120 --> 00:00:36,450
+Let's do it together.
+
+15
+00:00:37,850 --> 00:00:41,010
+First, we drop a shape from the stencil onto the drawing.
+
+16
+00:00:42,410 --> 00:00:45,570
+Next, we press What is this?: search for the entity (near
+
+17
+00:00:45,570 --> 00:00:47,620
+spellings work), or create a new one.
+
+18
+00:00:51,520 --> 00:00:54,680
+And finally, putting a shape inside another asks which
+
+19
+00:00:54,680 --> 00:00:55,970
+relationship it means.
+
+20
+00:00:57,570 --> 00:00:58,590
+And there it is.
+
+21
+00:00:58,590 --> 00:01:01,830
+A shape on a drawing is a real entity in the model.
+
+22
+00:01:01,830 --> 00:01:05,530
+Every field on this screen is explained on this task's own
+
+23
+00:01:05,530 --> 00:01:06,800
+page on the website.
+
+24
+00:01:06,800 --> 00:01:07,560
+EA Explorer.
+
+25
+00:01:07,560 --> 00:01:11,190
+Architecture you can trust, and decisions you can defend.

@@ -1,0 +1,16 @@
+TITLE: How do I set the statuses tasks can have | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Add, rename or order the statuses of a project's tasks.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/set-task-statuses.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to set the statuses tasks can have. Why does it matter? Teams track work differently.
+Setting the statuses (to do, in progress, waiting, done or your own) makes the task list fit the team. In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. Thabo needs the Project Admin role on the project. The goal: task statuses match how your team works. Let's do it together.
+First, we open the project, Tasks, Task statuses.
+And finally, we add, rename or reorder them; Save.
+And that's it. Task statuses match how your team works. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

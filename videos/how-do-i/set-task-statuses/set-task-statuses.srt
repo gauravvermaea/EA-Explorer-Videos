@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:03,390
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,390 --> 00:00:05,940
+needs to set the statuses tasks can have.
+
+3
+00:00:05,940 --> 00:00:07,110
+Why does it matter?
+
+4
+00:00:07,110 --> 00:00:08,910
+Teams track work differently.
+
+5
+00:00:09,910 --> 00:00:13,080
+Setting the statuses (to do, in progress, waiting,
+
+6
+00:00:13,080 --> 00:00:16,320
+done or your own) makes the task list fit the team.
+
+7
+00:00:16,320 --> 00:00:19,050
+In TOGAF terms: The ADM itself: the phases,
+
+8
+00:00:19,050 --> 00:00:22,920
+steps, deliverables and sign-offs of an architecture project.
+
+9
+00:00:22,920 --> 00:00:26,100
+Thabo needs the Project Admin role on the project.
+
+10
+00:00:26,100 --> 00:00:29,270
+The goal: task statuses match how your team works.
+
+11
+00:00:29,270 --> 00:00:30,610
+Let's do it together.
+
+12
+00:00:32,010 --> 00:00:35,220
+First, we open the project, Tasks, Task statuses.
+
+13
+00:00:40,770 --> 00:00:43,860
+And finally, we add, rename or reorder them; Save.
+
+14
+00:00:47,950 --> 00:00:48,830
+And that's it.
+
+15
+00:00:48,830 --> 00:00:51,340
+Task statuses match how your team works.
+
+16
+00:00:51,340 --> 00:00:54,980
+Every field on this screen is explained on this task's own
+
+17
+00:00:54,980 --> 00:00:56,230
+page on the website.
+
+18
+00:00:56,230 --> 00:00:59,870
+EA Explorer: less copying between spreadsheets and slides,
+
+19
+00:00:59,870 --> 00:01:01,560
+and more real architecture.

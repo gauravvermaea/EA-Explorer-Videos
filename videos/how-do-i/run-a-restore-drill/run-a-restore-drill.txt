@@ -1,0 +1,17 @@
+TITLE: How do I run a restore drill | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Backups and recovery
+
+DESCRIPTION:
+Prove a backup restores, on a separate copy, without touching the live site.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/run-a-restore-drill.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to run a restore drill. Why does it matter? A drill restores a backup onto a separate copy and checks it, so you know recovery works before you ever need it.
+It is the honest test of a backup. In TOGAF terms: Outside the method: this protects the Architecture Repository itself, the record every ADM phase relies on. Kagiso needs the Super Admin or IT Admin role. The goal: you know a backup restores, on a copy, without touching the live site. Let's do it together.
+First, we open System Admin, then Disaster recovery.
+Next, we press Restore drill: pick the backup.
+And finally, we read the report; the DR copy is left running for you to look at.
+That's all it takes. You know a backup restores, on a copy, without touching the live site. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

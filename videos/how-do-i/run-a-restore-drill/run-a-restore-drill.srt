@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:02,900
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,900 --> 00:00:04,660
+needs to run a restore drill.
+
+3
+00:00:04,660 --> 00:00:05,810
+Why does it matter?
+
+4
+00:00:05,810 --> 00:00:09,500
+A drill restores a backup onto a separate copy and checks it,
+
+5
+00:00:09,500 --> 00:00:12,590
+so you know recovery works before you ever need it.
+
+6
+00:00:13,590 --> 00:00:15,860
+It is the honest test of a backup.
+
+7
+00:00:15,860 --> 00:00:18,210
+In TOGAF terms: Outside the method:
+
+8
+00:00:18,210 --> 00:00:21,480
+this protects the Architecture Repository itself,
+
+9
+00:00:21,480 --> 00:00:23,960
+the record every ADM phase relies on.
+
+10
+00:00:23,960 --> 00:00:27,040
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:27,040 --> 00:00:30,250
+The goal: you know a backup restores, on a copy,
+
+12
+00:00:30,250 --> 00:00:32,320
+without touching the live site.
+
+13
+00:00:32,320 --> 00:00:33,730
+Let's do it together.
+
+14
+00:00:35,130 --> 00:00:38,740
+First, we open System Admin, then Disaster recovery.
+
+15
+00:00:41,480 --> 00:00:44,200
+Next, we press Restore drill: pick the backup.
+
+16
+00:00:48,120 --> 00:00:51,810
+And finally, we read the report; the DR copy is left running
+
+17
+00:00:51,810 --> 00:00:52,980
+for you to look at.
+
+18
+00:00:54,580 --> 00:00:55,750
+That's all it takes.
+
+19
+00:00:55,750 --> 00:00:57,980
+You know a backup restores, on a copy,
+
+20
+00:00:57,980 --> 00:00:59,800
+without touching the live site.
+
+21
+00:00:59,800 --> 00:01:03,200
+Every field on this screen is explained on this task's own
+
+22
+00:01:03,200 --> 00:01:04,370
+page on the website.
+
+23
+00:01:04,370 --> 00:01:07,770
+That's EA Explorer: from the first question to the board's
+
+24
+00:01:07,770 --> 00:01:09,350
+decision, all in one place.

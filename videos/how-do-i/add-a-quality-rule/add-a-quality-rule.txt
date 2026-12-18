@@ -1,0 +1,17 @@
+TITLE: How do I add a data quality rule | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Data quality
+
+DESCRIPTION:
+A rule for the model's data, no SQL needed.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-a-quality-rule.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to add a data quality rule. Why does it matter? A quality rule states what good data looks like for one type: an owner is required, a retirement date comes after the go-live date.
+Errors stop a commit until fixed; warnings let it through but count against the score. Rules turn the Model Admin's expectations into checks that run for everyone. In TOGAF terms: Supports every ADM phase: the content framework is only useful if its building blocks are complete and correct. Pieter needs the Model Admin role on the model. The goal: bad values are caught as they are saved, not months later. Let's do it together.
+First, we open the model's Quality.
+Next, we press New quality rule: pick the kind, the type and the condition.
+And finally, we choose error (blocks commits) or warning; Save.
+Done! Bad values are caught as they are saved, not months later. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

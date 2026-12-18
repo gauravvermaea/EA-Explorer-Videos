@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:02,850
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,850 --> 00:00:05,170
+needs to see the checks a model fails.
+
+3
+00:00:05,170 --> 00:00:06,320
+Why does it matter?
+
+4
+00:00:06,320 --> 00:00:09,300
+Failing checks lists every rule an entity breaks,
+
+5
+00:00:09,300 --> 00:00:11,070
+so you can fix them in order.
+
+6
+00:00:12,070 --> 00:00:15,890
+Errors block commits, so fixing them first unblocks people's
+
+7
+00:00:15,890 --> 00:00:16,200
+work.
+
+8
+00:00:16,200 --> 00:00:18,810
+In TOGAF terms: Supports every ADM phase:
+
+9
+00:00:18,810 --> 00:00:22,560
+the content framework is only useful if its building blocks
+
+10
+00:00:22,560 --> 00:00:24,150
+are complete and correct.
+
+11
+00:00:24,150 --> 00:00:27,400
+The goal: you see which entities break which rules.
+
+12
+00:00:27,400 --> 00:00:28,730
+Let's do it together.
+
+13
+00:00:30,130 --> 00:00:33,480
+First, we open the model, Quality, then Failing checks.
+
+14
+00:00:40,500 --> 00:00:42,640
+Next, we open an entity to fix it.
+
+15
+00:00:44,040 --> 00:00:47,240
+And finally, errors block commits; warnings do not.
+
+16
+00:00:48,840 --> 00:00:50,030
+That's all it takes.
+
+17
+00:00:50,030 --> 00:00:52,470
+You see which entities break which rules.
+
+18
+00:00:52,470 --> 00:00:55,930
+Every field on this screen is explained on this task's own
+
+19
+00:00:55,930 --> 00:00:57,120
+page on the website.
+
+20
+00:00:57,120 --> 00:01:00,040
+EA Explorer: open-source enterprise architecture,
+
+21
+00:01:00,040 --> 00:01:01,170
+ready when you are.

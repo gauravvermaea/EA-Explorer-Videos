@@ -1,0 +1,17 @@
+TITLE: How do I see the checks a model fails | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Data quality
+
+DESCRIPTION:
+Every rule an entity breaks, to fix them.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-failing-checks.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to see the checks a model fails. Why does it matter? Failing checks lists every rule an entity breaks, so you can fix them in order.
+Errors block commits, so fixing them first unblocks people's work. In TOGAF terms: Supports every ADM phase: the content framework is only useful if its building blocks are complete and correct. The goal: you see which entities break which rules. Let's do it together.
+First, we open the model, Quality, then Failing checks.
+Next, we open an entity to fix it.
+And finally, errors block commits; warnings do not.
+That's all it takes. You see which entities break which rules. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

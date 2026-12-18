@@ -1,0 +1,17 @@
+TITLE: How do I add a relationship between two entities | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Relate two entities, only in the ways the metamodel allows.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-a-relationship.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to add a relationship between two entities. Why does it matter? Relationships are what make a repository useful: they let you ask what an application supports, what a capability depends on, what breaks if something changes.
+EA Explorer only offers the relationships the metamodel allows, so connections stay meaningful. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: two entities are connected in a way the metamodel allows. Let's do it together.
+First, we open the entity.
+Next, we press Add a relationship: pick the type (only those allowed are offered) and the other entity.
+And finally, we press Save.
+That's all it takes. Two entities are connected in a way the metamodel allows. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

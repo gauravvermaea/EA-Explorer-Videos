@@ -1,0 +1,111 @@
+1
+00:00:00,600 --> 00:00:02,860
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,860 --> 00:00:05,860
+needs to add a relationship between two entities.
+
+3
+00:00:05,860 --> 00:00:07,030
+Why does it matter?
+
+4
+00:00:07,030 --> 00:00:09,960
+Relationships are what make a repository useful:
+
+5
+00:00:09,960 --> 00:00:12,780
+they let you ask what an application supports,
+
+6
+00:00:12,780 --> 00:00:16,080
+what a capability depends on, what breaks if something
+
+7
+00:00:16,080 --> 00:00:16,570
+changes.
+
+8
+00:00:17,570 --> 00:00:20,870
+EA Explorer only offers the relationships the metamodel
+
+9
+00:00:20,870 --> 00:00:23,220
+allows, so connections stay meaningful.
+
+10
+00:00:23,220 --> 00:00:25,260
+In TOGAF terms: Phases B, C and D:
+
+11
+00:00:25,260 --> 00:00:28,510
+recording the building blocks and relationships of the
+
+12
+00:00:28,510 --> 00:00:30,550
+baseline and target architectures.
+
+13
+00:00:30,550 --> 00:00:33,790
+Ravi needs a role on the model that may change content
+
+14
+00:00:33,790 --> 00:00:35,110
+(Architect or higher).
+
+15
+00:00:35,110 --> 00:00:38,660
+The goal: two entities are connected in a way the metamodel
+
+16
+00:00:38,660 --> 00:00:39,080
+allows.
+
+17
+00:00:39,080 --> 00:00:40,340
+Let's do it together.
+
+18
+00:00:41,740 --> 00:00:43,480
+First, we open the entity.
+
+19
+00:00:44,880 --> 00:00:46,850
+Next, we press Add a relationship:
+
+20
+00:00:46,850 --> 00:00:50,320
+pick the type (only those allowed are offered) and the other
+
+21
+00:00:50,320 --> 00:00:50,720
+entity.
+
+22
+00:00:54,670 --> 00:00:56,510
+And finally, we press Save.
+
+23
+00:01:00,590 --> 00:01:01,770
+That's all it takes.
+
+24
+00:01:01,770 --> 00:01:05,130
+Two entities are connected in a way the metamodel allows.
+
+25
+00:01:05,130 --> 00:01:08,540
+Every field on this screen is explained on this task's own
+
+26
+00:01:08,540 --> 00:01:09,720
+page on the website.
+
+27
+00:01:09,720 --> 00:01:13,140
+That's EA Explorer: from the first question to the board's
+
+28
+00:01:13,140 --> 00:01:14,730
+decision, all in one place.

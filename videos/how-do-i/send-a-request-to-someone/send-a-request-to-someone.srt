@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:02,870
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,870 --> 00:00:05,010
+needs to send a request to someone.
+
+3
+00:00:05,010 --> 00:00:06,180
+Why does it matter?
+
+4
+00:00:06,180 --> 00:00:08,390
+A request in EA Explorer is tracked:
+
+5
+00:00:08,390 --> 00:00:10,410
+the person sees it in their list,
+
+6
+00:00:10,410 --> 00:00:12,310
+and you see whether it is done.
+
+7
+00:00:13,310 --> 00:00:15,780
+In TOGAF terms: General use of the tool,
+
+8
+00:00:15,780 --> 00:00:18,810
+across every part of the Architecture Repository.
+
+9
+00:00:18,810 --> 00:00:22,400
+The goal: you ask someone for something and can follow it.
+
+10
+00:00:22,400 --> 00:00:23,700
+Let's do it together.
+
+11
+00:00:25,100 --> 00:00:28,290
+First, we open Home, then Requests, then New request.
+
+12
+00:00:29,690 --> 00:00:31,610
+Next, who, what and by when; Send.
+
+13
+00:00:33,010 --> 00:00:35,860
+And finally, we follow it in Requests I sent.
+
+14
+00:00:38,150 --> 00:00:39,040
+And we're done.
+
+15
+00:00:39,040 --> 00:00:41,900
+You ask someone for something and can follow it.
+
+16
+00:00:41,900 --> 00:00:45,350
+Every field on this screen is explained on this task's own
+
+17
+00:00:45,350 --> 00:00:46,550
+page on the website.
+
+18
+00:00:46,550 --> 00:00:47,260
+EA Explorer.
+
+19
+00:00:47,260 --> 00:00:50,650
+Architecture you can trust, and decisions you can defend.

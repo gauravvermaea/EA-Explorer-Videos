@@ -1,0 +1,17 @@
+TITLE: How do I send a request to someone | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Getting around
+
+DESCRIPTION:
+Ask a person to do something, and follow it.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/send-a-request-to-someone.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to send a request to someone. Why does it matter? A request in EA Explorer is tracked: the person sees it in their list, and you see whether it is done.
+In TOGAF terms: General use of the tool, across every part of the Architecture Repository. The goal: you ask someone for something and can follow it. Let's do it together.
+First, we open Home, then Requests, then New request.
+Next, who, what and by when; Send.
+And finally, we follow it in Requests I sent.
+And we're done. You ask someone for something and can follow it. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

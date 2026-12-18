@@ -1,0 +1,111 @@
+1
+00:00:00,600 --> 00:00:03,800
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,800 --> 00:00:06,200
+needs to copy a model from the library.
+
+3
+00:00:06,200 --> 00:00:07,370
+Why does it matter?
+
+4
+00:00:07,370 --> 00:00:11,000
+Library models capture structures many organisations share.
+
+5
+00:00:12,000 --> 00:00:15,410
+Starting from one saves weeks and makes your model comparable
+
+6
+00:00:15,410 --> 00:00:16,090
+with others.
+
+7
+00:00:16,090 --> 00:00:19,440
+A copy is yours to change; if you want later improvements to
+
+8
+00:00:19,440 --> 00:00:21,350
+flow to you, make a child instead.
+
+9
+00:00:21,350 --> 00:00:24,810
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+10
+00:00:24,810 --> 00:00:27,330
+Repository: the models at strategic, segment,
+
+11
+00:00:27,330 --> 00:00:29,180
+capability and transition levels.
+
+12
+00:00:29,180 --> 00:00:31,190
+Pieter needs the Model Creator role.
+
+13
+00:00:31,190 --> 00:00:34,610
+The goal: your model starts from a sound reference instead of
+
+14
+00:00:34,610 --> 00:00:35,330
+a blank page.
+
+15
+00:00:35,330 --> 00:00:36,510
+Let's do it together.
+
+16
+00:00:37,910 --> 00:00:41,200
+First, we open Model Admin, then Model library (or
+
+17
+00:00:41,200 --> 00:00:43,760
+Architecture Work, then Model library).
+
+18
+00:00:47,680 --> 00:00:50,760
+Next, we open the reference or template model you want.
+
+19
+00:00:52,160 --> 00:00:55,090
+Then, we choose Start a model from this library model.
+
+20
+00:00:58,990 --> 00:01:02,510
+And finally, we name the new model; choose with or without its
+
+21
+00:01:02,510 --> 00:01:03,820
+data; Create the model.
+
+22
+00:01:07,880 --> 00:01:09,060
+That's all it takes.
+
+23
+00:01:09,060 --> 00:01:12,540
+Your model starts from a sound reference instead of a blank
+
+24
+00:01:12,540 --> 00:01:12,830
+page.
+
+25
+00:01:12,830 --> 00:01:16,250
+Every field on this screen is explained on this task's own
+
+26
+00:01:16,250 --> 00:01:17,430
+page on the website.
+
+27
+00:01:17,430 --> 00:01:20,970
+EA Explorer: your whole architecture practice, in one place.
+
+28
+00:01:20,970 --> 00:01:23,450
+Open source, and built for the whole team.

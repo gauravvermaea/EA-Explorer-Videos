@@ -1,0 +1,115 @@
+1
+00:00:00,600 --> 00:00:02,840
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,840 --> 00:00:05,430
+needs to see every problem from the machine.
+
+3
+00:00:05,430 --> 00:00:06,550
+Why does it matter?
+
+4
+00:00:06,550 --> 00:00:09,790
+When the screens do not open, or you are on the machine
+
+5
+00:00:09,790 --> 00:00:13,320
+anyway, eax status tells you everything that is wrong in one
+
+6
+00:00:13,320 --> 00:00:16,970
+place: containers that stopped, parts whose health check fails
+
+7
+00:00:16,970 --> 00:00:20,620
+and alerts that are open, each with its error code and what to
+
+8
+00:00:20,620 --> 00:00:20,800
+do.
+
+9
+00:00:21,800 --> 00:00:24,070
+It works even when the API is down.
+
+10
+00:00:24,070 --> 00:00:26,340
+In TOGAF terms: Outside the method:
+
+11
+00:00:26,340 --> 00:00:30,100
+this keeps the tool that holds the Architecture Repository
+
+12
+00:00:30,100 --> 00:00:30,620
+running.
+
+13
+00:00:30,620 --> 00:00:34,440
+Kagiso needs a command line on the machine EA Explorer runs
+
+14
+00:00:34,440 --> 00:00:35,610
+on, in its folder.
+
+15
+00:00:35,610 --> 00:00:39,370
+The goal: you see every problem and what to do about each.
+
+16
+00:00:39,370 --> 00:00:40,730
+Let's do it together.
+
+17
+00:00:42,130 --> 00:00:45,530
+First, we run eax status (on Windows .\eax status).
+
+18
+00:00:45,530 --> 00:00:49,320
+After the containers and the disks it lists the problems,
+
+19
+00:00:49,320 --> 00:00:50,860
+the most serious first.
+
+20
+00:00:52,260 --> 00:00:56,250
+Next, for just the problems, run eax status problems; for more
+
+21
+00:00:56,250 --> 00:00:58,380
+about one, run eax errors <code>.
+
+22
+00:00:59,780 --> 00:01:03,180
+And finally, we do what each says; run eax status again to
+
+23
+00:01:03,180 --> 00:01:04,410
+check they have gone.
+
+24
+00:01:06,010 --> 00:01:06,850
+And that's it.
+
+25
+00:01:06,850 --> 00:01:09,740
+You see every problem and what to do about each.
+
+26
+00:01:09,740 --> 00:01:13,230
+Every field on this screen is explained on this task's own
+
+27
+00:01:13,230 --> 00:01:14,430
+page on the website.
+
+28
+00:01:14,430 --> 00:01:18,040
+EA Explorer: your whole architecture practice, in one place.
+
+29
+00:01:18,040 --> 00:01:20,560
+Open source, and built for the whole team.

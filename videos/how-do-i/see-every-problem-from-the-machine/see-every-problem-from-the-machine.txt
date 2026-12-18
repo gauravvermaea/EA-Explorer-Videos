@@ -1,0 +1,17 @@
+TITLE: How do I see every problem from the machine | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+eax status lists every problem now, each with its error code and what to do.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-every-problem-from-the-machine.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to see every problem from the machine. Why does it matter? When the screens do not open, or you are on the machine anyway, eax status tells you everything that is wrong in one place: containers that stopped, parts whose health check fails and alerts that are open, each with its error code and what to do.
+It works even when the API is down. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs a command line on the machine EA Explorer runs on, in its folder. The goal: you see every problem and what to do about each. Let's do it together.
+First, we run eax status (on Windows .\eax status). After the containers and the disks it lists the problems, the most serious first.
+Next, for just the problems, run eax status problems; for more about one, run eax errors <code>.
+And finally, we do what each says; run eax status again to check they have gone.
+And that's it. You see every problem and what to do about each. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

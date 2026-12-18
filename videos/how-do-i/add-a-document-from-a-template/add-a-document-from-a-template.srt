@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:03,490
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,490 --> 00:00:06,060
+needs to add a document from a template.
+
+3
+00:00:06,060 --> 00:00:07,280
+Why does it matter?
+
+4
+00:00:07,280 --> 00:00:09,650
+Each ADM phase produces deliverables:
+
+5
+00:00:09,650 --> 00:00:13,630
+the architecture vision, the definition document, the roadmap.
+
+6
+00:00:14,630 --> 00:00:17,840
+Templates give them a consistent shape across projects,
+
+7
+00:00:17,840 --> 00:00:21,000
+so readers know where to look and nothing important is
+
+8
+00:00:21,000 --> 00:00:21,580
+forgotten.
+
+9
+00:00:21,580 --> 00:00:24,100
+In TOGAF terms: The ADM itself: the phases,
+
+10
+00:00:24,100 --> 00:00:27,660
+steps, deliverables and sign-offs of an architecture project.
+
+11
+00:00:27,660 --> 00:00:30,930
+Thabo needs a role on the project (Architect or higher),
+
+12
+00:00:30,930 --> 00:00:32,630
+unless a step says otherwise.
+
+13
+00:00:32,630 --> 00:00:35,900
+The goal: a deliverable starts from the agreed template,
+
+14
+00:00:35,900 --> 00:00:36,890
+not a blank page.
+
+15
+00:00:36,890 --> 00:00:38,120
+Let's do it together.
+
+16
+00:00:39,520 --> 00:00:42,470
+First, we open the project, Template library.
+
+17
+00:00:46,360 --> 00:00:49,660
+Next, we press Look through a template library: search,
+
+18
+00:00:49,660 --> 00:00:50,200
+open one.
+
+19
+00:00:54,060 --> 00:00:57,240
+And finally, we press Add it to the project; fill it in.
+
+20
+00:01:01,300 --> 00:01:02,500
+That's all it takes.
+
+21
+00:01:02,500 --> 00:01:05,270
+A deliverable starts from the agreed template,
+
+22
+00:01:05,270 --> 00:01:06,290
+not a blank page.
+
+23
+00:01:06,290 --> 00:01:09,780
+Every field on this screen is explained on this task's own
+
+24
+00:01:09,780 --> 00:01:10,980
+page on the website.
+
+25
+00:01:10,980 --> 00:01:14,590
+EA Explorer: your whole architecture practice, in one place.
+
+26
+00:01:14,590 --> 00:01:17,110
+Open source, and built for the whole team.

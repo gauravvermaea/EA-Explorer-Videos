@@ -1,0 +1,17 @@
+TITLE: How do I restore a project | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Backups and recovery
+
+DESCRIPTION:
+A project put back from its backup, over itself or as a new project.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/restore-a-project.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to restore a project. Why does it matter? When a project has gone wrong, restoring from its backup puts it back; restoring as a new project lets you look at the old state beside the current one.
+A backup of now is taken first. In TOGAF terms: Outside the method: this protects the Architecture Repository itself, the record every ADM phase relies on. Thabo needs the Project Admin role on the project. The goal: a project is back as it was at a backup. Let's do it together.
+First, we open the project, Home, its backups.
+Next, we press Restore: over itself, or Restore as a new project and name it.
+And finally, we confirm. A backup of now is taken first.
+And that's it. A project is back as it was at a backup. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

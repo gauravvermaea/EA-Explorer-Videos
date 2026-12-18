@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,250
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,250 --> 00:00:04,840
+needs to restore a project.
+
+3
+00:00:04,840 --> 00:00:05,960
+Why does it matter?
+
+4
+00:00:05,960 --> 00:00:09,560
+When a project has gone wrong, restoring from its backup puts
+
+5
+00:00:09,560 --> 00:00:13,100
+it back; restoring as a new project lets you look at the old
+
+6
+00:00:13,100 --> 00:00:14,810
+state beside the current one.
+
+7
+00:00:15,810 --> 00:00:17,890
+A backup of now is taken first.
+
+8
+00:00:17,890 --> 00:00:20,230
+In TOGAF terms: Outside the method:
+
+9
+00:00:20,230 --> 00:00:23,510
+this protects the Architecture Repository itself,
+
+10
+00:00:23,510 --> 00:00:25,990
+the record every ADM phase relies on.
+
+11
+00:00:25,990 --> 00:00:29,330
+Thabo needs the Project Admin role on the project.
+
+12
+00:00:29,330 --> 00:00:32,680
+The goal: a project is back as it was at a backup.
+
+13
+00:00:32,680 --> 00:00:34,090
+Let's do it together.
+
+14
+00:00:35,490 --> 00:00:38,570
+First, we open the project, Home, its backups.
+
+15
+00:00:41,730 --> 00:00:44,020
+Next, we press Restore: over itself,
+
+16
+00:00:44,020 --> 00:00:46,570
+or Restore as a new project and name it.
+
+17
+00:00:53,810 --> 00:00:55,450
+And finally, we confirm.
+
+18
+00:00:55,450 --> 00:00:57,560
+A backup of now is taken first.
+
+19
+00:00:59,160 --> 00:01:00,030
+And that's it.
+
+20
+00:01:00,030 --> 00:01:02,510
+A project is back as it was at a backup.
+
+21
+00:01:02,510 --> 00:01:06,110
+Every field on this screen is explained on this task's own
+
+22
+00:01:06,110 --> 00:01:07,360
+page on the website.
+
+23
+00:01:07,360 --> 00:01:08,100
+EA Explorer.
+
+24
+00:01:08,100 --> 00:01:11,640
+Architecture you can trust, and decisions you can defend.

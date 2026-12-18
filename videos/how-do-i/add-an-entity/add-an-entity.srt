@@ -1,0 +1,107 @@
+1
+00:00:00,600 --> 00:00:04,280
+Ravi, a solution architect at Protea, needs to add an entity.
+
+2
+00:00:04,280 --> 00:00:05,430
+Why does it matter?
+
+3
+00:00:05,430 --> 00:00:08,630
+Entities are the building blocks of the architecture.
+
+4
+00:00:09,630 --> 00:00:12,310
+Adding one through the form checks its type,
+
+5
+00:00:12,310 --> 00:00:15,550
+required values and near-duplicate names as you save,
+
+6
+00:00:15,550 --> 00:00:18,170
+which keeps the model clean from the start.
+
+7
+00:00:18,170 --> 00:00:21,530
+It stays your uncommitted change until it is committed.
+
+8
+00:00:21,530 --> 00:00:23,600
+In TOGAF terms: Phases B, C and D:
+
+9
+00:00:23,600 --> 00:00:26,900
+recording the building blocks and relationships of the
+
+10
+00:00:26,900 --> 00:00:28,970
+baseline and target architectures.
+
+11
+00:00:28,970 --> 00:00:32,260
+Ravi needs a role on the model that may change content
+
+12
+00:00:32,260 --> 00:00:33,610
+(Architect or higher).
+
+13
+00:00:33,610 --> 00:00:36,050
+The goal: a new capability, application,
+
+14
+00:00:36,050 --> 00:00:38,550
+process or other element is in the model.
+
+15
+00:00:38,550 --> 00:00:39,830
+Let's do it together.
+
+16
+00:00:41,230 --> 00:00:44,470
+First, we open the model, Content, then Data entry.
+
+17
+00:00:47,110 --> 00:00:49,790
+Next, we choose the entity type, then + New.
+
+18
+00:00:53,700 --> 00:00:57,980
+Then, we fill in its name and attributes (a * marks a required
+
+19
+00:00:57,980 --> 00:00:58,730
+one); Save.
+
+20
+00:01:02,610 --> 00:01:05,970
+And finally, it is your uncommitted change until committed.
+
+21
+00:01:07,570 --> 00:01:07,890
+Done!
+
+22
+00:01:07,890 --> 00:01:11,770
+A new capability, application, process or other element is in
+
+23
+00:01:11,770 --> 00:01:12,410
+the model.
+
+24
+00:01:12,410 --> 00:01:16,100
+Every field on this screen is explained on this task's own
+
+25
+00:01:16,100 --> 00:01:17,380
+page on the website.
+
+26
+00:01:17,380 --> 00:01:21,200
+EA Explorer: your whole architecture practice, in one place.
+
+27
+00:01:21,200 --> 00:01:23,870
+Open source, and built for the whole team.

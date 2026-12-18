@@ -1,0 +1,18 @@
+TITLE: How do I add an entity | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+A new capability, application, process or any other element, in a form.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-an-entity.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to add an entity. Why does it matter? Entities are the building blocks of the architecture.
+Adding one through the form checks its type, required values and near-duplicate names as you save, which keeps the model clean from the start. It stays your uncommitted change until it is committed. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: a new capability, application, process or other element is in the model. Let's do it together.
+First, we open the model, Content, then Data entry.
+Next, we choose the entity type, then + New.
+Then, we fill in its name and attributes (a * marks a required one); Save.
+And finally, it is your uncommitted change until committed.
+Done! A new capability, application, process or other element is in the model. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

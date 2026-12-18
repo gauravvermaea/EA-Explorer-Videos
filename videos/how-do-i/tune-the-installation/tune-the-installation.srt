@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:02,970
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,970 --> 00:00:04,900
+needs to tune the installation.
+
+3
+00:00:04,900 --> 00:00:06,080
+Why does it matter?
+
+4
+00:00:06,080 --> 00:00:09,940
+Optimisation suggests changes based on how the installation is
+
+5
+00:00:09,940 --> 00:00:13,550
+used, each with its reason, and you choose which to apply.
+
+6
+00:00:14,550 --> 00:00:16,990
+In TOGAF terms: Outside the method:
+
+7
+00:00:16,990 --> 00:00:21,030
+this keeps the tool that holds the Architecture Repository
+
+8
+00:00:21,030 --> 00:00:21,590
+running.
+
+9
+00:00:21,590 --> 00:00:24,790
+Kagiso needs the Super Admin or IT Admin role.
+
+10
+00:00:24,790 --> 00:00:28,550
+The goal: EA Explorer runs as fast and lean as it can.
+
+11
+00:00:28,550 --> 00:00:30,020
+Let's do it together.
+
+12
+00:00:31,420 --> 00:00:35,410
+First, we open System Admin, then Running, then Optimisation.
+
+13
+00:00:37,910 --> 00:00:40,320
+Next, we read each suggestion and why.
+
+14
+00:00:41,720 --> 00:00:44,270
+And finally, apply the ones you agree with.
+
+15
+00:00:45,870 --> 00:00:47,160
+That's all it takes.
+
+16
+00:00:47,160 --> 00:00:49,990
+EA Explorer runs as fast and lean as it can.
+
+17
+00:00:49,990 --> 00:00:53,720
+Every field on this screen is explained on this task's own
+
+18
+00:00:53,720 --> 00:00:55,010
+page on the website.
+
+19
+00:00:55,010 --> 00:00:58,740
+EA Explorer: less copying between spreadsheets and slides,
+
+20
+00:00:58,740 --> 00:01:00,480
+and more real architecture.

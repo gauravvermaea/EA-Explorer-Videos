@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:03,070
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,070 --> 00:00:05,010
+needs to export a drawn view.
+
+3
+00:00:05,010 --> 00:00:06,280
+Why does it matter?
+
+4
+00:00:06,280 --> 00:00:09,150
+Views are often needed outside EA Explorer:
+
+5
+00:00:09,150 --> 00:00:12,630
+in a presentation, a design document, a board paper.
+
+6
+00:00:13,630 --> 00:00:17,690
+Exporting gives a picture, a PDF or a draw.io file to use
+
+7
+00:00:17,690 --> 00:00:18,110
+there.
+
+8
+00:00:18,110 --> 00:00:21,670
+In TOGAF terms: Architecture views and viewpoints:
+
+9
+00:00:21,670 --> 00:00:24,950
+artifacts that address stakeholders' concerns,
+
+10
+00:00:24,950 --> 00:00:26,160
+in any ADM phase.
+
+11
+00:00:26,160 --> 00:00:30,570
+The goal: a drawing is in a slide deck, a document or draw.io.
+
+12
+00:00:30,570 --> 00:00:32,070
+Let's do it together.
+
+13
+00:00:33,470 --> 00:00:35,450
+First, we open the drawn view.
+
+14
+00:00:36,850 --> 00:00:40,510
+And finally, we press Export: PNG, SVG,
+
+15
+00:00:40,510 --> 00:00:42,860
+PDF or .drawio; Download.
+
+16
+00:00:50,330 --> 00:00:50,670
+Done!
+
+17
+00:00:50,670 --> 00:00:54,170
+A drawing is in a slide deck, a document or draw.io.
+
+18
+00:00:54,170 --> 00:00:58,070
+Every field on this screen is explained on this task's own
+
+19
+00:00:58,070 --> 00:00:59,420
+page on the website.
+
+20
+00:00:59,420 --> 00:01:00,230
+EA Explorer.
+
+21
+00:01:00,230 --> 00:01:04,070
+Architecture you can trust, and decisions you can defend.

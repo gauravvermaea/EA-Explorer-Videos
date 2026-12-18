@@ -1,0 +1,17 @@
+TITLE: How do I delete an entity | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Remove an entity from the model; its relationships go with it, and it stays in history.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/delete-an-entity.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to delete an entity. Why does it matter? When something no longer exists, or was recorded by mistake, deleting it keeps the model true.
+It stays in history, so the deletion can be undone, and it is your uncommitted change until committed. For something retired but worth remembering, a lifecycle status is often better than deletion. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: an entity that should not be there is removed, with its relationships. Let's do it together.
+First, we open the entity (or right-click it).
+Next, we press Delete; read what goes with it; confirm.
+And finally, we commit the change.
+Done! An entity that should not be there is removed, with its relationships. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

@@ -1,0 +1,17 @@
+TITLE: How do I check a document in | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Keep your changed document as its new version.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/check-a-document-in.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to check a document in. Why does it matter? Checking a document in ends your exclusive work on it and keeps your file as the new version, with what changed.
+Earlier versions stay, so a reviewer can see what moved and a mistake can be undone. In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. Ravi needs a role on the project (Architect or higher). The goal: your changes to a document are kept as its new version. Let's do it together.
+First, we open the document you checked out.
+Next, we press Check in: choose the new file; say what changed.
+And finally, the earlier version is kept.
+And there it is. Your changes to a document are kept as its new version. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

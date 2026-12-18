@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:02,950
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,950 --> 00:00:05,120
+needs to set what survives a reset.
+
+3
+00:00:05,120 --> 00:00:06,290
+Why does it matter?
+
+4
+00:00:06,290 --> 00:00:08,770
+Some settings are kept outside the data,
+
+5
+00:00:08,770 --> 00:00:10,500
+so a clean start keeps them.
+
+6
+00:00:11,500 --> 00:00:14,890
+Choosing what is kept saves setting things up again.
+
+7
+00:00:14,890 --> 00:00:17,170
+In TOGAF terms: Outside the method:
+
+8
+00:00:17,170 --> 00:00:20,950
+this keeps the tool that holds the Architecture Repository
+
+9
+00:00:20,950 --> 00:00:21,470
+running.
+
+10
+00:00:21,470 --> 00:00:24,470
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:24,470 --> 00:00:27,460
+The goal: your settings survive a clean start.
+
+12
+00:00:27,460 --> 00:00:28,830
+Let's do it together.
+
+13
+00:00:30,230 --> 00:00:33,790
+First, we open System Admin, then Running, then Persist.
+
+14
+00:00:36,460 --> 00:00:38,550
+Next, we read what is kept and where.
+
+15
+00:00:39,950 --> 00:00:42,620
+And finally, we change what is kept; Save.
+
+16
+00:00:46,690 --> 00:00:47,590
+And we're done.
+
+17
+00:00:47,590 --> 00:00:49,760
+Your settings survive a clean start.
+
+18
+00:00:49,760 --> 00:00:53,250
+Every field on this screen is explained on this task's own
+
+19
+00:00:53,250 --> 00:00:54,460
+page on the website.
+
+20
+00:00:54,460 --> 00:00:57,950
+That's EA Explorer: from the first question to the board's
+
+21
+00:00:57,950 --> 00:00:59,570
+decision, all in one place.

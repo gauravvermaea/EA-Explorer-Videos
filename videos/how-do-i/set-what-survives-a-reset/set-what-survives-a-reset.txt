@@ -1,0 +1,17 @@
+TITLE: How do I set what survives a reset | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Settings kept outside the data, so a clean start keeps them.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/set-what-survives-a-reset.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to set what survives a reset. Why does it matter? Some settings are kept outside the data, so a clean start keeps them.
+Choosing what is kept saves setting things up again. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: your settings survive a clean start. Let's do it together.
+First, we open System Admin, then Running, then Persist.
+Next, we read what is kept and where.
+And finally, we change what is kept; Save.
+And we're done. Your settings survive a clean start. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:02,970
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,970 --> 00:00:06,060
+needs to read the organisation's governance log.
+
+3
+00:00:06,060 --> 00:00:07,280
+Why does it matter?
+
+4
+00:00:07,280 --> 00:00:11,000
+The governance log is the memory of architecture decisions
+
+5
+00:00:11,000 --> 00:00:12,020
+across projects.
+
+6
+00:00:13,020 --> 00:00:16,590
+Reading it before deciding avoids contradicting an earlier
+
+7
+00:00:16,590 --> 00:00:18,310
+decision without knowing it.
+
+8
+00:00:18,310 --> 00:00:22,010
+In TOGAF terms: Architecture governance: the governance log.
+
+9
+00:00:22,010 --> 00:00:25,450
+The goal: you see the organisation's decisions and their
+
+10
+00:00:25,450 --> 00:00:25,940
+reasons.
+
+11
+00:00:25,940 --> 00:00:27,240
+Let's do it together.
+
+12
+00:00:28,640 --> 00:00:32,480
+First, we open Enterprise Repository, then Governance Log.
+
+13
+00:00:34,240 --> 00:00:37,400
+Next, we filter by kind, status or project.
+
+14
+00:00:38,800 --> 00:00:41,630
+And finally, we open a record for its evidence.
+
+15
+00:00:43,230 --> 00:00:43,530
+Done!
+
+16
+00:00:43,530 --> 00:00:46,880
+You see the organisation's decisions and their reasons.
+
+17
+00:00:46,880 --> 00:00:50,400
+Every field on this screen is explained on this task's own
+
+18
+00:00:50,400 --> 00:00:51,620
+page on the website.
+
+19
+00:00:51,620 --> 00:00:55,150
+That's EA Explorer: from the first question to the board's
+
+20
+00:00:55,150 --> 00:00:56,790
+decision, all in one place.

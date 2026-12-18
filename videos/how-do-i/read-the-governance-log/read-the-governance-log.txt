@@ -1,0 +1,17 @@
+TITLE: How do I read the organisation's governance log | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Every decision, dispensation and review across projects.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/read-the-governance-log.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to read the organisation's governance log. Why does it matter? The governance log is the memory of architecture decisions across projects.
+Reading it before deciding avoids contradicting an earlier decision without knowing it. In TOGAF terms: Architecture governance: the governance log. The goal: you see the organisation's decisions and their reasons. Let's do it together.
+First, we open Enterprise Repository, then Governance Log.
+Next, we filter by kind, status or project.
+And finally, we open a record for its evidence.
+Done! You see the organisation's decisions and their reasons. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

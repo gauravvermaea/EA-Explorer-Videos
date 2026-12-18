@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,880
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,880 --> 00:00:04,860
+needs to unlock an administrator.
+
+3
+00:00:04,860 --> 00:00:06,000
+Why does it matter?
+
+4
+00:00:06,000 --> 00:00:09,470
+Too many wrong passwords lock an account to stop guessing.
+
+5
+00:00:10,470 --> 00:00:14,050
+Unlocking from the machine lets a legitimate administrator
+
+6
+00:00:14,050 --> 00:00:15,040
+back in at once.
+
+7
+00:00:15,040 --> 00:00:18,250
+In TOGAF terms: The Preliminary phase's architecture
+
+8
+00:00:18,250 --> 00:00:21,460
+capability: who does architecture work and with what
+
+9
+00:00:21,460 --> 00:00:22,070
+authority.
+
+10
+00:00:22,070 --> 00:00:24,790
+Kagiso needs to run commands on the machine.
+
+11
+00:00:24,790 --> 00:00:28,430
+The goal: an administrator locked out after wrong passwords
+
+12
+00:00:28,430 --> 00:00:29,540
+can sign in again.
+
+13
+00:00:29,540 --> 00:00:30,840
+Let's do it together.
+
+14
+00:00:32,240 --> 00:00:35,720
+First, on the machine: eax access unlock <user name>.
+
+15
+00:00:37,120 --> 00:00:39,720
+And finally, they can sign in again at once.
+
+16
+00:00:41,320 --> 00:00:42,300
+And there it is.
+
+17
+00:00:42,300 --> 00:00:46,020
+An administrator locked out after wrong passwords can sign in
+
+18
+00:00:46,020 --> 00:00:46,380
+again.
+
+19
+00:00:46,380 --> 00:00:49,920
+Every field on this screen is explained on this task's own
+
+20
+00:00:49,920 --> 00:00:51,140
+page on the website.
+
+21
+00:00:51,140 --> 00:00:54,680
+That's EA Explorer: from the first question to the board's
+
+22
+00:00:54,680 --> 00:00:56,330
+decision, all in one place.

@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,740
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,740 --> 00:00:06,040
+needs to give people roles on a model.
+
+3
+00:00:06,040 --> 00:00:07,190
+Why does it matter?
+
+4
+00:00:07,190 --> 00:00:10,270
+Roles on a model decide who may read it, change it,
+
+5
+00:00:10,270 --> 00:00:12,330
+commit changes, and look after it.
+
+6
+00:00:13,330 --> 00:00:16,740
+Giving them per model lets each owner run their own model
+
+7
+00:00:16,740 --> 00:00:18,540
+without asking a System Admin.
+
+8
+00:00:18,540 --> 00:00:21,650
+In TOGAF terms: The Preliminary phase's architecture
+
+9
+00:00:21,650 --> 00:00:24,760
+capability: who does architecture work and with what
+
+10
+00:00:24,760 --> 00:00:25,360
+authority.
+
+11
+00:00:25,360 --> 00:00:28,180
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:28,180 --> 00:00:31,650
+The goal: the right people can do the right things on your
+
+13
+00:00:31,650 --> 00:00:32,010
+model.
+
+14
+00:00:32,010 --> 00:00:33,260
+Let's do it together.
+
+15
+00:00:34,660 --> 00:00:37,220
+First, we open the model, its People tab.
+
+16
+00:00:40,640 --> 00:00:43,260
+Next, we give a person a role, highest first:
+
+17
+00:00:44,660 --> 00:00:48,220
+And finally, we take a role away when it is no longer needed.
+
+18
+00:00:49,820 --> 00:00:51,010
+That's all it takes.
+
+19
+00:00:51,010 --> 00:00:54,270
+The right people can do the right things on your model.
+
+20
+00:00:54,270 --> 00:00:57,700
+Every field on this screen is explained on this task's own
+
+21
+00:00:57,700 --> 00:00:58,890
+page on the website.
+
+22
+00:00:58,890 --> 00:01:01,790
+EA Explorer: open-source enterprise architecture,
+
+23
+00:01:01,790 --> 00:01:02,920
+ready when you are.

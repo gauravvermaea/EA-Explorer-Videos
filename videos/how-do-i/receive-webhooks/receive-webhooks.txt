@@ -1,0 +1,19 @@
+TITLE: How do I receive webhooks | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Taking data out
+
+DESCRIPTION:
+A signed message to your system the moment something happens in EA Explorer, checked, retried and logged.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/receive-webhooks.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Daniel, a developer in Protea's integration team, needs to receive webhooks. Why does it matter? A webhook sends a message to another system when something happens in EA Explorer: changes committed or sent for review, the metamodel changed, a request made, a model created or retired.
+The other system acts at once instead of asking every few minutes whether anything changed. In TOGAF terms: Communicating the architecture: views and data for stakeholders and other systems. Before starting: an IT Admin or Super Admin adds the webhook. The goal: another system is told the moment something changes, and can trust the message. Let's do it together.
+First, we open System Admin, then Settings, then System settings, Webhooks, and Add webhook.
+Next, we give it a name, your address, and the kinds it receives: commit, metamodel, request, model, system, task. None ticked means all.
+Then, we press Save, then copy its secret into your system's configuration.
+Now, we press Test: EA Explorer sends one test message at once and says what your system answered.
+And finally, we make your system check the signature of every message before it acts on it (below).
+Done! Another system is told the moment something changes, and can trust the message. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

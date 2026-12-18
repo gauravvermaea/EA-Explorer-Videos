@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,090
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,090 --> 00:00:06,300
+needs to give someone a role on the installation.
+
+3
+00:00:06,300 --> 00:00:07,550
+Why does it matter?
+
+4
+00:00:07,550 --> 00:00:09,910
+Installation roles apply everywhere:
+
+5
+00:00:09,910 --> 00:00:13,510
+User for everyone who signs in, and roles such as Model
+
+6
+00:00:13,510 --> 00:00:16,400
+Creator, Auditor or IT Admin for wider work.
+
+7
+00:00:17,400 --> 00:00:21,090
+They are given in Keycloak, or mapped from your directory's
+
+8
+00:00:21,090 --> 00:00:21,520
+groups.
+
+9
+00:00:21,520 --> 00:00:24,770
+In TOGAF terms: The Preliminary phase's architecture
+
+10
+00:00:24,770 --> 00:00:28,020
+capability: who does architecture work and with what
+
+11
+00:00:28,020 --> 00:00:28,650
+authority.
+
+12
+00:00:28,650 --> 00:00:31,840
+Kagiso needs the User Admin or Keycloak Admin role.
+
+13
+00:00:31,840 --> 00:00:35,710
+The goal: a person has the roles their work across EA Explorer
+
+14
+00:00:35,710 --> 00:00:36,090
+needs.
+
+15
+00:00:36,090 --> 00:00:37,400
+Let's do it together.
+
+16
+00:00:38,800 --> 00:00:41,800
+First, in Keycloak, open the person; Role mapping.
+
+17
+00:00:45,210 --> 00:00:48,890
+Next, we press Assign role: for most people user; others as
+
+18
+00:00:48,890 --> 00:00:49,950
+their work needs.
+
+19
+00:00:55,410 --> 00:00:57,980
+And finally, they have it at their next sign-in.
+
+20
+00:00:59,580 --> 00:01:00,490
+And we're done.
+
+21
+00:01:00,490 --> 00:01:04,090
+A person has the roles their work across EA Explorer needs.
+
+22
+00:01:04,090 --> 00:01:07,630
+Every field on this screen is explained on this task's own
+
+23
+00:01:07,630 --> 00:01:08,850
+page on the website.
+
+24
+00:01:08,850 --> 00:01:12,390
+That's EA Explorer: from the first question to the board's
+
+25
+00:01:12,390 --> 00:01:14,030
+decision, all in one place.

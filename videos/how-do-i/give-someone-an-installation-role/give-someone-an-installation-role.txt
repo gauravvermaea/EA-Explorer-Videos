@@ -1,0 +1,17 @@
+TITLE: How do I give someone a role on the installation | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, People and access
+
+DESCRIPTION:
+User, Model Creator, Auditor, IT Admin and the other global roles.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/give-someone-an-installation-role.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to give someone a role on the installation. Why does it matter? Installation roles apply everywhere: User for everyone who signs in, and roles such as Model Creator, Auditor or IT Admin for wider work.
+They are given in Keycloak, or mapped from your directory's groups. In TOGAF terms: The Preliminary phase's architecture capability: who does architecture work and with what authority. Kagiso needs the User Admin or Keycloak Admin role. The goal: a person has the roles their work across EA Explorer needs. Let's do it together.
+First, in Keycloak, open the person; Role mapping.
+Next, we press Assign role: for most people user; others as their work needs.
+And finally, they have it at their next sign-in.
+And we're done. A person has the roles their work across EA Explorer needs. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

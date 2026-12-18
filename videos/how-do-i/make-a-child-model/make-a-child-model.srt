@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,710
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,710 --> 00:00:05,380
+needs to make a child model.
+
+3
+00:00:05,380 --> 00:00:06,510
+Why does it matter?
+
+4
+00:00:06,510 --> 00:00:09,860
+A child model lets a team or project work freely without
+
+5
+00:00:09,860 --> 00:00:13,330
+disturbing the live model, then merge back what is agreed.
+
+6
+00:00:14,330 --> 00:00:16,850
+It also takes the parent's later changes,
+
+7
+00:00:16,850 --> 00:00:18,140
+so it does not drift.
+
+8
+00:00:18,140 --> 00:00:21,940
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+9
+00:00:21,940 --> 00:00:24,700
+Repository: the models at strategic, segment,
+
+10
+00:00:24,700 --> 00:00:26,730
+capability and transition levels.
+
+11
+00:00:26,730 --> 00:00:29,610
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:29,610 --> 00:00:33,240
+The goal: a working copy that merges back and keeps up with
+
+13
+00:00:33,240 --> 00:00:33,910
+its parent.
+
+14
+00:00:33,910 --> 00:00:35,200
+Let's do it together.
+
+15
+00:00:36,600 --> 00:00:40,060
+First, we open Model Admin, then Wizards on the model.
+
+16
+00:00:42,580 --> 00:00:45,310
+Next, we choose Copy with the parent-child link.
+
+17
+00:00:46,710 --> 00:00:50,010
+Then, we name the child; choose what it takes; Make a copy
+
+18
+00:00:50,010 --> 00:00:50,240
+now.
+
+19
+00:00:54,100 --> 00:00:57,780
+And finally, we give people roles on the child's People tab.
+
+20
+00:00:59,380 --> 00:01:00,380
+And there it is.
+
+21
+00:01:00,380 --> 00:01:04,180
+A working copy that merges back and keeps up with its parent.
+
+22
+00:01:04,180 --> 00:01:07,790
+Every field on this screen is explained on this task's own
+
+23
+00:01:07,790 --> 00:01:09,040
+page on the website.
+
+24
+00:01:09,040 --> 00:01:12,090
+EA Explorer: open-source enterprise architecture,
+
+25
+00:01:12,090 --> 00:01:13,280
+ready when you are.

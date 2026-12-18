@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:02,970
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,970 --> 00:00:05,210
+needs to set when backups are taken.
+
+3
+00:00:05,210 --> 00:00:06,390
+Why does it matter?
+
+4
+00:00:06,390 --> 00:00:10,000
+The schedule decides when each kind of backup runs and how
+
+5
+00:00:10,000 --> 00:00:10,880
+many are kept.
+
+6
+00:00:11,880 --> 00:00:15,650
+It balances how much work you could lose against the space
+
+7
+00:00:15,650 --> 00:00:16,500
+backups take.
+
+8
+00:00:16,500 --> 00:00:18,770
+In TOGAF terms: Outside the method:
+
+9
+00:00:18,770 --> 00:00:21,960
+this protects the Architecture Repository itself,
+
+10
+00:00:21,960 --> 00:00:24,370
+the record every ADM phase relies on.
+
+11
+00:00:24,370 --> 00:00:27,360
+Kagiso needs the Super Admin or IT Admin role.
+
+12
+00:00:27,360 --> 00:00:30,090
+The goal: backups happen when they should,
+
+13
+00:00:30,090 --> 00:00:31,390
+and enough are kept.
+
+14
+00:00:31,390 --> 00:00:32,760
+Let's do it together.
+
+15
+00:00:34,160 --> 00:00:36,800
+First, we open System Admin, then Backups.
+
+16
+00:00:39,720 --> 00:00:41,630
+Next, we open a kind's schedule:
+
+17
+00:00:41,630 --> 00:00:43,650
+set the time and how many to keep.
+
+18
+00:00:45,050 --> 00:00:46,700
+And finally, we press Save.
+
+19
+00:00:46,700 --> 00:00:48,720
+Pinned backups are never removed.
+
+20
+00:00:52,820 --> 00:00:53,990
+That's all it takes.
+
+21
+00:00:53,990 --> 00:00:57,100
+Backups happen when they should, and enough are kept.
+
+22
+00:00:57,100 --> 00:01:00,510
+Every field on this screen is explained on this task's own
+
+23
+00:01:00,510 --> 00:01:01,680
+page on the website.
+
+24
+00:01:01,680 --> 00:01:05,200
+EA Explorer: your whole architecture practice, in one place.
+
+25
+00:01:05,200 --> 00:01:07,670
+Open source, and built for the whole team.

@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,910
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,910 --> 00:00:04,380
+needs to see the estate.
+
+3
+00:00:04,380 --> 00:00:05,530
+Why does it matter?
+
+4
+00:00:05,530 --> 00:00:09,190
+The estate picture shows the containers and how they talk to
+
+5
+00:00:09,190 --> 00:00:11,990
+each other, which helps when planning servers,
+
+6
+00:00:11,990 --> 00:00:13,210
+firewalls or a move.
+
+7
+00:00:14,210 --> 00:00:16,540
+In TOGAF terms: Outside the method:
+
+8
+00:00:16,540 --> 00:00:20,400
+this keeps the tool that holds the Architecture Repository
+
+9
+00:00:20,400 --> 00:00:20,930
+running.
+
+10
+00:00:20,930 --> 00:00:23,990
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:23,990 --> 00:00:28,050
+The goal: you see every part of the installation and how they
+
+12
+00:00:28,050 --> 00:00:28,580
+connect.
+
+13
+00:00:28,580 --> 00:00:29,970
+Let's do it together.
+
+14
+00:00:31,370 --> 00:00:34,810
+First, we open System Admin, then Running, then Estate.
+
+15
+00:00:37,740 --> 00:00:40,850
+And finally, we read the picture; click a part for its
+
+16
+00:00:40,850 --> 00:00:41,310
+details.
+
+17
+00:00:42,910 --> 00:00:43,810
+And we're done.
+
+18
+00:00:43,810 --> 00:00:47,400
+You see every part of the installation and how they connect.
+
+19
+00:00:47,400 --> 00:00:50,880
+Every field on this screen is explained on this task's own
+
+20
+00:00:50,880 --> 00:00:52,080
+page on the website.
+
+21
+00:00:52,080 --> 00:00:55,020
+EA Explorer: open-source enterprise architecture,
+
+22
+00:00:55,020 --> 00:00:56,150
+ready when you are.

@@ -1,0 +1,107 @@
+1
+00:00:00,600 --> 00:00:02,940
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,940 --> 00:00:05,030
+needs to add a person in Keycloak.
+
+3
+00:00:05,030 --> 00:00:06,200
+Why does it matter?
+
+4
+00:00:06,200 --> 00:00:09,890
+EA Explorer does not keep its own passwords; it signs people
+
+5
+00:00:09,890 --> 00:00:13,400
+in through Keycloak, which can also take people from your
+
+6
+00:00:13,400 --> 00:00:14,020
+directory.
+
+7
+00:00:15,020 --> 00:00:17,030
+A person added there can sign in,
+
+8
+00:00:17,030 --> 00:00:19,590
+and then sees only what their roles allow.
+
+9
+00:00:19,590 --> 00:00:21,850
+Usually this is done once per person,
+
+10
+00:00:21,850 --> 00:00:24,650
+or not at all when the directory is connected.
+
+11
+00:00:24,650 --> 00:00:27,820
+In TOGAF terms: The Preliminary phase's architecture
+
+12
+00:00:27,820 --> 00:00:30,990
+capability: who does architecture work and with what
+
+13
+00:00:30,990 --> 00:00:31,600
+authority.
+
+14
+00:00:31,600 --> 00:00:34,710
+Kagiso needs the User Admin or Keycloak Admin role.
+
+15
+00:00:34,710 --> 00:00:37,510
+The goal: a person can sign in to EA Explorer.
+
+16
+00:00:37,510 --> 00:00:38,790
+Let's do it together.
+
+17
+00:00:40,190 --> 00:00:43,650
+First, we open System Admin, then Users and roles,
+
+18
+00:00:43,650 --> 00:00:44,620
+Open Keycloak.
+
+19
+00:00:50,490 --> 00:00:54,120
+Next, we go to Users, then Add user: user name, email,
+
+20
+00:00:54,120 --> 00:00:55,000
+name; Create.
+
+21
+00:01:02,240 --> 00:01:05,940
+And finally, we press Credentials: set a temporary password.
+
+22
+00:01:10,040 --> 00:01:10,940
+And that's it.
+
+23
+00:01:10,940 --> 00:01:13,240
+A person can sign in to EA Explorer.
+
+24
+00:01:13,240 --> 00:01:16,950
+Every field on this screen is explained on this task's own
+
+25
+00:01:16,950 --> 00:01:18,230
+page on the website.
+
+26
+00:01:18,230 --> 00:01:22,070
+EA Explorer: your whole architecture practice, in one place.
+
+27
+00:01:22,070 --> 00:01:24,750
+Open source, and built for the whole team.

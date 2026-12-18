@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,010
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,010 --> 00:00:05,610
+needs to save a picture as a drawn view.
+
+3
+00:00:05,610 --> 00:00:06,850
+Why does it matter?
+
+4
+00:00:06,850 --> 00:00:10,430
+Generated diagrams are fast but laid out automatically.
+
+5
+00:00:11,430 --> 00:00:15,110
+Saving one as a drawn view lets you arrange it for an audience
+
+6
+00:00:15,110 --> 00:00:17,660
+while each shape stays bound to its entity.
+
+7
+00:00:17,660 --> 00:00:20,620
+In TOGAF terms: Architecture views and viewpoints:
+
+8
+00:00:20,620 --> 00:00:23,350
+artifacts that address stakeholders' concerns,
+
+9
+00:00:23,350 --> 00:00:24,360
+in any ADM phase.
+
+10
+00:00:24,360 --> 00:00:27,560
+Ravi needs a role on the model that may change content
+
+11
+00:00:27,560 --> 00:00:28,870
+(Architect or higher).
+
+12
+00:00:28,870 --> 00:00:32,130
+The goal: a generated diagram becomes a drawing you can
+
+13
+00:00:32,130 --> 00:00:32,600
+arrange.
+
+14
+00:00:32,600 --> 00:00:33,850
+Let's do it together.
+
+15
+00:00:35,250 --> 00:00:37,580
+First, we open a diagram or graph.
+
+16
+00:00:38,980 --> 00:00:42,370
+Next, we press Save as a drawn view: name it; Save.
+
+17
+00:00:45,700 --> 00:00:49,460
+And finally, it belongs to the model; change it in draw.io.
+
+18
+00:00:51,060 --> 00:00:52,060
+And there it is.
+
+19
+00:00:52,060 --> 00:00:55,460
+A generated diagram becomes a drawing you can arrange.
+
+20
+00:00:55,460 --> 00:00:59,100
+Every field on this screen is explained on this task's own
+
+21
+00:00:59,100 --> 00:01:00,350
+page on the website.
+
+22
+00:01:00,350 --> 00:01:04,000
+That's EA Explorer: from the first question to the board's
+
+23
+00:01:04,000 --> 00:01:05,690
+decision, all in one place.

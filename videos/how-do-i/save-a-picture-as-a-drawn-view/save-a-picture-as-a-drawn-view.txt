@@ -1,0 +1,17 @@
+TITLE: How do I save a picture as a drawn view | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+Keep a generated diagram as a drawing you can change by hand.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/save-a-picture-as-a-drawn-view.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to save a picture as a drawn view. Why does it matter? Generated diagrams are fast but laid out automatically.
+Saving one as a drawn view lets you arrange it for an audience while each shape stays bound to its entity. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. Ravi needs a role on the model that may change content (Architect or higher). The goal: a generated diagram becomes a drawing you can arrange. Let's do it together.
+First, we open a diagram or graph.
+Next, we press Save as a drawn view: name it; Save.
+And finally, it belongs to the model; change it in draw.io.
+And there it is. A generated diagram becomes a drawing you can arrange. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

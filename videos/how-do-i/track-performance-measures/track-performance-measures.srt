@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:03,340
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,340 --> 00:00:05,530
+needs to track performance measures.
+
+3
+00:00:05,530 --> 00:00:06,680
+Why does it matter?
+
+4
+00:00:06,680 --> 00:00:10,270
+Performance measures show whether the architecture practice
+
+5
+00:00:10,270 --> 00:00:13,980
+delivers: time to approve, reuse rates, standards compliance.
+
+6
+00:00:14,980 --> 00:00:18,220
+Tracking them shows improvement and builds support.
+
+7
+00:00:18,220 --> 00:00:21,020
+In TOGAF terms: The architecture capability:
+
+8
+00:00:21,020 --> 00:00:22,480
+measuring the practice.
+
+9
+00:00:22,480 --> 00:00:26,040
+The goal: the practice is judged by measures, over time.
+
+10
+00:00:26,040 --> 00:00:27,370
+Let's do it together.
+
+11
+00:00:28,770 --> 00:00:31,120
+First, we open Enterprise Repository,
+
+12
+00:00:31,120 --> 00:00:32,960
+then Performance measurement.
+
+13
+00:00:34,360 --> 00:00:36,500
+Next, we add a measure and its target.
+
+14
+00:00:37,900 --> 00:00:40,630
+And finally, we record values as they come.
+
+15
+00:00:42,230 --> 00:00:43,110
+And that's it.
+
+16
+00:00:43,110 --> 00:00:45,980
+The practice is judged by measures, over time.
+
+17
+00:00:45,980 --> 00:00:49,610
+Every field on this screen is explained on this task's own
+
+18
+00:00:49,610 --> 00:00:50,860
+page on the website.
+
+19
+00:00:50,860 --> 00:00:54,610
+EA Explorer: your whole architecture practice, in one place.
+
+20
+00:00:54,610 --> 00:00:57,230
+Open source, and built for the whole team.

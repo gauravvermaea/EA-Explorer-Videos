@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,110
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,110 --> 00:00:05,690
+needs to take data out with the guide.
+
+3
+00:00:05,690 --> 00:00:06,980
+Why does it matter?
+
+4
+00:00:06,980 --> 00:00:09,690
+Data leaves EA Explorer in several ways:
+
+5
+00:00:09,690 --> 00:00:13,360
+Excel to edit and load back, files for another system,
+
+6
+00:00:13,360 --> 00:00:15,390
+live feeds, packages, the API.
+
+7
+00:00:16,390 --> 00:00:19,870
+The guide asks what you need it for and shows the way that
+
+8
+00:00:19,870 --> 00:00:20,180
+fits.
+
+9
+00:00:20,180 --> 00:00:23,000
+In TOGAF terms: Communicating the architecture:
+
+10
+00:00:23,000 --> 00:00:26,000
+views and data for stakeholders and other systems.
+
+11
+00:00:26,000 --> 00:00:28,410
+The goal: the right way to get data out,
+
+12
+00:00:28,410 --> 00:00:29,910
+for what you need it for.
+
+13
+00:00:29,910 --> 00:00:31,170
+Let's do it together.
+
+14
+00:00:32,570 --> 00:00:36,160
+First, we open the model, Import and export, Take data out.
+
+15
+00:00:39,510 --> 00:00:42,470
+Next, choose: edit in Excel and load back,
+
+16
+00:00:42,470 --> 00:00:46,210
+a file for another system, live in Power BI or Excel,
+
+17
+00:00:46,210 --> 00:00:48,610
+a whole-model package, or the API.
+
+18
+00:00:50,010 --> 00:00:52,060
+And finally, we follow the steps.
+
+19
+00:00:53,660 --> 00:00:54,550
+And we're done.
+
+20
+00:00:54,550 --> 00:00:57,890
+The right way to get data out, for what you need it for.
+
+21
+00:00:57,890 --> 00:01:01,340
+Every field on this screen is explained on this task's own
+
+22
+00:01:01,340 --> 00:01:02,540
+page on the website.
+
+23
+00:01:02,540 --> 00:01:05,450
+EA Explorer: open-source enterprise architecture,
+
+24
+00:01:05,450 --> 00:01:06,590
+ready when you are.

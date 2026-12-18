@@ -1,0 +1,17 @@
+TITLE: How do I take data out with the guide | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Taking data out
+
+DESCRIPTION:
+A step-by-step guide to getting data out, for what you need it for.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/take-data-out-with-the-guide.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to take data out with the guide. Why does it matter? Data leaves EA Explorer in several ways: Excel to edit and load back, files for another system, live feeds, packages, the API.
+The guide asks what you need it for and shows the way that fits. In TOGAF terms: Communicating the architecture: views and data for stakeholders and other systems. The goal: the right way to get data out, for what you need it for. Let's do it together.
+First, we open the model, Import and export, Take data out.
+Next, choose: edit in Excel and load back, a file for another system, live in Power BI or Excel, a whole-model package, or the API.
+And finally, we follow the steps.
+And we're done. The right way to get data out, for what you need it for. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

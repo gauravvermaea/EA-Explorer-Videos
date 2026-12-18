@@ -1,0 +1,17 @@
+TITLE: How do I see a project's report | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Where every deliverable stands, in one page to print or share.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-the-project-report.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to see a project's report. Why does it matter? The project report summarises a project for its sponsor and steering committee: phases, deliverables, sign-offs and open items, ready to print.
+In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. The goal: where every deliverable stands, on one page. Let's do it together.
+First, we open the project, Report.
+Next, we read where each phase and deliverable stands.
+And finally, we press Print or save as PDF.
+And we're done. Where every deliverable stands, on one page. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

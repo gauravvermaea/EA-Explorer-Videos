@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:02,900
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,900 --> 00:00:04,890
+needs to see a project's report.
+
+3
+00:00:04,890 --> 00:00:06,080
+Why does it matter?
+
+4
+00:00:06,080 --> 00:00:09,750
+The project report summarises a project for its sponsor and
+
+5
+00:00:09,750 --> 00:00:12,300
+steering committee: phases, deliverables,
+
+6
+00:00:12,300 --> 00:00:14,850
+sign-offs and open items, ready to print.
+
+7
+00:00:15,850 --> 00:00:18,720
+In TOGAF terms: The ADM itself: the phases,
+
+8
+00:00:18,720 --> 00:00:22,800
+steps, deliverables and sign-offs of an architecture project.
+
+9
+00:00:22,800 --> 00:00:26,410
+The goal: where every deliverable stands, on one page.
+
+10
+00:00:26,410 --> 00:00:27,810
+Let's do it together.
+
+11
+00:00:29,210 --> 00:00:31,590
+First, we open the project, Report.
+
+12
+00:00:35,030 --> 00:00:38,200
+Next, we read where each phase and deliverable stands.
+
+13
+00:00:39,600 --> 00:00:42,600
+And finally, we press Print or save as PDF.
+
+14
+00:00:46,740 --> 00:00:47,680
+And we're done.
+
+15
+00:00:47,680 --> 00:00:50,430
+Where every deliverable stands, on one page.
+
+16
+00:00:50,430 --> 00:00:54,050
+Every field on this screen is explained on this task's own
+
+17
+00:00:54,050 --> 00:00:55,300
+page on the website.
+
+18
+00:00:55,300 --> 00:00:58,360
+EA Explorer: open-source enterprise architecture,
+
+19
+00:00:58,360 --> 00:00:59,550
+ready when you are.

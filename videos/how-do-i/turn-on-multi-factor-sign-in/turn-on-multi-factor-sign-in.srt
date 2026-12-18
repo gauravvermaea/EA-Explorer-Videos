@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,070
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,070 --> 00:00:05,550
+needs to turn on multi-factor sign-in.
+
+3
+00:00:05,550 --> 00:00:06,780
+Why does it matter?
+
+4
+00:00:06,780 --> 00:00:10,750
+Multi-factor sign-in asks for a code from an authenticator as
+
+5
+00:00:10,750 --> 00:00:12,120
+well as the password.
+
+6
+00:00:13,120 --> 00:00:15,640
+Turning it on for admins, or everyone,
+
+7
+00:00:15,640 --> 00:00:19,340
+protects the repository against the most common attacks.
+
+8
+00:00:19,340 --> 00:00:21,660
+In TOGAF terms: Outside the method:
+
+9
+00:00:21,660 --> 00:00:24,840
+this protects the repository and who reaches it.
+
+10
+00:00:24,840 --> 00:00:27,880
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:27,880 --> 00:00:31,330
+The goal: a stolen password is not enough to get in.
+
+12
+00:00:31,330 --> 00:00:32,720
+Let's do it together.
+
+13
+00:00:34,120 --> 00:00:37,110
+First, we open System Admin, then Security.
+
+14
+00:00:39,930 --> 00:00:42,220
+Next, under Multi-factor sign-in,
+
+15
+00:00:42,220 --> 00:00:46,320
+choose Admins (the Super Admins and IT Admins) or Everyone.
+
+16
+00:00:46,320 --> 00:00:47,010
+Off is the
+
+17
+00:00:58,030 --> 00:00:59,300
+And finally, we save.
+
+18
+00:00:59,300 --> 00:01:02,490
+It applies at once: the people it covers set up their
+
+19
+00:01:02,490 --> 00:01:04,660
+authenticator at their next sign-in.
+
+20
+00:01:06,260 --> 00:01:06,580
+Done!
+
+21
+00:01:06,580 --> 00:01:09,260
+A stolen password is not enough to get in.
+
+22
+00:01:09,260 --> 00:01:12,970
+Every field on this screen is explained on this task's own
+
+23
+00:01:12,970 --> 00:01:14,250
+page on the website.
+
+24
+00:01:14,250 --> 00:01:15,020
+EA Explorer.
+
+25
+00:01:15,020 --> 00:01:18,660
+Architecture you can trust, and decisions you can defend.

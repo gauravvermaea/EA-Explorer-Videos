@@ -1,0 +1,17 @@
+TITLE: How do I turn on multi-factor sign-in | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Security
+
+DESCRIPTION:
+Ask admins, or everyone, for a one-time code from an authenticator app when they sign in.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/turn-on-multi-factor-sign-in.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to turn on multi-factor sign-in. Why does it matter? Multi-factor sign-in asks for a code from an authenticator as well as the password.
+Turning it on for admins, or everyone, protects the repository against the most common attacks. In TOGAF terms: Outside the method: this protects the repository and who reaches it. Kagiso needs the Super Admin or IT Admin role. The goal: a stolen password is not enough to get in. Let's do it together.
+First, we open System Admin, then Security.
+Next, under Multi-factor sign-in, choose Admins (the Super Admins and IT Admins) or Everyone. Off is the
+And finally, we save. It applies at once: the people it covers set up their authenticator at their next sign-in.
+Done! A stolen password is not enough to get in. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

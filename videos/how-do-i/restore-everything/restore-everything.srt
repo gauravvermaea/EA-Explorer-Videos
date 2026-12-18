@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:02,980
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,980 --> 00:00:05,600
+needs to restore everything from a backup.
+
+3
+00:00:05,600 --> 00:00:06,790
+Why does it matter?
+
+4
+00:00:06,790 --> 00:00:10,600
+Restoring everything is the last resort after serious loss or
+
+5
+00:00:10,600 --> 00:00:13,230
+damage: all work since the backup is lost,
+
+6
+00:00:13,230 --> 00:00:16,040
+and the maintenance page is up while it runs.
+
+7
+00:00:17,040 --> 00:00:19,130
+A backup of now is taken first.
+
+8
+00:00:19,130 --> 00:00:21,480
+In TOGAF terms: Outside the method:
+
+9
+00:00:21,480 --> 00:00:24,780
+this protects the Architecture Repository itself,
+
+10
+00:00:24,780 --> 00:00:27,270
+the record every ADM phase relies on.
+
+11
+00:00:27,270 --> 00:00:29,560
+Kagiso needs the Super Admin role.
+
+12
+00:00:29,560 --> 00:00:33,260
+The goal: the whole installation is back as it was at a
+
+13
+00:00:33,260 --> 00:00:33,730
+backup.
+
+14
+00:00:33,730 --> 00:00:35,150
+Let's do it together.
+
+15
+00:00:36,550 --> 00:00:39,450
+First, we open System Admin, then Restores.
+
+16
+00:00:42,150 --> 00:00:44,600
+Next, we pick the backup; choose Everything.
+
+17
+00:00:48,530 --> 00:00:51,530
+Then, we read the warning about the maintenance page and
+
+18
+00:00:51,530 --> 00:00:52,070
+accept it.
+
+19
+00:00:53,470 --> 00:00:56,060
+And finally, we type RESTORE to confirm.
+
+20
+00:00:56,060 --> 00:00:58,070
+A backup of now is taken first.
+
+21
+00:00:59,670 --> 00:01:00,870
+That's all it takes.
+
+22
+00:01:00,870 --> 00:01:04,040
+The whole installation is back as it was at a backup.
+
+23
+00:01:04,040 --> 00:01:07,500
+Every field on this screen is explained on this task's own
+
+24
+00:01:07,500 --> 00:01:08,700
+page on the website.
+
+25
+00:01:08,700 --> 00:01:12,290
+EA Explorer: your whole architecture practice, in one place.
+
+26
+00:01:12,290 --> 00:01:14,800
+Open source, and built for the whole team.

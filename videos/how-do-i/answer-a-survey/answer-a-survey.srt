@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:02,940
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,940 --> 00:00:04,520
+needs to answer a survey.
+
+3
+00:00:04,520 --> 00:00:05,720
+Why does it matter?
+
+4
+00:00:05,720 --> 00:00:08,050
+Surveys gather what only people know:
+
+5
+00:00:08,050 --> 00:00:11,340
+how mature a practice is, who uses what, what hurts.
+
+6
+00:00:12,340 --> 00:00:15,890
+Your answers feed assessments and models; they never change a
+
+7
+00:00:15,890 --> 00:00:17,060
+model by themselves.
+
+8
+00:00:17,060 --> 00:00:20,440
+In TOGAF terms: The Preliminary phase and the architecture
+
+9
+00:00:20,440 --> 00:00:23,590
+capability: gathering what people know and judging the
+
+10
+00:00:23,590 --> 00:00:25,040
+maturity of the practice.
+
+11
+00:00:25,040 --> 00:00:28,600
+The goal: your knowledge reaches the people who asked for it.
+
+12
+00:00:28,600 --> 00:00:29,820
+Let's do it together.
+
+13
+00:00:31,220 --> 00:00:33,930
+First, we open Home, then Surveys to answer.
+
+14
+00:00:37,860 --> 00:00:40,700
+Next, we open the survey; answer each question.
+
+15
+00:00:42,100 --> 00:00:45,320
+And finally, we press Send; you can save and come back.
+
+16
+00:00:49,390 --> 00:00:50,590
+That's all it takes.
+
+17
+00:00:50,590 --> 00:00:53,660
+Your knowledge reaches the people who asked for it.
+
+18
+00:00:53,660 --> 00:00:57,140
+Every field on this screen is explained on this task's own
+
+19
+00:00:57,140 --> 00:00:58,350
+page on the website.
+
+20
+00:00:58,350 --> 00:01:01,290
+EA Explorer: open-source enterprise architecture,
+
+21
+00:01:01,290 --> 00:01:02,430
+ready when you are.

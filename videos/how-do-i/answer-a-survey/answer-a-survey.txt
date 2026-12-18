@@ -1,0 +1,17 @@
+TITLE: How do I answer a survey | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Surveys and maturity
+
+DESCRIPTION:
+Fill in a survey sent to you.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/answer-a-survey.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to answer a survey. Why does it matter? Surveys gather what only people know: how mature a practice is, who uses what, what hurts.
+Your answers feed assessments and models; they never change a model by themselves. In TOGAF terms: The Preliminary phase and the architecture capability: gathering what people know and judging the maturity of the practice. The goal: your knowledge reaches the people who asked for it. Let's do it together.
+First, we open Home, then Surveys to answer.
+Next, we open the survey; answer each question.
+And finally, we press Send; you can save and come back.
+That's all it takes. Your knowledge reaches the people who asked for it. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

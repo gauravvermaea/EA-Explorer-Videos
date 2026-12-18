@@ -1,0 +1,17 @@
+TITLE: How do I map directory groups to roles | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, People and access
+
+DESCRIPTION:
+Make a Keycloak role or a directory group give an EA Explorer role, so people get their roles from the groups they are already in.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/map-directory-groups-to-roles.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to map directory groups to roles. Why does it matter? When EA Explorer signs in against your directory, mapping its groups to roles means nobody grants access by hand.
+A person who changes team gets the right roles at their next sign-in. In TOGAF terms: The Preliminary phase's architecture capability: who does architecture work and with what authority. Kagiso needs the User Admin or Super Admin role. The goal: access follows your directory's groups. Let's do it together.
+First, we open System Admin, then Users and roles, then Keycloak role mapping.
+Next, we choose the Keycloak role or directory group, and the EA Explorer global role it gives (for example the group
+And finally, we press Add. The mapping applies at each person's next sign-in.
+And that's it. Access follows your directory's groups. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

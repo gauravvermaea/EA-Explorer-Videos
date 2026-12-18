@@ -1,0 +1,107 @@
+1
+00:00:00,600 --> 00:00:03,070
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,070 --> 00:00:05,600
+needs to map directory groups to roles.
+
+3
+00:00:05,600 --> 00:00:06,840
+Why does it matter?
+
+4
+00:00:06,840 --> 00:00:10,020
+When EA Explorer signs in against your directory,
+
+5
+00:00:10,020 --> 00:00:13,720
+mapping its groups to roles means nobody grants access by
+
+6
+00:00:13,720 --> 00:00:14,050
+hand.
+
+7
+00:00:15,050 --> 00:00:18,880
+A person who changes team gets the right roles at their next
+
+8
+00:00:18,880 --> 00:00:19,390
+sign-in.
+
+9
+00:00:19,390 --> 00:00:22,710
+In TOGAF terms: The Preliminary phase's architecture
+
+10
+00:00:22,710 --> 00:00:26,020
+capability: who does architecture work and with what
+
+11
+00:00:26,020 --> 00:00:26,660
+authority.
+
+12
+00:00:26,660 --> 00:00:29,720
+Kagiso needs the User Admin or Super Admin role.
+
+13
+00:00:29,720 --> 00:00:32,850
+The goal: access follows your directory's groups.
+
+14
+00:00:32,850 --> 00:00:34,190
+Let's do it together.
+
+15
+00:00:35,590 --> 00:00:38,760
+First, we open System Admin, then Users and roles,
+
+16
+00:00:38,760 --> 00:00:40,470
+then Keycloak role mapping.
+
+17
+00:00:42,940 --> 00:00:46,080
+Next, we choose the Keycloak role or directory group,
+
+18
+00:00:46,080 --> 00:00:49,460
+and the EA Explorer global role it gives (for example the
+
+19
+00:00:49,460 --> 00:00:49,760
+group
+
+20
+00:00:51,160 --> 00:00:52,700
+And finally, we press Add.
+
+21
+00:00:52,700 --> 00:00:55,670
+The mapping applies at each person's next sign-in.
+
+22
+00:00:57,270 --> 00:00:58,150
+And that's it.
+
+23
+00:00:58,150 --> 00:01:00,590
+Access follows your directory's groups.
+
+24
+00:01:00,590 --> 00:01:04,220
+Every field on this screen is explained on this task's own
+
+25
+00:01:04,220 --> 00:01:05,470
+page on the website.
+
+26
+00:01:05,470 --> 00:01:09,100
+EA Explorer: less copying between spreadsheets and slides,
+
+27
+00:01:09,100 --> 00:01:10,790
+and more real architecture.

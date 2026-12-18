@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:02,830
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,830 --> 00:00:05,300
+needs to resolve a clash when committing.
+
+3
+00:00:05,300 --> 00:00:06,440
+Why does it matter?
+
+4
+00:00:06,440 --> 00:00:09,990
+A clash happens when someone committed a change to the same
+
+5
+00:00:09,990 --> 00:00:11,440
+thing after you started.
+
+6
+00:00:12,440 --> 00:00:15,840
+Choosing yours or theirs for each keeps both people's work
+
+7
+00:00:15,840 --> 00:00:18,000
+from silently overwriting each other.
+
+8
+00:00:18,000 --> 00:00:19,990
+In TOGAF terms: Phases B, C and D:
+
+9
+00:00:19,990 --> 00:00:23,150
+recording the building blocks and relationships of the
+
+10
+00:00:23,150 --> 00:00:25,150
+baseline and target architectures.
+
+11
+00:00:25,150 --> 00:00:28,310
+Ravi needs a role on the model that may change content
+
+12
+00:00:28,310 --> 00:00:29,600
+(Architect or higher).
+
+13
+00:00:29,600 --> 00:00:33,230
+The goal: your change and someone else's no longer contradict.
+
+14
+00:00:33,230 --> 00:00:34,460
+Let's do it together.
+
+15
+00:00:35,860 --> 00:00:38,280
+First, we press Commit shows the clashes.
+
+16
+00:00:41,560 --> 00:00:43,910
+Next, for each, choose yours or theirs.
+
+17
+00:00:45,310 --> 00:00:48,000
+And finally, we press Commit with these choices.
+
+18
+00:00:52,080 --> 00:00:53,000
+And we're done.
+
+19
+00:00:53,000 --> 00:00:56,210
+Your change and someone else's no longer contradict.
+
+20
+00:00:56,210 --> 00:00:59,790
+Every field on this screen is explained on this task's own
+
+21
+00:00:59,790 --> 00:01:01,020
+page on the website.
+
+22
+00:01:01,020 --> 00:01:04,040
+EA Explorer: open-source enterprise architecture,
+
+23
+00:01:04,040 --> 00:01:05,210
+ready when you are.

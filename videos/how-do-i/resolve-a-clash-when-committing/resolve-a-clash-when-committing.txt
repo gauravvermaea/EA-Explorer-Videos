@@ -1,0 +1,17 @@
+TITLE: How do I resolve a clash when committing | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Someone committed the same thing after you started: choose whose wins.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/resolve-a-clash-when-committing.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to resolve a clash when committing. Why does it matter? A clash happens when someone committed a change to the same thing after you started.
+Choosing yours or theirs for each keeps both people's work from silently overwriting each other. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: your change and someone else's no longer contradict. Let's do it together.
+First, we press Commit shows the clashes.
+Next, for each, choose yours or theirs.
+And finally, we press Commit with these choices.
+And we're done. Your change and someone else's no longer contradict. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

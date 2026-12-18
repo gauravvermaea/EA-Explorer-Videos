@@ -1,0 +1,107 @@
+1
+00:00:00,600 --> 00:00:02,970
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,970 --> 00:00:04,720
+needs to schedule a command.
+
+3
+00:00:04,720 --> 00:00:05,900
+Why does it matter?
+
+4
+00:00:05,900 --> 00:00:09,330
+Backups, checks and exports are best run on a schedule.
+
+5
+00:00:10,330 --> 00:00:13,380
+The command centre runs an eax command nightly,
+
+6
+00:00:13,380 --> 00:00:16,360
+weekly or once, and keeps every run's history.
+
+7
+00:00:16,360 --> 00:00:18,630
+In TOGAF terms: Outside the method:
+
+8
+00:00:18,630 --> 00:00:22,400
+this keeps the tool that holds the Architecture Repository
+
+9
+00:00:22,400 --> 00:00:22,920
+running.
+
+10
+00:00:22,920 --> 00:00:25,900
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:25,900 --> 00:00:29,150
+The goal: a command runs by itself when it should.
+
+12
+00:00:29,150 --> 00:00:30,510
+Let's do it together.
+
+13
+00:00:31,910 --> 00:00:34,620
+First, we open System Admin, then Tools,
+
+14
+00:00:34,620 --> 00:00:36,720
+then Command centre, Schedules.
+
+15
+00:00:41,670 --> 00:00:44,920
+Next, we press New schedule: choose the command and its
+
+16
+00:00:44,920 --> 00:00:47,990
+options, then when it runs: every night, every week,
+
+17
+00:00:47,990 --> 00:00:49,000
+every hour, once,
+
+18
+00:00:50,400 --> 00:00:53,860
+Then, a command that deletes everything needs a Super Admin
+
+19
+00:00:53,860 --> 00:00:57,440
+and the installation's name, once, when the schedule is made.
+
+20
+00:00:58,840 --> 00:01:00,480
+And finally, we press Save.
+
+21
+00:01:00,480 --> 00:01:02,180
+Every run is in the History.
+
+22
+00:01:06,280 --> 00:01:07,210
+And we're done.
+
+23
+00:01:07,210 --> 00:01:09,680
+A command runs by itself when it should.
+
+24
+00:01:09,680 --> 00:01:13,270
+Every field on this screen is explained on this task's own
+
+25
+00:01:13,270 --> 00:01:14,510
+page on the website.
+
+26
+00:01:14,510 --> 00:01:15,250
+EA Explorer.
+
+27
+00:01:15,250 --> 00:01:18,780
+Architecture you can trust, and decisions you can defend.

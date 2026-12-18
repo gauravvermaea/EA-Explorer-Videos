@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:02,950
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,950 --> 00:00:05,550
+needs to set a relationship's attributes.
+
+3
+00:00:05,550 --> 00:00:06,760
+Why does it matter?
+
+4
+00:00:06,760 --> 00:00:10,250
+Some facts belong to a relationship, not to either end:
+
+5
+00:00:10,250 --> 00:00:13,740
+the protocol of an interface, the share of a process an
+
+6
+00:00:13,740 --> 00:00:15,070
+application supports.
+
+7
+00:00:16,070 --> 00:00:18,200
+Relationship attributes hold them.
+
+8
+00:00:18,200 --> 00:00:20,330
+In TOGAF terms: Phases B, C and D:
+
+9
+00:00:20,330 --> 00:00:23,720
+recording the building blocks and relationships of the
+
+10
+00:00:23,720 --> 00:00:25,850
+baseline and target architectures.
+
+11
+00:00:25,850 --> 00:00:29,230
+Ravi needs a role on the model that may change content
+
+12
+00:00:29,230 --> 00:00:30,610
+(Architect or higher).
+
+13
+00:00:30,610 --> 00:00:33,690
+The goal: a relationship carries its own details.
+
+14
+00:00:33,690 --> 00:00:35,000
+Let's do it together.
+
+15
+00:00:36,400 --> 00:00:39,650
+First, we open the relationship (from either entity).
+
+16
+00:00:41,050 --> 00:00:43,730
+Next, we press Relationship attributes:
+
+17
+00:00:43,730 --> 00:00:45,930
+type or pick each value as key :
+
+18
+00:00:45,930 --> 00:00:48,130
+value; a * marks a required one.
+
+19
+00:00:51,770 --> 00:00:53,380
+And finally, we press Save.
+
+20
+00:00:53,380 --> 00:00:55,300
+Leave a value empty to clear it.
+
+21
+00:00:59,380 --> 00:01:00,270
+And that's it.
+
+22
+00:01:00,270 --> 00:01:02,760
+A relationship carries its own details.
+
+23
+00:01:02,760 --> 00:01:06,460
+Every field on this screen is explained on this task's own
+
+24
+00:01:06,460 --> 00:01:07,740
+page on the website.
+
+25
+00:01:07,740 --> 00:01:08,500
+EA Explorer.
+
+26
+00:01:08,500 --> 00:01:12,140
+Architecture you can trust, and decisions you can defend.

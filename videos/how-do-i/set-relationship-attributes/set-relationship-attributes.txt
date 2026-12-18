@@ -1,0 +1,17 @@
+TITLE: How do I set a relationship's attributes | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Values on the relationship itself, such as a protocol or a port.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/set-relationship-attributes.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to set a relationship's attributes. Why does it matter? Some facts belong to a relationship, not to either end: the protocol of an interface, the share of a process an application supports.
+Relationship attributes hold them. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: a relationship carries its own details. Let's do it together.
+First, we open the relationship (from either entity).
+Next, we press Relationship attributes: type or pick each value as key : value; a * marks a required one.
+And finally, we press Save. Leave a value empty to clear it.
+And that's it. A relationship carries its own details. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

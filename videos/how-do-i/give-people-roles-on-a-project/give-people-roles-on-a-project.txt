@@ -1,0 +1,17 @@
+TITLE: How do I give people roles on a project | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, People and access
+
+DESCRIPTION:
+Lead Architect, Architect, Stakeholder and the others, person by person.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/give-people-roles-on-a-project.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to give people roles on a project. Why does it matter? Project roles decide who runs the set-up, who works on content, who are stakeholders, and who signs off.
+Getting them right early means approvals reach the right people. In TOGAF terms: The Preliminary phase's architecture capability: who does architecture work and with what authority. Thabo needs the Project Admin role on the project. The goal: the project's people can do their part. Let's do it together.
+First, we open the project, Edit, the step People and sign-off.
+Next, we press Give a person access: find them; pick the role.
+And finally, to remove: Take a person's access away.
+That's all it takes. The project's people can do their part. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

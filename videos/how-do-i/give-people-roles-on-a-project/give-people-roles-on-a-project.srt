@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,410
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,410 --> 00:00:05,910
+needs to give people roles on a project.
+
+3
+00:00:05,910 --> 00:00:07,100
+Why does it matter?
+
+4
+00:00:07,100 --> 00:00:09,670
+Project roles decide who runs the set-up,
+
+5
+00:00:09,670 --> 00:00:13,540
+who works on content, who are stakeholders, and who signs off.
+
+6
+00:00:14,540 --> 00:00:17,920
+Getting them right early means approvals reach the right
+
+7
+00:00:17,920 --> 00:00:18,340
+people.
+
+8
+00:00:18,340 --> 00:00:21,480
+In TOGAF terms: The Preliminary phase's architecture
+
+9
+00:00:21,480 --> 00:00:24,620
+capability: who does architecture work and with what
+
+10
+00:00:24,620 --> 00:00:25,230
+authority.
+
+11
+00:00:25,230 --> 00:00:28,240
+Thabo needs the Project Admin role on the project.
+
+12
+00:00:28,240 --> 00:00:31,200
+The goal: the project's people can do their part.
+
+13
+00:00:31,200 --> 00:00:32,470
+Let's do it together.
+
+14
+00:00:33,870 --> 00:00:35,840
+First, we open the project, Edit,
+
+15
+00:00:35,840 --> 00:00:37,580
+the step People and sign-off.
+
+16
+00:00:42,060 --> 00:00:45,770
+Next, we press Give a person access: find them; pick the role.
+
+17
+00:00:49,630 --> 00:00:53,070
+And finally, to remove: Take a person's access away.
+
+18
+00:00:57,150 --> 00:00:58,360
+That's all it takes.
+
+19
+00:00:58,360 --> 00:01:00,710
+The project's people can do their part.
+
+20
+00:01:00,710 --> 00:01:04,210
+Every field on this screen is explained on this task's own
+
+21
+00:01:04,210 --> 00:01:05,420
+page on the website.
+
+22
+00:01:05,420 --> 00:01:09,040
+EA Explorer: your whole architecture practice, in one place.
+
+23
+00:01:09,040 --> 00:01:11,570
+Open source, and built for the whole team.

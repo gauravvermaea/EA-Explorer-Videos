@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,020
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,020 --> 00:00:05,500
+needs to rotate every password and key.
+
+3
+00:00:05,500 --> 00:00:06,710
+Why does it matter?
+
+4
+00:00:06,710 --> 00:00:10,470
+Rotating every secret limits the damage of any that leaked,
+
+5
+00:00:10,470 --> 00:00:13,850
+and is often required by policy or after staff leave.
+
+6
+00:00:14,850 --> 00:00:18,490
+It runs behind the maintenance page, so it warns first.
+
+7
+00:00:18,490 --> 00:00:20,800
+In TOGAF terms: Outside the method:
+
+8
+00:00:20,800 --> 00:00:23,970
+this protects the repository and who reaches it.
+
+9
+00:00:23,970 --> 00:00:26,220
+Kagiso needs the Super Admin role.
+
+10
+00:00:26,220 --> 00:00:28,860
+The goal: every password and key is new.
+
+11
+00:00:28,860 --> 00:00:30,250
+Let's do it together.
+
+12
+00:00:31,650 --> 00:00:35,340
+First, we open System Admin, then Secrets, Rotate all.
+
+13
+00:00:42,740 --> 00:00:45,950
+Next, we read the maintenance page warning and accept it.
+
+14
+00:00:47,350 --> 00:00:49,540
+And finally, we restart when asked.
+
+15
+00:00:49,540 --> 00:00:52,730
+On Windows: eax secrets rotate --all --restart from
+
+16
+00:00:52,730 --> 00:00:53,420
+PowerShell.
+
+17
+00:00:55,020 --> 00:00:56,250
+That's all it takes.
+
+18
+00:00:56,250 --> 00:00:58,100
+Every password and key is new.
+
+19
+00:00:58,100 --> 00:01:01,670
+Every field on this screen is explained on this task's own
+
+20
+00:01:01,670 --> 00:01:02,900
+page on the website.
+
+21
+00:01:02,900 --> 00:01:06,600
+EA Explorer: your whole architecture practice, in one place.
+
+22
+00:01:06,600 --> 00:01:09,190
+Open source, and built for the whole team.

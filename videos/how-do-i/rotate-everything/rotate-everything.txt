@@ -1,0 +1,17 @@
+TITLE: How do I rotate every password and key | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Security
+
+DESCRIPTION:
+Every one changed together, behind the maintenance page.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/rotate-everything.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to rotate every password and key. Why does it matter? Rotating every secret limits the damage of any that leaked, and is often required by policy or after staff leave.
+It runs behind the maintenance page, so it warns first. In TOGAF terms: Outside the method: this protects the repository and who reaches it. Kagiso needs the Super Admin role. The goal: every password and key is new. Let's do it together.
+First, we open System Admin, then Secrets, Rotate all.
+Next, we read the maintenance page warning and accept it.
+And finally, we restart when asked. On Windows: eax secrets rotate --all --restart from PowerShell.
+That's all it takes. Every password and key is new. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

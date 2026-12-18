@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,370
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,370 --> 00:00:05,410
+needs to read a survey's results.
+
+3
+00:00:05,410 --> 00:00:06,580
+Why does it matter?
+
+4
+00:00:06,580 --> 00:00:09,720
+Results turn answers into something you can act on:
+
+5
+00:00:09,720 --> 00:00:12,370
+each question's answers, counts and charts,
+
+6
+00:00:12,370 --> 00:00:14,590
+the people who have not yet replied,
+
+7
+00:00:14,590 --> 00:00:17,430
+and a download to Excel for your own analysis.
+
+8
+00:00:18,430 --> 00:00:22,010
+They feed maturity assessments, stakeholder work and models,
+
+9
+00:00:22,010 --> 00:00:24,340
+but never change a model by themselves.
+
+10
+00:00:24,340 --> 00:00:27,800
+In TOGAF terms: The Preliminary phase and the architecture
+
+11
+00:00:27,800 --> 00:00:31,020
+capability: gathering what people know and judging the
+
+12
+00:00:31,020 --> 00:00:32,510
+maturity of the practice.
+
+13
+00:00:32,510 --> 00:00:34,840
+The goal: you see what people answered.
+
+14
+00:00:34,840 --> 00:00:36,090
+Let's do it together.
+
+15
+00:00:37,490 --> 00:00:39,710
+First, we open the survey; Results.
+
+16
+00:00:43,370 --> 00:00:46,270
+Next, we read each question's answers and charts.
+
+17
+00:00:47,670 --> 00:00:50,040
+And finally, we download them to Excel.
+
+18
+00:00:51,640 --> 00:00:51,960
+Done!
+
+19
+00:00:51,960 --> 00:00:53,810
+You see what people answered.
+
+20
+00:00:53,810 --> 00:00:57,520
+Every field on this screen is explained on this task's own
+
+21
+00:00:57,520 --> 00:00:58,800
+page on the website.
+
+22
+00:00:58,800 --> 00:01:02,500
+EA Explorer: less copying between spreadsheets and slides,
+
+23
+00:01:02,500 --> 00:01:04,230
+and more real architecture.

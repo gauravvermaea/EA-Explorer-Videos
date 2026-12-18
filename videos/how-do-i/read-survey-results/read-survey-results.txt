@@ -1,0 +1,17 @@
+TITLE: How do I read a survey's results | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Surveys and maturity
+
+DESCRIPTION:
+The answers, counts and charts.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/read-survey-results.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to read a survey's results. Why does it matter? Results turn answers into something you can act on: each question's answers, counts and charts, the people who have not yet replied, and a download to Excel for your own analysis.
+They feed maturity assessments, stakeholder work and models, but never change a model by themselves. In TOGAF terms: The Preliminary phase and the architecture capability: gathering what people know and judging the maturity of the practice. The goal: you see what people answered. Let's do it together.
+First, we open the survey; Results.
+Next, we read each question's answers and charts.
+And finally, we download them to Excel.
+Done! You see what people answered. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

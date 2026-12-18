@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:04,150
+Fatima, an industry specialist, needs to withdraw a library
+
+2
+00:00:04,150 --> 00:00:04,520
+model.
+
+3
+00:00:04,520 --> 00:00:05,660
+Why does it matter?
+
+4
+00:00:05,660 --> 00:00:08,310
+When a reference model is outdated or wrong,
+
+5
+00:00:08,310 --> 00:00:11,260
+withdrawing it stops new models starting from it.
+
+6
+00:00:12,260 --> 00:00:14,900
+Models already made from it keep working.
+
+7
+00:00:14,900 --> 00:00:17,550
+In TOGAF terms: The Enterprise Continuum:
+
+8
+00:00:17,550 --> 00:00:21,030
+moving from generic and industry architectures to your
+
+9
+00:00:21,030 --> 00:00:24,380
+organisation's own, and back as reusable references.
+
+10
+00:00:24,380 --> 00:00:26,700
+Fatima needs the Library Admin role.
+
+11
+00:00:26,700 --> 00:00:30,700
+The goal: a library model is no longer offered for new models.
+
+12
+00:00:30,700 --> 00:00:32,060
+Let's do it together.
+
+13
+00:00:33,460 --> 00:00:36,180
+First, we open Model Admin, then Wizards,
+
+14
+00:00:36,180 --> 00:00:38,500
+Withdraw or restore in the library.
+
+15
+00:00:44,460 --> 00:00:46,840
+Next, we pick the model; give the reason.
+
+16
+00:00:48,240 --> 00:00:49,750
+And finally, we confirm.
+
+17
+00:00:49,750 --> 00:00:51,820
+Models made from it keep working.
+
+18
+00:00:53,420 --> 00:00:54,650
+That's all it takes.
+
+19
+00:00:54,650 --> 00:00:57,860
+A library model is no longer offered for new models.
+
+20
+00:00:57,860 --> 00:01:01,430
+Every field on this screen is explained on this task's own
+
+21
+00:01:01,430 --> 00:01:02,660
+page on the website.
+
+22
+00:01:02,660 --> 00:01:06,360
+EA Explorer: your whole architecture practice, in one place.
+
+23
+00:01:06,360 --> 00:01:08,940
+Open source, and built for the whole team.

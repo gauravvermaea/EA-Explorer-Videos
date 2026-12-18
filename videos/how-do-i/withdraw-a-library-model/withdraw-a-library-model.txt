@@ -1,0 +1,17 @@
+TITLE: How do I withdraw a library model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Industry models
+
+DESCRIPTION:
+Stop new models starting from it; it can be restored.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/withdraw-a-library-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Fatima, an industry specialist, needs to withdraw a library model. Why does it matter? When a reference model is outdated or wrong, withdrawing it stops new models starting from it.
+Models already made from it keep working. In TOGAF terms: The Enterprise Continuum: moving from generic and industry architectures to your organisation's own, and back as reusable references. Fatima needs the Library Admin role. The goal: a library model is no longer offered for new models. Let's do it together.
+First, we open Model Admin, then Wizards, Withdraw or restore in the library.
+Next, we pick the model; give the reason.
+And finally, we confirm. Models made from it keep working.
+That's all it takes. A library model is no longer offered for new models. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

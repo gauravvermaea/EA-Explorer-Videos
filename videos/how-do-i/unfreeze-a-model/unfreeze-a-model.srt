@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,990
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,990 --> 00:00:04,620
+needs to unfreeze a model.
+
+3
+00:00:04,620 --> 00:00:05,820
+Why does it matter?
+
+4
+00:00:05,820 --> 00:00:07,950
+Freezing is meant to be permanent,
+
+5
+00:00:07,950 --> 00:00:11,090
+so only a Super Admin can unfreeze, with a reason.
+
+6
+00:00:12,090 --> 00:00:15,440
+It is for the rare case where a frozen model must be
+
+7
+00:00:15,440 --> 00:00:16,080
+corrected.
+
+8
+00:00:16,080 --> 00:00:20,080
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+9
+00:00:20,080 --> 00:00:22,980
+Repository: the models at strategic, segment,
+
+10
+00:00:22,980 --> 00:00:25,100
+capability and transition levels.
+
+11
+00:00:25,100 --> 00:00:27,290
+Kagiso needs the Super Admin role.
+
+12
+00:00:27,290 --> 00:00:30,000
+The goal: a frozen model can change again.
+
+13
+00:00:30,000 --> 00:00:31,350
+Let's do it together.
+
+14
+00:00:32,750 --> 00:00:35,420
+First, we open Model Admin, then Wizards,
+
+15
+00:00:35,420 --> 00:00:37,960
+Freeze or unfreeze, and pick the model.
+
+16
+00:00:43,930 --> 00:00:46,730
+And finally, we press Unfreeze; give a reason.
+
+17
+00:00:50,830 --> 00:00:52,070
+That's all it takes.
+
+18
+00:00:52,070 --> 00:00:54,050
+A frozen model can change again.
+
+19
+00:00:54,050 --> 00:00:57,640
+Every field on this screen is explained on this task's own
+
+20
+00:00:57,640 --> 00:00:58,880
+page on the website.
+
+21
+00:00:58,880 --> 00:01:02,600
+EA Explorer: your whole architecture practice, in one place.
+
+22
+00:01:02,600 --> 00:01:05,200
+Open source, and built for the whole team.

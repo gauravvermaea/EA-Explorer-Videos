@@ -1,0 +1,17 @@
+TITLE: How do I read the documentation inside EA Explorer | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Getting around
+
+DESCRIPTION:
+Every document, the command line help and the release notes, in the app.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/read-the-documentation.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to read the documentation inside EA Explorer. Why does it matter? The documentation is inside EA Explorer: getting started, what it does, the command line, the release notes.
+You do not need to leave the app to find out how something works. In TOGAF terms: General use of the tool, across every part of the Architecture Repository. The goal: every document about EA Explorer, inside it. Let's do it together.
+First, we open ?, then Documentation: every document.
+Next, we pick a group or search.
+And finally, we open a document; print it if you need.
+And that's it. Every document about EA Explorer, inside it. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

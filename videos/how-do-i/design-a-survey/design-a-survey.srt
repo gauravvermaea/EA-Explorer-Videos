@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,470
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,470 --> 00:00:05,070
+needs to design a survey.
+
+3
+00:00:05,070 --> 00:00:06,280
+Why does it matter?
+
+4
+00:00:06,280 --> 00:00:08,650
+Surveys gather what only people know.
+
+5
+00:00:09,650 --> 00:00:13,320
+A good design keeps it short, groups questions into sections,
+
+6
+00:00:13,320 --> 00:00:16,920
+and uses conditions so people only see what applies to them.
+
+7
+00:00:16,920 --> 00:00:20,410
+In TOGAF terms: The Preliminary phase and the architecture
+
+8
+00:00:20,410 --> 00:00:23,660
+capability: gathering what people know and judging the
+
+9
+00:00:23,660 --> 00:00:25,160
+maturity of the practice.
+
+10
+00:00:25,160 --> 00:00:27,260
+Thabo needs the Project Admin role.
+
+11
+00:00:27,260 --> 00:00:30,930
+The goal: a survey asks the right people the right questions.
+
+12
+00:00:30,930 --> 00:00:32,190
+Let's do it together.
+
+13
+00:00:33,590 --> 00:00:37,350
+First, we open Project Admin, then Surveys and maturity,
+
+14
+00:00:37,350 --> 00:00:38,550
+then Surveys, New.
+
+15
+00:00:40,560 --> 00:00:42,830
+Next, we add sections and questions.
+
+16
+00:00:44,230 --> 00:00:47,290
+And finally, we pick who answers and by when; Send.
+
+17
+00:00:51,390 --> 00:00:52,310
+And we're done.
+
+18
+00:00:52,310 --> 00:00:55,450
+A survey asks the right people the right questions.
+
+19
+00:00:55,450 --> 00:00:59,020
+Every field on this screen is explained on this task's own
+
+20
+00:00:59,020 --> 00:01:00,250
+page on the website.
+
+21
+00:01:00,250 --> 00:01:00,990
+EA Explorer.
+
+22
+00:01:00,990 --> 00:01:04,490
+Architecture you can trust, and decisions you can defend.

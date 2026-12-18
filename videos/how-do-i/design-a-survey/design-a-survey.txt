@@ -1,0 +1,17 @@
+TITLE: How do I design a survey | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Surveys and maturity
+
+DESCRIPTION:
+Sections and questions, who answers and by when.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/design-a-survey.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to design a survey. Why does it matter? Surveys gather what only people know.
+A good design keeps it short, groups questions into sections, and uses conditions so people only see what applies to them. In TOGAF terms: The Preliminary phase and the architecture capability: gathering what people know and judging the maturity of the practice. Thabo needs the Project Admin role. The goal: a survey asks the right people the right questions. Let's do it together.
+First, we open Project Admin, then Surveys and maturity, then Surveys, New.
+Next, we add sections and questions.
+And finally, we pick who answers and by when; Send.
+And we're done. A survey asks the right people the right questions. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

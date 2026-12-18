@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,830
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,830 --> 00:00:04,820
+needs to see an entity's network.
+
+3
+00:00:04,820 --> 00:00:05,970
+Why does it matter?
+
+4
+00:00:05,970 --> 00:00:09,470
+The network shows an entity with everything related to it,
+
+5
+00:00:09,470 --> 00:00:10,860
+one to three steps out.
+
+6
+00:00:11,860 --> 00:00:15,830
+It is the quickest way to understand an unfamiliar part of the
+
+7
+00:00:15,830 --> 00:00:16,220
+model.
+
+8
+00:00:16,220 --> 00:00:19,420
+In TOGAF terms: Architecture views and viewpoints:
+
+9
+00:00:19,420 --> 00:00:22,370
+artifacts that address stakeholders' concerns,
+
+10
+00:00:22,370 --> 00:00:23,460
+in any ADM phase.
+
+11
+00:00:23,460 --> 00:00:26,410
+The goal: you see everything around an entity.
+
+12
+00:00:26,410 --> 00:00:27,750
+Let's do it together.
+
+13
+00:00:29,150 --> 00:00:31,130
+First, we open the model, Content,
+
+14
+00:00:31,130 --> 00:00:33,750
+then Graph (or right-click an entity, Graph).
+
+15
+00:00:40,990 --> 00:00:43,680
+Next, we choose the entity and how many steps.
+
+16
+00:00:45,080 --> 00:00:47,990
+And finally, we click any box to open the entity.
+
+17
+00:00:49,590 --> 00:00:50,820
+That's all it takes.
+
+18
+00:00:50,820 --> 00:00:53,040
+You see everything around an entity.
+
+19
+00:00:53,040 --> 00:00:56,610
+Every field on this screen is explained on this task's own
+
+20
+00:00:56,610 --> 00:00:57,840
+page on the website.
+
+21
+00:00:57,840 --> 00:01:01,410
+EA Explorer: less copying between spreadsheets and slides,
+
+22
+00:01:01,410 --> 00:01:03,070
+and more real architecture.

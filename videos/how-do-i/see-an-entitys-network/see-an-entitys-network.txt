@@ -1,0 +1,17 @@
+TITLE: How do I see an entity's network | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+Everything around an entity, one to three steps out.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-an-entitys-network.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to see an entity's network. Why does it matter? The network shows an entity with everything related to it, one to three steps out.
+It is the quickest way to understand an unfamiliar part of the model. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. The goal: you see everything around an entity. Let's do it together.
+First, we open the model, Content, then Graph (or right-click an entity, Graph).
+Next, we choose the entity and how many steps.
+And finally, we click any box to open the entity.
+That's all it takes. You see everything around an entity. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

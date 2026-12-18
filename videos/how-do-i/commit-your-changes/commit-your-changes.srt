@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:02,960
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,960 --> 00:00:04,810
+needs to commit your changes.
+
+3
+00:00:04,810 --> 00:00:06,020
+Why does it matter?
+
+4
+00:00:06,020 --> 00:00:07,870
+Changes start as yours alone.
+
+5
+00:00:08,870 --> 00:00:12,000
+Committing them, with a message saying what and why,
+
+6
+00:00:12,000 --> 00:00:15,610
+makes them part of the shared model and part of its history.
+
+7
+00:00:15,610 --> 00:00:19,040
+Review before commit is what lets an organisation trust a
+
+8
+00:00:19,040 --> 00:00:20,540
+model many people change.
+
+9
+00:00:20,540 --> 00:00:22,590
+In TOGAF terms: Phases B, C and D:
+
+10
+00:00:22,590 --> 00:00:25,840
+recording the building blocks and relationships of the
+
+11
+00:00:25,840 --> 00:00:27,890
+baseline and target architectures.
+
+12
+00:00:27,890 --> 00:00:31,200
+Ravi needs the Committer role, or a model that lets its
+
+13
+00:00:31,200 --> 00:00:32,880
+Architects commit their own.
+
+14
+00:00:32,880 --> 00:00:36,550
+The goal: your changes become part of the model for everyone.
+
+15
+00:00:36,550 --> 00:00:37,810
+Let's do it together.
+
+16
+00:00:39,210 --> 00:00:42,300
+First, we open the model, Content, then Changes.
+
+17
+00:00:44,970 --> 00:00:46,740
+Next, we check your changes.
+
+18
+00:00:48,140 --> 00:00:51,250
+And finally, we press Commit with a message saying what and
+
+19
+00:00:51,250 --> 00:00:51,460
+why.
+
+20
+00:00:53,820 --> 00:00:54,670
+And that's it.
+
+21
+00:00:54,670 --> 00:00:57,750
+Your changes become part of the model for everyone.
+
+22
+00:00:57,750 --> 00:01:01,250
+Every field on this screen is explained on this task's own
+
+23
+00:01:01,250 --> 00:01:02,460
+page on the website.
+
+24
+00:01:02,460 --> 00:01:05,970
+That's EA Explorer: from the first question to the board's
+
+25
+00:01:05,970 --> 00:01:07,600
+decision, all in one place.

@@ -1,0 +1,17 @@
+TITLE: How do I commit your changes | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Make your uncommitted changes part of the model, for everyone.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/commit-your-changes.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to commit your changes. Why does it matter? Changes start as yours alone.
+Committing them, with a message saying what and why, makes them part of the shared model and part of its history. Review before commit is what lets an organisation trust a model many people change. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs the Committer role, or a model that lets its Architects commit their own. The goal: your changes become part of the model for everyone. Let's do it together.
+First, we open the model, Content, then Changes.
+Next, we check your changes.
+And finally, we press Commit with a message saying what and why.
+And that's it. Your changes become part of the model for everyone. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

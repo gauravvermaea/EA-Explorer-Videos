@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:02,980
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,980 --> 00:00:04,490
+needs to make a DR pack.
+
+3
+00:00:04,490 --> 00:00:05,680
+Why does it matter?
+
+4
+00:00:05,680 --> 00:00:09,560
+If the machine is lost, a DR pack lets you rebuild on another:
+
+5
+00:00:09,560 --> 00:00:13,450
+the newest backup, the settings and checksums to prove nothing
+
+6
+00:00:13,450 --> 00:00:14,140
+is damaged.
+
+7
+00:00:15,140 --> 00:00:17,800
+Keeping it off the machine is the point.
+
+8
+00:00:17,800 --> 00:00:20,120
+In TOGAF terms: Outside the method:
+
+9
+00:00:20,120 --> 00:00:23,380
+this protects the Architecture Repository itself,
+
+10
+00:00:23,380 --> 00:00:25,830
+the record every ADM phase relies on.
+
+11
+00:00:25,830 --> 00:00:28,750
+Kagiso needs to run commands on the machine.
+
+12
+00:00:28,750 --> 00:00:32,740
+The goal: everything needed to rebuild EA Explorer elsewhere
+
+13
+00:00:32,740 --> 00:00:33,870
+is in one folder.
+
+14
+00:00:33,870 --> 00:00:35,260
+Let's do it together.
+
+15
+00:00:36,660 --> 00:00:40,520
+First, on the machine: eax dr-pack <folder> (a folder off this
+
+16
+00:00:40,520 --> 00:00:41,080
+machine).
+
+17
+00:00:42,480 --> 00:00:45,800
+Next, it writes the backup, the settings and their checksums.
+
+18
+00:00:47,200 --> 00:00:50,310
+And finally, we keep the folder safe; it rebuilds the
+
+19
+00:00:50,310 --> 00:00:51,070
+installation.
+
+20
+00:00:52,670 --> 00:00:53,530
+And that's it.
+
+21
+00:00:53,530 --> 00:00:57,210
+Everything needed to rebuild EA Explorer elsewhere is in one
+
+22
+00:00:57,210 --> 00:00:57,640
+folder.
+
+23
+00:00:57,640 --> 00:01:01,190
+Every field on this screen is explained on this task's own
+
+24
+00:01:01,190 --> 00:01:02,420
+page on the website.
+
+25
+00:01:02,420 --> 00:01:05,980
+That's EA Explorer: from the first question to the board's
+
+26
+00:01:05,980 --> 00:01:07,630
+decision, all in one place.

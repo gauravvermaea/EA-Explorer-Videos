@@ -1,0 +1,17 @@
+TITLE: How do I make a DR pack | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Backups and recovery
+
+DESCRIPTION:
+Everything needed to rebuild EA Explorer on another machine, in one folder.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/make-a-dr-pack.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to make a DR pack. Why does it matter? If the machine is lost, a DR pack lets you rebuild on another: the newest backup, the settings and checksums to prove nothing is damaged.
+Keeping it off the machine is the point. In TOGAF terms: Outside the method: this protects the Architecture Repository itself, the record every ADM phase relies on. Kagiso needs to run commands on the machine. The goal: everything needed to rebuild EA Explorer elsewhere is in one folder. Let's do it together.
+First, on the machine: eax dr-pack <folder> (a folder off this machine).
+Next, it writes the backup, the settings and their checksums.
+And finally, we keep the folder safe; it rebuilds the installation.
+And that's it. Everything needed to rebuild EA Explorer elsewhere is in one folder. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

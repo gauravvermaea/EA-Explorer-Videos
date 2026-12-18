@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:02,820
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,820 --> 00:00:05,810
+needs to review and commit someone else's changes.
+
+3
+00:00:05,810 --> 00:00:06,950
+Why does it matter?
+
+4
+00:00:06,950 --> 00:00:09,170
+Committers are the model's reviewers:
+
+5
+00:00:09,170 --> 00:00:12,230
+they look at what architects changed and commit it,
+
+6
+00:00:12,230 --> 00:00:14,320
+or send it back saying what to fix.
+
+7
+00:00:15,320 --> 00:00:18,990
+This is the main way a model stays right as many people work
+
+8
+00:00:18,990 --> 00:00:19,350
+on it.
+
+9
+00:00:19,350 --> 00:00:21,430
+In TOGAF terms: Phases B, C and D:
+
+10
+00:00:21,430 --> 00:00:24,730
+recording the building blocks and relationships of the
+
+11
+00:00:24,730 --> 00:00:26,810
+baseline and target architectures.
+
+12
+00:00:26,810 --> 00:00:29,440
+Ravi needs the Committer role on the model.
+
+13
+00:00:29,440 --> 00:00:32,860
+The goal: other people's changes are checked before they
+
+14
+00:00:32,860 --> 00:00:33,220
+count.
+
+15
+00:00:33,220 --> 00:00:34,510
+Let's do it together.
+
+16
+00:00:35,910 --> 00:00:39,160
+First, we open the model, Content, then Changes:
+
+17
+00:00:39,160 --> 00:00:41,250
+everyone's uncommitted changes.
+
+18
+00:00:44,010 --> 00:00:46,830
+Next, we open a person's changes and check them.
+
+19
+00:00:48,230 --> 00:00:50,200
+And finally, we press Commit them,
+
+20
+00:00:50,200 --> 00:00:52,220
+or Send back saying what to change.
+
+21
+00:00:58,150 --> 00:00:59,140
+And there it is.
+
+22
+00:00:59,140 --> 00:01:02,440
+Other people's changes are checked before they count.
+
+23
+00:01:02,440 --> 00:01:06,040
+Every field on this screen is explained on this task's own
+
+24
+00:01:06,040 --> 00:01:07,280
+page on the website.
+
+25
+00:01:07,280 --> 00:01:10,890
+EA Explorer: less copying between spreadsheets and slides,
+
+26
+00:01:10,890 --> 00:01:12,560
+and more real architecture.

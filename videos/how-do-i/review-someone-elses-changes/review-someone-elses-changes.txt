@@ -1,0 +1,17 @@
+TITLE: How do I review and commit someone else's changes | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+As a Committer: commit their changes, or send them back.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/review-someone-elses-changes.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to review and commit someone else's changes. Why does it matter? Committers are the model's reviewers: they look at what architects changed and commit it, or send it back saying what to fix.
+This is the main way a model stays right as many people work on it. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs the Committer role on the model. The goal: other people's changes are checked before they count. Let's do it together.
+First, we open the model, Content, then Changes: everyone's uncommitted changes.
+Next, we open a person's changes and check them.
+And finally, we press Commit them, or Send back saying what to change.
+And there it is. Other people's changes are checked before they count. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

@@ -1,0 +1,18 @@
+TITLE: How do I build your own report | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+A type, its columns, related types and filters, made into a chart.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/build-your-own-report.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to build your own report. Why does it matter? The standard reports cover common questions; yours may be different.
+The report designer lets you pick a type, its columns, related types and filters, preview the rows, and open them in the reporting tool's chart builder. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. The goal: a report that answers your question, as a chart or table. Let's do it together.
+First, we open the model, Reports, then Report designer.
+Next, we pick the type and its columns; add related types and filters.
+Then, we preview the first rows.
+And finally, we press Save and open it in the reporting tool's chart builder.
+And there it is. A report that answers your question, as a chart or table. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

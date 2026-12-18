@@ -1,0 +1,17 @@
+TITLE: How do I put a model back to a tag | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Versions and merging
+
+DESCRIPTION:
+The model as it was at a tag; a tag of now is taken first.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/go-back-to-a-tag.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to put a model back to a tag. Why does it matter? When a model has gone wrong (a bad load, a change of direction), going back to a tag restores it to that named moment.
+A tag of the current state is taken first, so even this can be undone. In TOGAF terms: Phase H and the Architecture Repository: change to the baseline is controlled, recorded and reversible. Pieter needs the Model Admin role on the model. The goal: a model is back as it was at a named moment. Let's do it together.
+First, we open Model Admin, then Wizards, Restore a tag, and pick the model.
+Next, we pick the tag; read what changes.
+And finally, we confirm.
+And we're done. A model is back as it was at a named moment. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

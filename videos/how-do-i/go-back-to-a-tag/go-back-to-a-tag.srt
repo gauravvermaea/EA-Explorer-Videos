@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,690
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,690 --> 00:00:05,770
+needs to put a model back to a tag.
+
+3
+00:00:05,770 --> 00:00:06,890
+Why does it matter?
+
+4
+00:00:06,890 --> 00:00:09,270
+When a model has gone wrong (a bad load,
+
+5
+00:00:09,270 --> 00:00:12,710
+a change of direction), going back to a tag restores it to
+
+6
+00:00:12,710 --> 00:00:13,780
+that named moment.
+
+7
+00:00:14,780 --> 00:00:17,450
+A tag of the current state is taken first,
+
+8
+00:00:17,450 --> 00:00:19,170
+so even this can be undone.
+
+9
+00:00:19,170 --> 00:00:22,740
+In TOGAF terms: Phase H and the Architecture Repository:
+
+10
+00:00:22,740 --> 00:00:26,690
+change to the baseline is controlled, recorded and reversible.
+
+11
+00:00:26,690 --> 00:00:29,680
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:29,680 --> 00:00:33,120
+The goal: a model is back as it was at a named moment.
+
+13
+00:00:33,120 --> 00:00:34,460
+Let's do it together.
+
+14
+00:00:35,860 --> 00:00:39,440
+First, we open Model Admin, then Wizards, Restore a tag,
+
+15
+00:00:39,440 --> 00:00:40,660
+and pick the model.
+
+16
+00:00:46,880 --> 00:00:49,480
+Next, we pick the tag; read what changes.
+
+17
+00:00:50,880 --> 00:00:52,690
+And finally, we confirm.
+
+18
+00:00:54,290 --> 00:00:55,230
+And we're done.
+
+19
+00:00:55,230 --> 00:00:57,980
+A model is back as it was at a named moment.
+
+20
+00:00:57,980 --> 00:01:01,610
+Every field on this screen is explained on this task's own
+
+21
+00:01:01,610 --> 00:01:02,860
+page on the website.
+
+22
+00:01:02,860 --> 00:01:05,920
+EA Explorer: open-source enterprise architecture,
+
+23
+00:01:05,920 --> 00:01:07,110
+ready when you are.

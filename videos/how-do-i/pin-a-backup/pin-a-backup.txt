@@ -1,0 +1,17 @@
+TITLE: How do I pin a backup | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Backups and recovery
+
+DESCRIPTION:
+Keep a backup for good: pinned backups are never removed.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/pin-a-backup.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to pin a backup. Why does it matter? Backups are removed as newer ones arrive.
+Pinning keeps one for good: the state before an upgrade, the year-end, the day of an audit. In TOGAF terms: Outside the method: this protects the Architecture Repository itself, the record every ADM phase relies on. Kagiso needs the Super Admin or IT Admin role. The goal: a backup is kept for good. Let's do it together.
+First, we open System Admin, then Backups.
+Next, we find the backup; Pin.
+And finally, unpin it when it is no longer needed.
+And there it is. A backup is kept for good. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

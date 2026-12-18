@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:04,370
+Kagiso, Protea's system administrator, needs to pin a backup.
+
+2
+00:00:04,370 --> 00:00:05,550
+Why does it matter?
+
+3
+00:00:05,550 --> 00:00:08,090
+Backups are removed as newer ones arrive.
+
+4
+00:00:09,090 --> 00:00:12,840
+Pinning keeps one for good: the state before an upgrade,
+
+5
+00:00:12,840 --> 00:00:15,110
+the year-end, the day of an audit.
+
+6
+00:00:15,110 --> 00:00:17,450
+In TOGAF terms: Outside the method:
+
+7
+00:00:17,450 --> 00:00:20,730
+this protects the Architecture Repository itself,
+
+8
+00:00:20,730 --> 00:00:23,210
+the record every ADM phase relies on.
+
+9
+00:00:23,210 --> 00:00:26,290
+Kagiso needs the Super Admin or IT Admin role.
+
+10
+00:00:26,290 --> 00:00:28,700
+The goal: a backup is kept for good.
+
+11
+00:00:28,700 --> 00:00:30,100
+Let's do it together.
+
+12
+00:00:31,500 --> 00:00:34,140
+First, we open System Admin, then Backups.
+
+13
+00:00:36,670 --> 00:00:38,570
+Next, we find the backup; Pin.
+
+14
+00:00:39,970 --> 00:00:42,940
+And finally, unpin it when it is no longer needed.
+
+15
+00:00:44,540 --> 00:00:45,560
+And there it is.
+
+16
+00:00:45,560 --> 00:00:47,210
+A backup is kept for good.
+
+17
+00:00:47,210 --> 00:00:50,900
+Every field on this screen is explained on this task's own
+
+18
+00:00:50,900 --> 00:00:52,170
+page on the website.
+
+19
+00:00:52,170 --> 00:00:55,290
+EA Explorer: open-source enterprise architecture,
+
+20
+00:00:55,290 --> 00:00:56,500
+ready when you are.

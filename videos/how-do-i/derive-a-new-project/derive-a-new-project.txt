@@ -1,0 +1,17 @@
+TITLE: How do I derive a new project from another | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A new project that starts from an existing one's content.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/derive-a-new-project.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to derive a new project from another. Why does it matter? When a new piece of work follows on from an earlier one (the next phase of a programme, a similar change in another region), deriving it carries over what still applies instead of starting again.
+In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. Thabo needs the Project Admin role. The goal: a new project starts from an existing one's content. Let's do it together.
+First, we open Project Admin, then Wizards, Derive a new project.
+Next, we pick the project and what to take.
+And finally, we name the new project; confirm.
+That's all it takes. A new project starts from an existing one's content. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

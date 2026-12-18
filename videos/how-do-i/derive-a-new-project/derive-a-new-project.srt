@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,260
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,260 --> 00:00:05,800
+needs to derive a new project from another.
+
+3
+00:00:05,800 --> 00:00:06,930
+Why does it matter?
+
+4
+00:00:06,930 --> 00:00:10,480
+When a new piece of work follows on from an earlier one (the
+
+5
+00:00:10,480 --> 00:00:13,670
+next phase of a programme, a similar change in another
+
+6
+00:00:13,670 --> 00:00:17,220
+region), deriving it carries over what still applies instead
+
+7
+00:00:17,220 --> 00:00:18,280
+of starting again.
+
+8
+00:00:19,280 --> 00:00:22,160
+In TOGAF terms: The ADM itself: the phases,
+
+9
+00:00:22,160 --> 00:00:26,250
+steps, deliverables and sign-offs of an architecture project.
+
+10
+00:00:26,250 --> 00:00:28,600
+Thabo needs the Project Admin role.
+
+11
+00:00:28,600 --> 00:00:32,750
+The goal: a new project starts from an existing one's content.
+
+12
+00:00:32,750 --> 00:00:34,160
+Let's do it together.
+
+13
+00:00:35,560 --> 00:00:38,520
+First, we open Project Admin, then Wizards,
+
+14
+00:00:38,520 --> 00:00:39,970
+Derive a new project.
+
+15
+00:00:45,830 --> 00:00:48,310
+Next, we pick the project and what to take.
+
+16
+00:00:49,710 --> 00:00:52,500
+And finally, we name the new project; confirm.
+
+17
+00:00:54,100 --> 00:00:55,340
+That's all it takes.
+
+18
+00:00:55,340 --> 00:00:58,550
+A new project starts from an existing one's content.
+
+19
+00:00:58,550 --> 00:01:02,140
+Every field on this screen is explained on this task's own
+
+20
+00:01:02,140 --> 00:01:03,380
+page on the website.
+
+21
+00:01:03,380 --> 00:01:04,120
+EA Explorer.
+
+22
+00:01:04,120 --> 00:01:07,650
+Architecture you can trust, and decisions you can defend.

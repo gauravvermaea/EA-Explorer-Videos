@@ -1,0 +1,17 @@
+TITLE: How do I restore one model from a backup | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Backups and recovery
+
+DESCRIPTION:
+One model put back; the rest untouched.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/restore-one-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to restore one model from a backup. Why does it matter? When one model is damaged beyond what its tags can fix, restoring it from a backup puts it back without affecting other models or projects.
+In TOGAF terms: Outside the method: this protects the Architecture Repository itself, the record every ADM phase relies on. Kagiso needs the Super Admin or IT Admin role. The goal: one model is back from a backup; everything else is untouched. Let's do it together.
+First, we open System Admin, then Restores.
+Next, we pick the backup and the model.
+And finally, we type RESTORE to confirm. The model is backed up first.
+And that's it. One model is back from a backup; everything else is untouched. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

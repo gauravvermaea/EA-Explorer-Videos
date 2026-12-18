@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:02,960
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,960 --> 00:00:05,510
+needs to restore one model from a backup.
+
+3
+00:00:05,510 --> 00:00:06,690
+Why does it matter?
+
+4
+00:00:06,690 --> 00:00:10,110
+When one model is damaged beyond what its tags can fix,
+
+5
+00:00:10,110 --> 00:00:13,650
+restoring it from a backup puts it back without affecting
+
+6
+00:00:13,650 --> 00:00:15,200
+other models or projects.
+
+7
+00:00:16,200 --> 00:00:18,640
+In TOGAF terms: Outside the method:
+
+8
+00:00:18,640 --> 00:00:22,050
+this protects the Architecture Repository itself,
+
+9
+00:00:22,050 --> 00:00:24,630
+the record every ADM phase relies on.
+
+10
+00:00:24,630 --> 00:00:27,830
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:27,830 --> 00:00:32,080
+The goal: one model is back from a backup; everything else is
+
+12
+00:00:32,080 --> 00:00:32,770
+untouched.
+
+13
+00:00:32,770 --> 00:00:34,240
+Let's do it together.
+
+14
+00:00:35,640 --> 00:00:38,540
+First, we open System Admin, then Restores.
+
+15
+00:00:41,320 --> 00:00:43,600
+Next, we pick the backup and the model.
+
+16
+00:00:45,000 --> 00:00:47,450
+And finally, we type RESTORE to confirm.
+
+17
+00:00:47,450 --> 00:00:49,230
+The model is backed up first.
+
+18
+00:00:50,830 --> 00:00:51,700
+And that's it.
+
+19
+00:00:51,700 --> 00:00:55,560
+One model is back from a backup; everything else is untouched.
+
+20
+00:00:55,560 --> 00:00:59,170
+Every field on this screen is explained on this task's own
+
+21
+00:00:59,170 --> 00:01:00,410
+page on the website.
+
+22
+00:01:00,410 --> 00:01:01,160
+EA Explorer.
+
+23
+00:01:01,160 --> 00:01:04,710
+Architecture you can trust, and decisions you can defend.

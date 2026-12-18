@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:02,830
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,830 --> 00:00:05,370
+needs to choose the shapes on the stencil.
+
+3
+00:00:05,370 --> 00:00:06,520
+Why does it matter?
+
+4
+00:00:06,520 --> 00:00:10,260
+The stencil holds the shapes for each domain of the metamodel.
+
+5
+00:00:11,260 --> 00:00:14,750
+Showing only the groups you need makes drawing faster and
+
+6
+00:00:14,750 --> 00:00:16,400
+keeps views to one purpose.
+
+7
+00:00:16,400 --> 00:00:19,450
+In TOGAF terms: Architecture views and viewpoints:
+
+8
+00:00:19,450 --> 00:00:22,270
+artifacts that address stakeholders' concerns,
+
+9
+00:00:22,270 --> 00:00:23,310
+in any ADM phase.
+
+10
+00:00:23,310 --> 00:00:26,730
+The goal: the shapes you need are at hand when you draw.
+
+11
+00:00:26,730 --> 00:00:28,020
+Let's do it together.
+
+12
+00:00:29,420 --> 00:00:31,990
+First, we open a drawn view; The stencil.
+
+13
+00:00:35,900 --> 00:00:39,460
+And finally, we show or hide each domain's group; choose the
+
+14
+00:00:39,460 --> 00:00:39,760
+size.
+
+15
+00:00:41,360 --> 00:00:42,180
+And that's it.
+
+16
+00:00:42,180 --> 00:00:44,880
+The shapes you need are at hand when you draw.
+
+17
+00:00:44,880 --> 00:00:48,280
+Every field on this screen is explained on this task's own
+
+18
+00:00:48,280 --> 00:00:49,460
+page on the website.
+
+19
+00:00:49,460 --> 00:00:52,860
+That's EA Explorer: from the first question to the board's
+
+20
+00:00:52,860 --> 00:00:54,450
+decision, all in one place.

@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,700
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,700 --> 00:00:06,200
+needs to set how data quality is measured.
+
+3
+00:00:06,200 --> 00:00:07,330
+Why does it matter?
+
+4
+00:00:07,330 --> 00:00:09,650
+Different models need different things:
+
+5
+00:00:09,650 --> 00:00:12,330
+owners matter everywhere, costs only in some.
+
+6
+00:00:13,330 --> 00:00:16,650
+Setting the weights and the stale period makes the score
+
+7
+00:00:16,650 --> 00:00:18,200
+meaningful for this model.
+
+8
+00:00:18,200 --> 00:00:20,630
+In TOGAF terms: Supports every ADM phase:
+
+9
+00:00:20,630 --> 00:00:24,140
+the content framework is only useful if its building blocks
+
+10
+00:00:24,140 --> 00:00:25,620
+are complete and correct.
+
+11
+00:00:25,620 --> 00:00:28,410
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:28,410 --> 00:00:31,850
+The goal: the quality score reflects what matters for this
+
+13
+00:00:31,850 --> 00:00:32,210
+model.
+
+14
+00:00:32,210 --> 00:00:33,460
+Let's do it together.
+
+15
+00:00:34,860 --> 00:00:38,330
+First, we open the model's Quality, Data quality settings.
+
+16
+00:00:42,440 --> 00:00:45,620
+Next, we set the weights, rules and the stale period.
+
+17
+00:00:47,020 --> 00:00:48,860
+And finally, we press Save.
+
+18
+00:00:52,940 --> 00:00:53,240
+Done!
+
+19
+00:00:53,240 --> 00:00:56,500
+The quality score reflects what matters for this model.
+
+20
+00:00:56,500 --> 00:00:59,940
+Every field on this screen is explained on this task's own
+
+21
+00:00:59,940 --> 00:01:01,130
+page on the website.
+
+22
+00:01:01,130 --> 00:01:04,580
+That's EA Explorer: from the first question to the board's
+
+23
+00:01:04,580 --> 00:01:06,180
+decision, all in one place.

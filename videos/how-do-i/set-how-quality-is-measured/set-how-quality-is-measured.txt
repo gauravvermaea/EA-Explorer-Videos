@@ -1,0 +1,17 @@
+TITLE: How do I set how data quality is measured | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Data quality
+
+DESCRIPTION:
+The weights, rules and stale period behind a model's quality score.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/set-how-quality-is-measured.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to set how data quality is measured. Why does it matter? Different models need different things: owners matter everywhere, costs only in some.
+Setting the weights and the stale period makes the score meaningful for this model. In TOGAF terms: Supports every ADM phase: the content framework is only useful if its building blocks are complete and correct. Pieter needs the Model Admin role on the model. The goal: the quality score reflects what matters for this model. Let's do it together.
+First, we open the model's Quality, Data quality settings.
+Next, we set the weights, rules and the stale period.
+And finally, we press Save.
+Done! The quality score reflects what matters for this model. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

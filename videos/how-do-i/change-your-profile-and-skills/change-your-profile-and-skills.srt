@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:02,850
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,850 --> 00:00:05,290
+needs to change your profile and skills.
+
+3
+00:00:05,290 --> 00:00:06,450
+Why does it matter?
+
+4
+00:00:06,450 --> 00:00:09,920
+Your profile says who you are and how you want to be told
+
+5
+00:00:09,920 --> 00:00:13,340
+about things; your skills feed the skills repository the
+
+6
+00:00:13,340 --> 00:00:15,770
+practice uses to plan who works on what.
+
+7
+00:00:16,770 --> 00:00:19,910
+In TOGAF terms: The Preliminary phase's architecture
+
+8
+00:00:19,910 --> 00:00:23,050
+capability: who does architecture work and with what
+
+9
+00:00:23,050 --> 00:00:23,660
+authority.
+
+10
+00:00:23,660 --> 00:00:27,220
+The goal: others know who you are and what you are good at.
+
+11
+00:00:27,220 --> 00:00:28,490
+Let's do it together.
+
+12
+00:00:29,890 --> 00:00:32,950
+First, we open Home, then My profile and skills.
+
+13
+00:00:36,860 --> 00:00:39,370
+Next, we change your details and your skills.
+
+14
+00:00:40,770 --> 00:00:42,610
+And finally, we press Save.
+
+15
+00:00:44,210 --> 00:00:45,380
+That's all it takes.
+
+16
+00:00:45,380 --> 00:00:48,250
+Others know who you are and what you are good at.
+
+17
+00:00:48,250 --> 00:00:51,640
+Every field on this screen is explained on this task's own
+
+18
+00:00:51,640 --> 00:00:52,810
+page on the website.
+
+19
+00:00:52,810 --> 00:00:56,210
+That's EA Explorer: from the first question to the board's
+
+20
+00:00:56,210 --> 00:00:57,790
+decision, all in one place.

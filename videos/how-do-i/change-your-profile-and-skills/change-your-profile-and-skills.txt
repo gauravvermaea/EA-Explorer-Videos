@@ -1,0 +1,17 @@
+TITLE: How do I change your profile and skills | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, People and access
+
+DESCRIPTION:
+Your name, picture, skills and how you are told about things.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/change-your-profile-and-skills.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to change your profile and skills. Why does it matter? Your profile says who you are and how you want to be told about things; your skills feed the skills repository the practice uses to plan who works on what.
+In TOGAF terms: The Preliminary phase's architecture capability: who does architecture work and with what authority. The goal: others know who you are and what you are good at. Let's do it together.
+First, we open Home, then My profile and skills.
+Next, we change your details and your skills.
+And finally, we press Save.
+That's all it takes. Others know who you are and what you are good at. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

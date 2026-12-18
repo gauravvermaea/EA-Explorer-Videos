@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,600
+Daniel, a developer in Protea's integration team,
+
+2
+00:00:03,600 --> 00:00:06,170
+needs to drop a file in the import folder.
+
+3
+00:00:06,170 --> 00:00:07,330
+Why does it matter?
+
+4
+00:00:07,330 --> 00:00:09,600
+The simplest integration is a folder:
+
+5
+00:00:09,600 --> 00:00:13,080
+the other system writes a file there on a schedule and EA
+
+6
+00:00:13,080 --> 00:00:15,900
+Explorer picks it up as a delivery for review.
+
+7
+00:00:16,900 --> 00:00:19,370
+No API work is needed on either side.
+
+8
+00:00:19,370 --> 00:00:22,640
+In TOGAF terms: Supports the content of phases B,
+
+9
+00:00:22,640 --> 00:00:24,840
+C and D (baseline architectures),
+
+10
+00:00:24,840 --> 00:00:28,770
+keeping the Architecture Landscape current from the systems
+
+11
+00:00:28,770 --> 00:00:30,170
+that already know it.
+
+12
+00:00:30,170 --> 00:00:34,040
+The goal: another system delivers by writing a file into a
+
+13
+00:00:34,040 --> 00:00:34,510
+folder.
+
+14
+00:00:34,510 --> 00:00:35,910
+Let's do it together.
+
+15
+00:00:37,310 --> 00:00:40,880
+First, we find the source's folder on its panel (Import and
+
+16
+00:00:40,880 --> 00:00:42,390
+export, then Deliveries).
+
+17
+00:00:43,790 --> 00:00:47,120
+Next, we write the file there (copy, a scheduled job,
+
+18
+00:00:47,120 --> 00:00:47,750
+a script).
+
+19
+00:00:49,150 --> 00:00:51,910
+And finally, it is picked up and waits for review.
+
+20
+00:00:53,510 --> 00:00:54,540
+And there it is.
+
+21
+00:00:54,540 --> 00:00:58,130
+Another system delivers by writing a file into a folder.
+
+22
+00:00:58,130 --> 00:01:01,860
+Every field on this screen is explained on this task's own
+
+23
+00:01:01,860 --> 00:01:03,140
+page on the website.
+
+24
+00:01:03,140 --> 00:01:06,860
+EA Explorer: less copying between spreadsheets and slides,
+
+25
+00:01:06,860 --> 00:01:08,600
+and more real architecture.

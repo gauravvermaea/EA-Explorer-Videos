@@ -1,0 +1,17 @@
+TITLE: How do I drop a file in the import folder | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Bringing data in
+
+DESCRIPTION:
+A system delivers by writing a file into its source's folder.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/drop-a-file-in-the-import-folder.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Daniel, a developer in Protea's integration team, needs to drop a file in the import folder. Why does it matter? The simplest integration is a folder: the other system writes a file there on a schedule and EA Explorer picks it up as a delivery for review.
+No API work is needed on either side. In TOGAF terms: Supports the content of phases B, C and D (baseline architectures), keeping the Architecture Landscape current from the systems that already know it. The goal: another system delivers by writing a file into a folder. Let's do it together.
+First, we find the source's folder on its panel (Import and export, then Deliveries).
+Next, we write the file there (copy, a scheduled job, a script).
+And finally, it is picked up and waits for review.
+And there it is. Another system delivers by writing a file into a folder. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

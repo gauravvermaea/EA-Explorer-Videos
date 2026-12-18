@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,270
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,270 --> 00:00:04,810
+needs to finish a project.
+
+3
+00:00:04,810 --> 00:00:05,940
+Why does it matter?
+
+4
+00:00:05,940 --> 00:00:09,080
+Finishing a project says its work is done and agreed:
+
+5
+00:00:09,080 --> 00:00:12,760
+every deliverable signed off, what was delivered written down.
+
+6
+00:00:13,760 --> 00:00:17,300
+From then on nothing changes, so the record of what was
+
+7
+00:00:17,300 --> 00:00:19,170
+decided and why is preserved.
+
+8
+00:00:19,170 --> 00:00:23,090
+In TOGAF terms: The end of an ADM cycle; phase H decides when
+
+9
+00:00:23,090 --> 00:00:24,120
+the next begins.
+
+10
+00:00:24,120 --> 00:00:27,340
+Thabo needs the Project Admin role on the project.
+
+11
+00:00:27,340 --> 00:00:30,880
+The goal: the project is closed and becomes part of the
+
+12
+00:00:30,880 --> 00:00:31,330
+record.
+
+13
+00:00:31,330 --> 00:00:32,680
+Let's do it together.
+
+14
+00:00:34,080 --> 00:00:36,810
+First, we check every deliverable is signed off.
+
+15
+00:00:38,210 --> 00:00:41,370
+Next, we press Finish the project: say what was delivered.
+
+16
+00:00:45,290 --> 00:00:47,100
+And finally, we confirm.
+
+17
+00:00:48,700 --> 00:00:49,010
+Done!
+
+18
+00:00:49,010 --> 00:00:52,300
+The project is closed and becomes part of the record.
+
+19
+00:00:52,300 --> 00:00:55,900
+Every field on this screen is explained on this task's own
+
+20
+00:00:55,900 --> 00:00:57,140
+page on the website.
+
+21
+00:00:57,140 --> 00:00:57,890
+EA Explorer.
+
+22
+00:00:57,890 --> 00:01:01,420
+Architecture you can trust, and decisions you can defend.

@@ -1,0 +1,17 @@
+TITLE: How do I finish a project | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Close it: nothing more can change.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/finish-a-project.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to finish a project. Why does it matter? Finishing a project says its work is done and agreed: every deliverable signed off, what was delivered written down.
+From then on nothing changes, so the record of what was decided and why is preserved. In TOGAF terms: The end of an ADM cycle; phase H decides when the next begins. Thabo needs the Project Admin role on the project. The goal: the project is closed and becomes part of the record. Let's do it together.
+First, we check every deliverable is signed off.
+Next, we press Finish the project: say what was delivered.
+And finally, we confirm.
+Done! The project is closed and becomes part of the record. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

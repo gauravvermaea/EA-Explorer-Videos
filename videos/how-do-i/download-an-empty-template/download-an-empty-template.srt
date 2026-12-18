@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,640
+Daniel, a developer in Protea's integration team,
+
+2
+00:00:03,640 --> 00:00:05,870
+needs to download an empty template.
+
+3
+00:00:05,870 --> 00:00:07,050
+Why does it matter?
+
+4
+00:00:07,050 --> 00:00:10,590
+An empty template has the model's own columns and allowed
+
+5
+00:00:10,590 --> 00:00:11,020
+values.
+
+6
+00:00:12,020 --> 00:00:15,650
+Giving it to the team behind another system means their file
+
+7
+00:00:15,650 --> 00:00:18,980
+matches the first time, instead of failing on names and
+
+8
+00:00:18,980 --> 00:00:19,590
+spellings.
+
+9
+00:00:19,590 --> 00:00:22,560
+In TOGAF terms: Supports the content of phases B,
+
+10
+00:00:22,560 --> 00:00:24,560
+C and D (baseline architectures),
+
+11
+00:00:24,560 --> 00:00:28,130
+keeping the Architecture Landscape current from the systems
+
+12
+00:00:28,130 --> 00:00:29,400
+that already know it.
+
+13
+00:00:29,400 --> 00:00:32,550
+The goal: another system knows exactly what to send.
+
+14
+00:00:32,550 --> 00:00:33,820
+Let's do it together.
+
+15
+00:00:35,220 --> 00:00:38,100
+First, we open the model, Import and export.
+
+16
+00:00:41,210 --> 00:00:43,920
+Next, we choose the types; tick Empty template.
+
+17
+00:00:45,320 --> 00:00:49,220
+And finally, we download it as Excel or as a CSV set.
+
+18
+00:00:50,820 --> 00:00:51,730
+And we're done.
+
+19
+00:00:51,730 --> 00:00:54,290
+Another system knows exactly what to send.
+
+20
+00:00:54,290 --> 00:00:57,830
+Every field on this screen is explained on this task's own
+
+21
+00:00:57,830 --> 00:00:59,050
+page on the website.
+
+22
+00:00:59,050 --> 00:01:02,580
+That's EA Explorer: from the first question to the board's
+
+23
+00:01:02,580 --> 00:01:04,230
+decision, all in one place.

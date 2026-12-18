@@ -1,0 +1,17 @@
+TITLE: How do I download an empty template | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Bringing data in
+
+DESCRIPTION:
+A sheet with exactly the columns and drop-downs a model accepts, for another system to fill.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/download-an-empty-template.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Daniel, a developer in Protea's integration team, needs to download an empty template. Why does it matter? An empty template has the model's own columns and allowed values.
+Giving it to the team behind another system means their file matches the first time, instead of failing on names and spellings. In TOGAF terms: Supports the content of phases B, C and D (baseline architectures), keeping the Architecture Landscape current from the systems that already know it. The goal: another system knows exactly what to send. Let's do it together.
+First, we open the model, Import and export.
+Next, we choose the types; tick Empty template.
+And finally, we download it as Excel or as a CSV set.
+And we're done. Another system knows exactly what to send. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

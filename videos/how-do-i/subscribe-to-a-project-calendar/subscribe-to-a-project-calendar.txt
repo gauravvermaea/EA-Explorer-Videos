@@ -1,0 +1,17 @@
+TITLE: How do I subscribe to a project calendar | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+See a project's events in your own calendar app.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/subscribe-to-a-project-calendar.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to subscribe to a project calendar. Why does it matter? People live in their own calendar app, not in project tools.
+Subscribing puts the project's meetings and milestones there and keeps them up to date as they change, so nobody misses a workshop or a board date. In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. The goal: the project's events are in your own calendar. Let's do it together.
+First, we open the project, Calendar.
+Next, we press Subscribe to this calendar: copy the link.
+And finally, we add it as a subscribed calendar in your calendar app.
+That's all it takes. The project's events are in your own calendar. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

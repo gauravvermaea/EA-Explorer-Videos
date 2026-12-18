@@ -1,0 +1,83 @@
+1
+00:00:00,600 --> 00:00:02,850
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,850 --> 00:00:05,350
+needs to subscribe to a project calendar.
+
+3
+00:00:05,350 --> 00:00:06,500
+Why does it matter?
+
+4
+00:00:06,500 --> 00:00:10,160
+People live in their own calendar app, not in project tools.
+
+5
+00:00:11,160 --> 00:00:14,880
+Subscribing puts the project's meetings and milestones there
+
+6
+00:00:14,880 --> 00:00:17,420
+and keeps them up to date as they change,
+
+7
+00:00:17,420 --> 00:00:20,140
+so nobody misses a workshop or a board date.
+
+8
+00:00:20,140 --> 00:00:22,810
+In TOGAF terms: The ADM itself: the phases,
+
+9
+00:00:22,810 --> 00:00:26,590
+steps, deliverables and sign-offs of an architecture project.
+
+10
+00:00:26,590 --> 00:00:30,050
+The goal: the project's events are in your own calendar.
+
+11
+00:00:30,050 --> 00:00:31,360
+Let's do it together.
+
+12
+00:00:32,760 --> 00:00:35,160
+First, we open the project, Calendar.
+
+13
+00:00:37,830 --> 00:00:41,150
+Next, we press Subscribe to this calendar: copy the link.
+
+14
+00:00:45,050 --> 00:00:48,280
+And finally, we add it as a subscribed calendar in your
+
+15
+00:00:48,280 --> 00:00:49,040
+calendar app.
+
+16
+00:00:50,640 --> 00:00:51,860
+That's all it takes.
+
+17
+00:00:51,860 --> 00:00:54,670
+The project's events are in your own calendar.
+
+18
+00:00:54,670 --> 00:00:58,220
+Every field on this screen is explained on this task's own
+
+19
+00:00:58,220 --> 00:00:59,440
+page on the website.
+
+20
+00:00:59,440 --> 00:01:00,170
+EA Explorer.
+
+21
+00:01:00,170 --> 00:01:03,650
+Architecture you can trust, and decisions you can defend.

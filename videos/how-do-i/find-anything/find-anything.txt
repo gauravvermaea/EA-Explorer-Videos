@@ -1,0 +1,17 @@
+TITLE: How do I find anything | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Getting around
+
+DESCRIPTION:
+Any function, model, project or entity, by name, ID, description or value.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/find-anything.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to find anything. Why does it matter? EA Explorer does a lot, and nobody remembers every menu.
+Find searches every menu item, the tabs and actions of the page you are on, the help, and your content, so you can go straight there. In TOGAF terms: General use of the tool, across every part of the Architecture Repository. The goal: you get to any function or content without knowing where it is. Let's do it together.
+First, we press / or Ctrl+K anywhere, and type. It finds functions (every menu item, with where it is), the page's tabs
+Next, for a search across every model you can read, with filters: Me, then Search everything.
+And finally, right-click any entity (a row, a card, a link) to open it, edit it, see its graph, history or related entities, or
+And that's it. You get to any function or content without knowing where it is. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

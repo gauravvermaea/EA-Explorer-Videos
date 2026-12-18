@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:04,610
+Ravi, a solution architect at Protea, needs to find anything.
+
+2
+00:00:04,610 --> 00:00:05,850
+Why does it matter?
+
+3
+00:00:05,850 --> 00:00:09,530
+EA Explorer does a lot, and nobody remembers every menu.
+
+4
+00:00:10,530 --> 00:00:14,050
+Find searches every menu item, the tabs and actions of the
+
+5
+00:00:14,050 --> 00:00:16,730
+page you are on, the help, and your content,
+
+6
+00:00:16,730 --> 00:00:18,490
+so you can go straight there.
+
+7
+00:00:18,490 --> 00:00:20,920
+In TOGAF terms: General use of the tool,
+
+8
+00:00:20,920 --> 00:00:23,890
+across every part of the Architecture Repository.
+
+9
+00:00:23,890 --> 00:00:27,540
+The goal: you get to any function or content without knowing
+
+10
+00:00:27,540 --> 00:00:28,270
+where it is.
+
+11
+00:00:28,270 --> 00:00:29,540
+Let's do it together.
+
+12
+00:00:30,940 --> 00:00:34,210
+First, we press / or Ctrl+K anywhere, and type.
+
+13
+00:00:34,210 --> 00:00:38,040
+It finds functions (every menu item, with where it is),
+
+14
+00:00:38,040 --> 00:00:39,090
+the page's tabs
+
+15
+00:00:43,660 --> 00:00:46,770
+Next, for a search across every model you can read,
+
+16
+00:00:46,770 --> 00:00:49,270
+with filters: Me, then Search everything.
+
+17
+00:00:53,150 --> 00:00:56,200
+And finally, right-click any entity (a row, a card,
+
+18
+00:00:56,200 --> 00:00:58,770
+a link) to open it, edit it, see its graph,
+
+19
+00:00:58,770 --> 00:01:00,630
+history or related entities, or
+
+20
+00:01:02,230 --> 00:01:03,070
+And that's it.
+
+21
+00:01:03,070 --> 00:01:06,590
+You get to any function or content without knowing where it
+
+22
+00:01:06,590 --> 00:01:06,770
+is.
+
+23
+00:01:06,770 --> 00:01:10,240
+Every field on this screen is explained on this task's own
+
+24
+00:01:10,240 --> 00:01:11,430
+page on the website.
+
+25
+00:01:11,430 --> 00:01:14,900
+That's EA Explorer: from the first question to the board's
+
+26
+00:01:14,900 --> 00:01:16,510
+decision, all in one place.

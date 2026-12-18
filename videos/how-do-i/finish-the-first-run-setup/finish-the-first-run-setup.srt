@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,020
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,020 --> 00:00:05,300
+needs to finish the first-run setup.
+
+3
+00:00:05,300 --> 00:00:06,510
+Why does it matter?
+
+4
+00:00:06,510 --> 00:00:10,450
+A new installation needs a few decisions before people use it:
+
+5
+00:00:10,450 --> 00:00:13,700
+the organisation's name, formats, the first admins.
+
+6
+00:00:14,700 --> 00:00:18,050
+The first-run setup puts them in one place so nothing
+
+7
+00:00:18,050 --> 00:00:19,320
+essential is missed.
+
+8
+00:00:19,320 --> 00:00:21,530
+In TOGAF terms: Outside the method:
+
+9
+00:00:21,530 --> 00:00:25,210
+this keeps the tool that holds the Architecture Repository
+
+10
+00:00:25,210 --> 00:00:25,710
+running.
+
+11
+00:00:25,710 --> 00:00:27,860
+Kagiso needs the Super Admin role.
+
+12
+00:00:27,860 --> 00:00:31,470
+The goal: a new installation has its essentials in place.
+
+13
+00:00:31,470 --> 00:00:32,800
+Let's do it together.
+
+14
+00:00:34,200 --> 00:00:38,090
+First, we open System Admin, then Wizards, First-run setup.
+
+15
+00:00:41,410 --> 00:00:44,690
+Next, organisation name, formats, first admins.
+
+16
+00:00:46,090 --> 00:00:48,390
+And finally, we press Finish the setup.
+
+17
+00:00:52,500 --> 00:00:53,510
+And there it is.
+
+18
+00:00:53,510 --> 00:00:56,460
+A new installation has its essentials in place.
+
+19
+00:00:56,460 --> 00:01:00,100
+Every field on this screen is explained on this task's own
+
+20
+00:01:00,100 --> 00:01:01,360
+page on the website.
+
+21
+00:01:01,360 --> 00:01:02,110
+EA Explorer.
+
+22
+00:01:02,110 --> 00:01:05,690
+Architecture you can trust, and decisions you can defend.

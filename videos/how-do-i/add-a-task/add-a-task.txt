@@ -1,0 +1,17 @@
+TITLE: How do I add a project task | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+What, who, by when and its status.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-a-task.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to add a project task. Why does it matter? Tasks are the small units of work that move a project forward: prepare the workshop, chase the application owners, draft section 3.
+Keeping them in the project means progress is visible to everyone beside the deliverables they serve. In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: a piece of project work has an owner and a date. Let's do it together.
+First, we open the project, Tasks.
+Next, we press A new task: what, who, by when, status; Save.
+And finally, we change its status as it moves.
+And we're done. A piece of project work has an owner and a date. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,360
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,360 --> 00:00:05,080
+needs to add a project task.
+
+3
+00:00:05,080 --> 00:00:06,250
+Why does it matter?
+
+4
+00:00:06,250 --> 00:00:10,060
+Tasks are the small units of work that move a project forward:
+
+5
+00:00:10,060 --> 00:00:13,190
+prepare the workshop, chase the application owners,
+
+6
+00:00:13,190 --> 00:00:14,180
+draft section 3.
+
+7
+00:00:15,180 --> 00:00:18,600
+Keeping them in the project means progress is visible to
+
+8
+00:00:18,600 --> 00:00:21,290
+everyone beside the deliverables they serve.
+
+9
+00:00:21,290 --> 00:00:23,910
+In TOGAF terms: The ADM itself: the phases,
+
+10
+00:00:23,910 --> 00:00:27,640
+steps, deliverables and sign-offs of an architecture project.
+
+11
+00:00:27,640 --> 00:00:31,060
+Thabo needs a role on the project (Architect or higher),
+
+12
+00:00:31,060 --> 00:00:32,830
+unless a step says otherwise.
+
+13
+00:00:32,830 --> 00:00:36,370
+The goal: a piece of project work has an owner and a date.
+
+14
+00:00:36,370 --> 00:00:37,650
+Let's do it together.
+
+15
+00:00:39,050 --> 00:00:41,330
+First, we open the project, Tasks.
+
+16
+00:00:42,740 --> 00:00:46,590
+Next, we press A new task: what, who, by when, status; Save.
+
+17
+00:00:53,720 --> 00:00:56,460
+And finally, we change its status as it moves.
+
+18
+00:00:58,060 --> 00:00:58,990
+And we're done.
+
+19
+00:00:58,990 --> 00:01:01,950
+A piece of project work has an owner and a date.
+
+20
+00:01:01,950 --> 00:01:05,530
+Every field on this screen is explained on this task's own
+
+21
+00:01:05,530 --> 00:01:06,770
+page on the website.
+
+22
+00:01:06,770 --> 00:01:09,790
+EA Explorer: open-source enterprise architecture,
+
+23
+00:01:09,790 --> 00:01:10,970
+ready when you are.

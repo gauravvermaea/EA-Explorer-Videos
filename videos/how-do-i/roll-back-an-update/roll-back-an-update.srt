@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,000
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,000 --> 00:00:04,830
+needs to roll back an update.
+
+3
+00:00:04,830 --> 00:00:06,020
+Why does it matter?
+
+4
+00:00:06,020 --> 00:00:09,560
+If an update causes problems, rolling back puts back the
+
+5
+00:00:09,560 --> 00:00:12,900
+backup taken just before it: code, data and settings.
+
+6
+00:00:13,900 --> 00:00:16,250
+Work done since the update is lost,
+
+7
+00:00:16,250 --> 00:00:18,260
+so it warns and waits for you.
+
+8
+00:00:18,260 --> 00:00:20,610
+In TOGAF terms: Outside the method:
+
+9
+00:00:20,610 --> 00:00:23,900
+this protects the Architecture Repository itself,
+
+10
+00:00:23,900 --> 00:00:26,390
+the record every ADM phase relies on.
+
+11
+00:00:26,390 --> 00:00:28,670
+Kagiso needs the Super Admin role.
+
+12
+00:00:28,670 --> 00:00:32,360
+The goal: EA Explorer is back on the release before the
+
+13
+00:00:32,360 --> 00:00:32,830
+update.
+
+14
+00:00:32,830 --> 00:00:34,240
+Let's do it together.
+
+15
+00:00:35,640 --> 00:00:39,210
+First, we open System Admin, then Updates, Roll back.
+
+16
+00:00:46,930 --> 00:00:50,290
+Next, we read what is lost (work since the update) and the
+
+17
+00:00:50,290 --> 00:00:52,380
+maintenance page warning; accept it.
+
+18
+00:00:53,780 --> 00:00:55,580
+And finally, we confirm.
+
+19
+00:00:57,180 --> 00:00:58,430
+That's all it takes.
+
+20
+00:00:58,430 --> 00:01:01,720
+EA Explorer is back on the release before the update.
+
+21
+00:01:01,720 --> 00:01:05,330
+Every field on this screen is explained on this task's own
+
+22
+00:01:05,330 --> 00:01:06,580
+page on the website.
+
+23
+00:01:06,580 --> 00:01:07,330
+EA Explorer.
+
+24
+00:01:07,330 --> 00:01:10,880
+Architecture you can trust, and decisions you can defend.

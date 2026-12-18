@@ -1,0 +1,17 @@
+TITLE: How do I accept a record as the architecture board | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Accept or reject a decision, dispensation or review sent to the board.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/accept-a-record-as-the-board.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Naledi, Protea's chief information officer, needs to accept a record as the architecture board. Why does it matter? The architecture board is where the organisation's significant decisions and exceptions are agreed: a choice between options, a dispensation from a standard, the outcome of a compliance review.
+Recording its acceptance turns a team's proposal into an organisational decision that others can rely on and point to. In TOGAF terms: Architecture governance: the architecture board. Naledi needs the Architecture Board role. The goal: the board's decision on a record is made and kept. Let's do it together.
+First, we open Repository & Content Framework, then Architecture board.
+Next, we open a record waiting: what was decided, the options, the evidence.
+And finally, we press Accept, or reject saying why.
+That's all it takes. The board's decision on a record is made and kept. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

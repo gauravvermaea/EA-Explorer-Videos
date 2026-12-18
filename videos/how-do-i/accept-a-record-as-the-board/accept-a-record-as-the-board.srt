@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,220
+Naledi, Protea's chief information officer,
+
+2
+00:00:03,220 --> 00:00:06,320
+needs to accept a record as the architecture board.
+
+3
+00:00:06,320 --> 00:00:07,480
+Why does it matter?
+
+4
+00:00:07,480 --> 00:00:11,250
+The architecture board is where the organisation's significant
+
+5
+00:00:11,250 --> 00:00:13,440
+decisions and exceptions are agreed:
+
+6
+00:00:13,440 --> 00:00:16,910
+a choice between options, a dispensation from a standard,
+
+7
+00:00:16,910 --> 00:00:19,040
+the outcome of a compliance review.
+
+8
+00:00:20,040 --> 00:00:23,570
+Recording its acceptance turns a team's proposal into an
+
+9
+00:00:23,570 --> 00:00:27,410
+organisational decision that others can rely on and point to.
+
+10
+00:00:27,410 --> 00:00:29,930
+In TOGAF terms: Architecture governance:
+
+11
+00:00:29,930 --> 00:00:31,380
+the architecture board.
+
+12
+00:00:31,380 --> 00:00:33,970
+Naledi needs the Architecture Board role.
+
+13
+00:00:33,970 --> 00:00:37,750
+The goal: the board's decision on a record is made and kept.
+
+14
+00:00:37,750 --> 00:00:39,070
+Let's do it together.
+
+15
+00:00:40,470 --> 00:00:43,520
+First, we open Repository & Content Framework,
+
+16
+00:00:43,520 --> 00:00:45,110
+then Architecture board.
+
+17
+00:00:46,590 --> 00:00:49,680
+Next, we open a record waiting: what was decided,
+
+18
+00:00:49,680 --> 00:00:51,320
+the options, the evidence.
+
+19
+00:00:52,720 --> 00:00:55,990
+And finally, we press Accept, or reject saying why.
+
+20
+00:01:00,070 --> 00:01:01,280
+That's all it takes.
+
+21
+00:01:01,280 --> 00:01:04,310
+The board's decision on a record is made and kept.
+
+22
+00:01:04,310 --> 00:01:07,830
+Every field on this screen is explained on this task's own
+
+23
+00:01:07,830 --> 00:01:09,040
+page on the website.
+
+24
+00:01:09,040 --> 00:01:12,680
+EA Explorer: your whole architecture practice, in one place.
+
+25
+00:01:12,680 --> 00:01:15,220
+Open source, and built for the whole team.

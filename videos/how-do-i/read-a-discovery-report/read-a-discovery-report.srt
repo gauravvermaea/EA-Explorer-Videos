@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,770
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,770 --> 00:00:06,140
+needs to read a discovery run's report.
+
+3
+00:00:06,140 --> 00:00:07,300
+Why does it matter?
+
+4
+00:00:07,300 --> 00:00:10,400
+Each discovery run reports what it found and where,
+
+5
+00:00:10,400 --> 00:00:13,940
+what it skipped (titles only, for documents marked NOT FOR
+
+6
+00:00:13,940 --> 00:00:17,410
+AI), what may be duplicates, and what is no longer found.
+
+7
+00:00:18,410 --> 00:00:20,600
+You accept or reject each proposal.
+
+8
+00:00:20,600 --> 00:00:23,480
+In TOGAF terms: Outside the standard's method,
+
+9
+00:00:23,480 --> 00:00:27,350
+but in service of it: AI speeds up gathering content (phases B
+
+10
+00:00:27,350 --> 00:00:30,480
+to D), analysis (E) and reporting to stakeholders,
+
+11
+00:00:30,480 --> 00:00:32,670
+with people reviewing every change.
+
+12
+00:00:32,670 --> 00:00:35,040
+Pieter needs the Discovery Admin role.
+
+13
+00:00:35,040 --> 00:00:38,610
+The goal: you see what the AI found, skipped and doubted,
+
+14
+00:00:38,610 --> 00:00:39,300
+and decide.
+
+15
+00:00:39,300 --> 00:00:40,610
+Let's do it together.
+
+16
+00:00:42,010 --> 00:00:44,890
+First, we open the discovery project and a run.
+
+17
+00:00:46,290 --> 00:00:50,130
+Next, we read Found, each with where it was found; documents
+
+18
+00:00:50,130 --> 00:00:53,010
+marked NOT FOR AI were skipped by title only.
+
+19
+00:00:56,940 --> 00:01:00,090
+And finally, we accept or reject what it proposes.
+
+20
+00:01:01,690 --> 00:01:02,920
+That's all it takes.
+
+21
+00:01:02,920 --> 00:01:06,560
+You see what the AI found, skipped and doubted, and decide.
+
+22
+00:01:06,560 --> 00:01:10,140
+Every field on this screen is explained on this task's own
+
+23
+00:01:10,140 --> 00:01:11,370
+page on the website.
+
+24
+00:01:11,370 --> 00:01:12,110
+EA Explorer.
+
+25
+00:01:12,110 --> 00:01:15,630
+Architecture you can trust, and decisions you can defend.

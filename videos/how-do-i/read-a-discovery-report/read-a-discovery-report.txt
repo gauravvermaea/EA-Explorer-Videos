@@ -1,0 +1,17 @@
+TITLE: How do I read a discovery run's report | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, AI
+
+DESCRIPTION:
+What a run found, skipped, doubted and no longer found.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/read-a-discovery-report.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to read a discovery run's report. Why does it matter? Each discovery run reports what it found and where, what it skipped (titles only, for documents marked NOT FOR AI), what may be duplicates, and what is no longer found.
+You accept or reject each proposal. In TOGAF terms: Outside the standard's method, but in service of it: AI speeds up gathering content (phases B to D), analysis (E) and reporting to stakeholders, with people reviewing every change. Pieter needs the Discovery Admin role. The goal: you see what the AI found, skipped and doubted, and decide. Let's do it together.
+First, we open the discovery project and a run.
+Next, we read Found, each with where it was found; documents marked NOT FOR AI were skipped by title only.
+And finally, we accept or reject what it proposes.
+That's all it takes. You see what the AI found, skipped and doubted, and decide. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

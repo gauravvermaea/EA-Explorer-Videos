@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,890
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,890 --> 00:00:06,050
+needs to roll an entity back to an earlier version.
+
+3
+00:00:06,050 --> 00:00:07,230
+Why does it matter?
+
+4
+00:00:07,230 --> 00:00:09,330
+Every change to an entity is kept.
+
+5
+00:00:10,330 --> 00:00:13,800
+Rolling back to an earlier version undoes a mistake on that
+
+6
+00:00:13,800 --> 00:00:16,040
+entity without touching anything else.
+
+7
+00:00:16,040 --> 00:00:18,040
+In TOGAF terms: Phases B, C and D:
+
+8
+00:00:18,040 --> 00:00:21,220
+recording the building blocks and relationships of the
+
+9
+00:00:21,220 --> 00:00:23,220
+baseline and target architectures.
+
+10
+00:00:23,220 --> 00:00:26,400
+Ravi needs a role on the model that may change content
+
+11
+00:00:26,400 --> 00:00:27,690
+(Architect or higher).
+
+12
+00:00:27,690 --> 00:00:29,990
+The goal: one entity is back as it was.
+
+13
+00:00:29,990 --> 00:00:31,220
+Let's do it together.
+
+14
+00:00:32,620 --> 00:00:34,760
+First, we open the entity's history.
+
+15
+00:00:36,160 --> 00:00:39,060
+Next, we pick the version to go back to; confirm.
+
+16
+00:00:40,460 --> 00:00:42,460
+And finally, we commit the change.
+
+17
+00:00:44,060 --> 00:00:44,950
+And that's it.
+
+18
+00:00:44,950 --> 00:00:46,810
+One entity is back as it was.
+
+19
+00:00:46,810 --> 00:00:50,520
+Every field on this screen is explained on this task's own
+
+20
+00:00:50,520 --> 00:00:51,790
+page on the website.
+
+21
+00:00:51,790 --> 00:00:55,500
+EA Explorer: less copying between spreadsheets and slides,
+
+22
+00:00:55,500 --> 00:00:57,230
+and more real architecture.

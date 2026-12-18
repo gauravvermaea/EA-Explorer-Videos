@@ -1,0 +1,17 @@
+TITLE: How do I roll an entity back to an earlier version | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Undo changes to one entity.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/roll-an-entity-back.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to roll an entity back to an earlier version. Why does it matter? Every change to an entity is kept.
+Rolling back to an earlier version undoes a mistake on that entity without touching anything else. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: one entity is back as it was. Let's do it together.
+First, we open the entity's history.
+Next, we pick the version to go back to; confirm.
+And finally, we commit the change.
+And that's it. One entity is back as it was. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

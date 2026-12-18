@@ -1,0 +1,17 @@
+TITLE: How do I restore a project from a backup file | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Backups and recovery
+
+DESCRIPTION:
+A project from a file, from this site or another.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/restore-a-project-from-a-file.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to restore a project from a backup file. Why does it matter? A project backup file can be restored as a new project or over the one it came from, on this installation or another.
+It is how projects move between sites and how a lost project comes back. In TOGAF terms: Outside the method: this protects the Architecture Repository itself, the record every ADM phase relies on. Thabo needs the Project Admin role on the project. The goal: a project from a backup file is back, here or on another installation. Let's do it together.
+First, we open Project Admin, then Wizards, Restore a project from a backup file.
+Next, we choose the file; as a new project or over itself.
+And finally, we confirm.
+And that's it. A project from a backup file is back, here or on another installation. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

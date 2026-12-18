@@ -1,0 +1,17 @@
+TITLE: How do I compare two models or two moments | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+What was added, changed and removed between two models, or one model at two tags.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/compare-two-models.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to compare two models or two moments. Why does it matter? Comparison is the basis of gap analysis, of checking a merge, and of explaining change: what was added, changed and removed, type by type.
+Comparing a model with one of its own tags shows how it moved over time. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. The goal: you see exactly what differs between two models, or one model at two moments. Let's do it together.
+First, we go to Architecture Work, then Compare and analyse, then Compare models.
+Next, we choose two models, or one model at two tags.
+And finally, we read what was added, changed and removed, type by type; open any entity.
+And there it is. You see exactly what differs between two models, or one model at two moments. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

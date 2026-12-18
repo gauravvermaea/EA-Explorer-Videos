@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:02,970
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,970 --> 00:00:05,720
+needs to compare two models or two moments.
+
+3
+00:00:05,720 --> 00:00:06,930
+Why does it matter?
+
+4
+00:00:06,930 --> 00:00:09,490
+Comparison is the basis of gap analysis,
+
+5
+00:00:09,490 --> 00:00:12,430
+of checking a merge, and of explaining change:
+
+6
+00:00:12,430 --> 00:00:15,630
+what was added, changed and removed, type by type.
+
+7
+00:00:16,630 --> 00:00:20,480
+Comparing a model with one of its own tags shows how it moved
+
+8
+00:00:20,480 --> 00:00:21,110
+over time.
+
+9
+00:00:21,110 --> 00:00:24,260
+In TOGAF terms: Architecture views and viewpoints:
+
+10
+00:00:24,260 --> 00:00:27,160
+artifacts that address stakeholders' concerns,
+
+11
+00:00:27,160 --> 00:00:28,240
+in any ADM phase.
+
+12
+00:00:28,240 --> 00:00:31,890
+The goal: you see exactly what differs between two models,
+
+13
+00:00:31,890 --> 00:00:33,660
+or one model at two moments.
+
+14
+00:00:33,660 --> 00:00:34,980
+Let's do it together.
+
+15
+00:00:36,380 --> 00:00:38,490
+First, we go to Architecture Work,
+
+16
+00:00:38,490 --> 00:00:41,340
+then Compare and analyse, then Compare models.
+
+17
+00:00:45,210 --> 00:00:48,510
+Next, we choose two models, or one model at two tags.
+
+18
+00:00:49,910 --> 00:00:53,430
+And finally, we read what was added, changed and removed,
+
+19
+00:00:53,430 --> 00:00:55,280
+type by type; open any entity.
+
+20
+00:00:56,880 --> 00:00:57,880
+And there it is.
+
+21
+00:00:57,880 --> 00:01:00,900
+You see exactly what differs between two models,
+
+22
+00:01:00,900 --> 00:01:02,660
+or one model at two moments.
+
+23
+00:01:02,660 --> 00:01:06,300
+Every field on this screen is explained on this task's own
+
+24
+00:01:06,300 --> 00:01:07,560
+page on the website.
+
+25
+00:01:07,560 --> 00:01:11,200
+EA Explorer: less copying between spreadsheets and slides,
+
+26
+00:01:11,200 --> 00:01:12,890
+and more real architecture.

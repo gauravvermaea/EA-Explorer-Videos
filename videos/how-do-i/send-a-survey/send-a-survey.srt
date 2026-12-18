@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,370
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,370 --> 00:00:04,790
+needs to send a survey.
+
+3
+00:00:04,790 --> 00:00:05,960
+Why does it matter?
+
+4
+00:00:05,960 --> 00:00:08,060
+Sending a survey to people, roles,
+
+5
+00:00:08,060 --> 00:00:11,630
+models or projects puts it in their task list with a link,
+
+6
+00:00:11,630 --> 00:00:14,470
+so it reaches exactly those who should answer.
+
+7
+00:00:15,470 --> 00:00:19,060
+In TOGAF terms: The Preliminary phase and the architecture
+
+8
+00:00:19,060 --> 00:00:22,410
+capability: gathering what people know and judging the
+
+9
+00:00:22,410 --> 00:00:23,950
+maturity of the practice.
+
+10
+00:00:23,950 --> 00:00:26,120
+Thabo needs the Project Admin role.
+
+11
+00:00:26,120 --> 00:00:29,100
+The goal: the right people are asked, by a date.
+
+12
+00:00:29,100 --> 00:00:30,400
+Let's do it together.
+
+13
+00:00:31,800 --> 00:00:34,130
+First, we open the survey you designed.
+
+14
+00:00:35,530 --> 00:00:38,660
+Next, we choose who answers: people, global roles,
+
+15
+00:00:38,660 --> 00:00:40,660
+models or projects; and by when.
+
+16
+00:00:42,060 --> 00:00:45,730
+And finally, we press Send: it reaches them in their task list
+
+17
+00:00:45,730 --> 00:00:46,560
+and by a link.
+
+18
+00:00:50,690 --> 00:00:51,920
+That's all it takes.
+
+19
+00:00:51,920 --> 00:00:54,260
+The right people are asked, by a date.
+
+20
+00:00:54,260 --> 00:00:57,830
+Every field on this screen is explained on this task's own
+
+21
+00:00:57,830 --> 00:00:59,060
+page on the website.
+
+22
+00:00:59,060 --> 00:00:59,800
+EA Explorer.
+
+23
+00:00:59,800 --> 00:01:03,300
+Architecture you can trust, and decisions you can defend.

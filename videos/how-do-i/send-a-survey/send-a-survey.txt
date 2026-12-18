@@ -1,0 +1,17 @@
+TITLE: How do I send a survey | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Surveys and maturity
+
+DESCRIPTION:
+To people, global roles, models or projects, by a date.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/send-a-survey.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to send a survey. Why does it matter? Sending a survey to people, roles, models or projects puts it in their task list with a link, so it reaches exactly those who should answer.
+In TOGAF terms: The Preliminary phase and the architecture capability: gathering what people know and judging the maturity of the practice. Thabo needs the Project Admin role. The goal: the right people are asked, by a date. Let's do it together.
+First, we open the survey you designed.
+Next, we choose who answers: people, global roles, models or projects; and by when.
+And finally, we press Send: it reaches them in their task list and by a link.
+That's all it takes. The right people are asked, by a date. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

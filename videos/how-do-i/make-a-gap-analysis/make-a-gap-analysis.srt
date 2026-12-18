@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,540
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,540 --> 00:00:05,430
+needs to make a gap analysis.
+
+3
+00:00:05,430 --> 00:00:06,670
+Why does it matter?
+
+4
+00:00:06,670 --> 00:00:10,580
+Gap analysis is the bridge from target architecture to plan,
+
+5
+00:00:10,580 --> 00:00:12,860
+in ADM phase E: what must be added,
+
+6
+00:00:12,860 --> 00:00:16,640
+changed or removed to get from the baseline to the target.
+
+7
+00:00:17,640 --> 00:00:19,850
+Each gap can become a work package.
+
+8
+00:00:19,850 --> 00:00:23,460
+In TOGAF terms: Phase E, Opportunities and Solutions (gap
+
+9
+00:00:23,460 --> 00:00:25,550
+analysis is also used in B to D).
+
+10
+00:00:25,550 --> 00:00:29,090
+Thabo needs a role on the project (Architect or higher),
+
+11
+00:00:29,090 --> 00:00:30,930
+unless a step says otherwise.
+
+12
+00:00:30,930 --> 00:00:34,600
+The goal: the differences between today and the target are
+
+13
+00:00:34,600 --> 00:00:35,990
+listed, ready to plan.
+
+14
+00:00:35,990 --> 00:00:37,320
+Let's do it together.
+
+15
+00:00:38,720 --> 00:00:41,060
+First, we open the project, Gaps.
+
+16
+00:00:42,950 --> 00:00:44,950
+Next, we press New gap analysis:
+
+17
+00:00:44,950 --> 00:00:48,090
+pick the baseline and the target (models or tags).
+
+18
+00:00:49,490 --> 00:00:53,190
+And finally, we press Save as a gap analysis; read the gaps.
+
+19
+00:00:57,310 --> 00:00:58,300
+And there it is.
+
+20
+00:00:58,300 --> 00:01:01,750
+The differences between today and the target are listed,
+
+21
+00:01:01,750 --> 00:01:02,620
+ready to plan.
+
+22
+00:01:02,620 --> 00:01:06,190
+Every field on this screen is explained on this task's own
+
+23
+00:01:06,190 --> 00:01:07,430
+page on the website.
+
+24
+00:01:07,430 --> 00:01:10,450
+EA Explorer: open-source enterprise architecture,
+
+25
+00:01:10,450 --> 00:01:11,620
+ready when you are.

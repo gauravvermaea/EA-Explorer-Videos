@@ -1,0 +1,17 @@
+TITLE: How do I make a gap analysis | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Compare a baseline with a target and keep the gaps.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/make-a-gap-analysis.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to make a gap analysis. Why does it matter? Gap analysis is the bridge from target architecture to plan, in ADM phase E: what must be added, changed or removed to get from the baseline to the target.
+Each gap can become a work package. In TOGAF terms: Phase E, Opportunities and Solutions (gap analysis is also used in B to D). Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: the differences between today and the target are listed, ready to plan. Let's do it together.
+First, we open the project, Gaps.
+Next, we press New gap analysis: pick the baseline and the target (models or tags).
+And finally, we press Save as a gap analysis; read the gaps.
+And there it is. The differences between today and the target are listed, ready to plan. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

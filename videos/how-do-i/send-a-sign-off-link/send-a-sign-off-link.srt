@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,400
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,400 --> 00:00:05,760
+needs to send someone a sign-off link.
+
+3
+00:00:05,760 --> 00:00:06,940
+Why does it matter?
+
+4
+00:00:06,940 --> 00:00:10,610
+Approvers are busy and rarely browse a project to find what
+
+5
+00:00:10,610 --> 00:00:11,540
+waits for them.
+
+6
+00:00:12,540 --> 00:00:14,750
+A direct link, pasted into your email,
+
+7
+00:00:14,750 --> 00:00:18,290
+takes them straight to the right deliverable's sign-off after
+
+8
+00:00:18,290 --> 00:00:21,310
+they sign in, which shortens the wait for approvals.
+
+9
+00:00:21,310 --> 00:00:23,640
+In TOGAF terms: Architecture governance:
+
+10
+00:00:23,640 --> 00:00:25,090
+approval of deliverables.
+
+11
+00:00:25,090 --> 00:00:28,580
+The goal: an approver gets a link straight to what they must
+
+12
+00:00:28,580 --> 00:00:29,040
+approve.
+
+13
+00:00:29,040 --> 00:00:30,260
+Let's do it together.
+
+14
+00:00:31,660 --> 00:00:34,030
+First, we open the deliverable's sign-off.
+
+15
+00:00:35,430 --> 00:00:38,180
+Next, we press Link to this sign-off: copy it.
+
+16
+00:00:42,160 --> 00:00:45,370
+And finally, we send it; they open it after signing in.
+
+17
+00:00:46,970 --> 00:00:47,270
+Done!
+
+18
+00:00:47,270 --> 00:00:50,860
+An approver gets a link straight to what they must approve.
+
+19
+00:00:50,860 --> 00:00:54,390
+Every field on this screen is explained on this task's own
+
+20
+00:00:54,390 --> 00:00:55,610
+page on the website.
+
+21
+00:00:55,610 --> 00:00:58,590
+EA Explorer: open-source enterprise architecture,
+
+22
+00:00:58,590 --> 00:00:59,750
+ready when you are.

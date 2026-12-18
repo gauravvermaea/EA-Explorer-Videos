@@ -1,0 +1,17 @@
+TITLE: How do I send someone a sign-off link | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A link a stakeholder opens to sign off.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/send-a-sign-off-link.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to send someone a sign-off link. Why does it matter? Approvers are busy and rarely browse a project to find what waits for them.
+A direct link, pasted into your email, takes them straight to the right deliverable's sign-off after they sign in, which shortens the wait for approvals. In TOGAF terms: Architecture governance: approval of deliverables. The goal: an approver gets a link straight to what they must approve. Let's do it together.
+First, we open the deliverable's sign-off.
+Next, we press Link to this sign-off: copy it.
+And finally, we send it; they open it after signing in.
+Done! An approver gets a link straight to what they must approve. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

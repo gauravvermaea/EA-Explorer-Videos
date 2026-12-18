@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:04,250
+Fatima, an industry specialist, needs to promote a model to
+
+2
+00:00:04,250 --> 00:00:04,990
+the library.
+
+3
+00:00:04,990 --> 00:00:06,170
+Why does it matter?
+
+4
+00:00:06,170 --> 00:00:09,690
+Promoting makes a library copy of your model, as a draft,
+
+5
+00:00:09,690 --> 00:00:11,490
+to be published after review.
+
+6
+00:00:12,490 --> 00:00:15,990
+It is how good work becomes a starting point for others.
+
+7
+00:00:15,990 --> 00:00:18,550
+In TOGAF terms: The Enterprise Continuum:
+
+8
+00:00:18,550 --> 00:00:21,920
+moving from generic and industry architectures to your
+
+9
+00:00:21,920 --> 00:00:25,170
+organisation's own, and back as reusable references.
+
+10
+00:00:25,170 --> 00:00:28,110
+Fatima needs the Model Admin role on the model.
+
+11
+00:00:28,110 --> 00:00:31,920
+The goal: your model is offered to everyone as a reference or
+
+12
+00:00:31,920 --> 00:00:32,480
+template.
+
+13
+00:00:32,480 --> 00:00:33,790
+Let's do it together.
+
+14
+00:00:35,190 --> 00:00:37,830
+First, we open Model Admin, then Wizards,
+
+15
+00:00:37,830 --> 00:00:39,310
+Promote to the library.
+
+16
+00:00:45,240 --> 00:00:48,680
+Next, we pick the model; give it a library name and kind
+
+17
+00:00:48,680 --> 00:00:50,150
+(reference or template).
+
+18
+00:00:51,550 --> 00:00:55,200
+And finally, we press Promote; a Library Admin approves it.
+
+19
+00:00:59,290 --> 00:00:59,600
+Done!
+
+20
+00:00:59,600 --> 00:01:03,440
+Your model is offered to everyone as a reference or template.
+
+21
+00:01:03,440 --> 00:01:07,090
+Every field on this screen is explained on this task's own
+
+22
+00:01:07,090 --> 00:01:08,350
+page on the website.
+
+23
+00:01:08,350 --> 00:01:09,110
+EA Explorer.
+
+24
+00:01:09,110 --> 00:01:12,690
+Architecture you can trust, and decisions you can defend.

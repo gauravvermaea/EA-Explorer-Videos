@@ -1,0 +1,17 @@
+TITLE: How do I promote a model to the library | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Industry models
+
+DESCRIPTION:
+Offer a model to everyone as a reference or template.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/promote-a-model-to-the-library.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Fatima, an industry specialist, needs to promote a model to the library. Why does it matter? Promoting makes a library copy of your model, as a draft, to be published after review.
+It is how good work becomes a starting point for others. In TOGAF terms: The Enterprise Continuum: moving from generic and industry architectures to your organisation's own, and back as reusable references. Fatima needs the Model Admin role on the model. The goal: your model is offered to everyone as a reference or template. Let's do it together.
+First, we open Model Admin, then Wizards, Promote to the library.
+Next, we pick the model; give it a library name and kind (reference or template).
+And finally, we press Promote; a Library Admin approves it.
+Done! Your model is offered to everyone as a reference or template. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

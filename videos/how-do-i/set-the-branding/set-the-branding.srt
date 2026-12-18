@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,970
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,970 --> 00:00:05,040
+needs to set the logo and themes.
+
+3
+00:00:05,040 --> 00:00:06,220
+Why does it matter?
+
+4
+00:00:06,220 --> 00:00:09,660
+Your logo and colours make the tool feel like your own.
+
+5
+00:00:10,660 --> 00:00:14,590
+People can still choose the standard look if a theme is hard
+
+6
+00:00:14,590 --> 00:00:15,110
+to read.
+
+7
+00:00:15,110 --> 00:00:17,400
+In TOGAF terms: Outside the method:
+
+8
+00:00:17,400 --> 00:00:21,190
+this keeps the tool that holds the Architecture Repository
+
+9
+00:00:21,190 --> 00:00:21,720
+running.
+
+10
+00:00:21,720 --> 00:00:24,730
+Kagiso needs the Super Admin or IT Admin role.
+
+11
+00:00:24,730 --> 00:00:28,320
+The goal: EA Explorer carries your organisation's look.
+
+12
+00:00:28,320 --> 00:00:29,700
+Let's do it together.
+
+13
+00:00:31,100 --> 00:00:34,640
+First, we open System Admin, then Settings, then Branding.
+
+14
+00:00:42,210 --> 00:00:45,090
+Next, we upload the logo; pick or make a theme.
+
+15
+00:00:46,490 --> 00:00:49,660
+And finally, we press Save; people can still choose the
+
+16
+00:00:49,660 --> 00:00:50,460
+standard look.
+
+17
+00:00:52,060 --> 00:00:52,940
+And that's it.
+
+18
+00:00:52,940 --> 00:00:55,790
+EA Explorer carries your organisation's look.
+
+19
+00:00:55,790 --> 00:00:59,450
+Every field on this screen is explained on this task's own
+
+20
+00:00:59,450 --> 00:01:00,720
+page on the website.
+
+21
+00:01:00,720 --> 00:01:04,380
+EA Explorer: less copying between spreadsheets and slides,
+
+22
+00:01:04,380 --> 00:01:06,090
+and more real architecture.

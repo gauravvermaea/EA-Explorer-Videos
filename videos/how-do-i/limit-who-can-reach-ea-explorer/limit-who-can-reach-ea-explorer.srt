@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,100
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,100 --> 00:00:05,800
+needs to limit who can reach EA Explorer.
+
+3
+00:00:05,800 --> 00:00:07,050
+Why does it matter?
+
+4
+00:00:07,050 --> 00:00:10,860
+An allow list limits which network addresses may reach the
+
+5
+00:00:10,860 --> 00:00:14,810
+site, the sign-in pages, the admin screens or the AI server.
+
+6
+00:00:15,810 --> 00:00:19,710
+It is a strong extra layer of protection where the repository
+
+7
+00:00:19,710 --> 00:00:21,510
+holds sensitive information.
+
+8
+00:00:21,510 --> 00:00:23,750
+In TOGAF terms: Outside the method:
+
+9
+00:00:23,750 --> 00:00:26,820
+this protects the repository and who reaches it.
+
+10
+00:00:26,820 --> 00:00:29,760
+Kagiso needs the Super Admin or IT Admin role,
+
+11
+00:00:29,760 --> 00:00:33,540
+and the addresses or ranges your people come from The goal:
+
+12
+00:00:33,540 --> 00:00:36,740
+only the networks you trust can reach EA Explorer.
+
+13
+00:00:36,740 --> 00:00:38,080
+Let's do it together.
+
+14
+00:00:39,480 --> 00:00:43,360
+First, we open System Admin, then Security, Allowed addresses.
+
+15
+00:00:49,520 --> 00:00:53,090
+Next, each place has its own list: site (everything),
+
+16
+00:00:53,090 --> 00:00:56,650
+signin (the sign-in pages), admin (System Admin), mcp
+
+17
+00:01:04,810 --> 00:01:08,500
+And finally, we add an address or range with a name and why,
+
+18
+00:01:08,500 --> 00:01:09,110
+then Save.
+
+19
+00:01:09,110 --> 00:01:11,450
+It applies at once, without a restart.
+
+20
+00:01:13,050 --> 00:01:13,360
+Done!
+
+21
+00:01:13,360 --> 00:01:16,450
+Only the networks you trust can reach EA Explorer.
+
+22
+00:01:16,450 --> 00:01:20,040
+Every field on this screen is explained on this task's own
+
+23
+00:01:20,040 --> 00:01:21,280
+page on the website.
+
+24
+00:01:21,280 --> 00:01:24,870
+That's EA Explorer: from the first question to the board's
+
+25
+00:01:24,870 --> 00:01:26,540
+decision, all in one place.

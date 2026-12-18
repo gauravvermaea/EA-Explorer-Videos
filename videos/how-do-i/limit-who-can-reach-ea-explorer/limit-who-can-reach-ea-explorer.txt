@@ -1,0 +1,17 @@
+TITLE: How do I limit who can reach EA Explorer | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Security
+
+DESCRIPTION:
+IP allow lists: only the addresses you list may reach EA Explorer, its sign-in pages, System Admin, the AI connector or the machine port.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/limit-who-can-reach-ea-explorer.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to limit who can reach EA Explorer. Why does it matter? An allow list limits which network addresses may reach the site, the sign-in pages, the admin screens or the AI server.
+It is a strong extra layer of protection where the repository holds sensitive information. In TOGAF terms: Outside the method: this protects the repository and who reaches it. Kagiso needs the Super Admin or IT Admin role, and the addresses or ranges your people come from The goal: only the networks you trust can reach EA Explorer. Let's do it together.
+First, we open System Admin, then Security, Allowed addresses.
+Next, each place has its own list: site (everything), signin (the sign-in pages), admin (System Admin), mcp
+And finally, we add an address or range with a name and why, then Save. It applies at once, without a restart.
+Done! Only the networks you trust can reach EA Explorer. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

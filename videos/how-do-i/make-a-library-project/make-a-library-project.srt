@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,570
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,570 --> 00:00:05,690
+needs to make a library project.
+
+3
+00:00:05,690 --> 00:00:06,940
+Why does it matter?
+
+4
+00:00:06,940 --> 00:00:09,980
+A library project holds content worth reusing:
+
+5
+00:00:09,980 --> 00:00:14,080
+an organisation's standard principles, deliverables or set-up.
+
+6
+00:00:15,080 --> 00:00:19,140
+Making a project a library project lets new projects copy from
+
+7
+00:00:19,140 --> 00:00:19,340
+it.
+
+8
+00:00:19,340 --> 00:00:22,160
+In TOGAF terms: The ADM itself: the phases,
+
+9
+00:00:22,160 --> 00:00:26,150
+steps, deliverables and sign-offs of an architecture project.
+
+10
+00:00:26,150 --> 00:00:28,450
+Thabo needs the Library Admin role.
+
+11
+00:00:28,450 --> 00:00:32,310
+The goal: other projects can start from this one's content.
+
+12
+00:00:32,310 --> 00:00:33,690
+Let's do it together.
+
+13
+00:00:35,090 --> 00:00:38,620
+First, we open Project Admin, then Project library,
+
+14
+00:00:38,620 --> 00:00:40,910
+Make a project a library project.
+
+15
+00:00:43,690 --> 00:00:46,890
+Next, we pick the project; give the library name; Make.
+
+16
+00:00:48,290 --> 00:00:51,980
+And finally, to stop it later: no longer a library project,
+
+17
+00:00:51,980 --> 00:00:52,860
+with a reason.
+
+18
+00:00:56,950 --> 00:00:57,810
+And that's it.
+
+19
+00:00:57,810 --> 00:01:00,830
+Other projects can start from this one's content.
+
+20
+00:01:00,830 --> 00:01:04,400
+Every field on this screen is explained on this task's own
+
+21
+00:01:04,400 --> 00:01:05,630
+page on the website.
+
+22
+00:01:05,630 --> 00:01:08,650
+EA Explorer: open-source enterprise architecture,
+
+23
+00:01:08,650 --> 00:01:09,820
+ready when you are.

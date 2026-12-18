@@ -1,0 +1,17 @@
+TITLE: How do I make a library project | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A project others copy content from when they start.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/make-a-library-project.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to make a library project. Why does it matter? A library project holds content worth reusing: an organisation's standard principles, deliverables or set-up.
+Making a project a library project lets new projects copy from it. In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. Thabo needs the Library Admin role. The goal: other projects can start from this one's content. Let's do it together.
+First, we open Project Admin, then Project library, Make a project a library project.
+Next, we pick the project; give the library name; Make.
+And finally, to stop it later: no longer a library project, with a reason.
+And that's it. Other projects can start from this one's content. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

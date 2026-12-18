@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,000
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,000 --> 00:00:05,330
+needs to import settings from a file.
+
+3
+00:00:05,330 --> 00:00:06,530
+Why does it matter?
+
+4
+00:00:06,530 --> 00:00:09,750
+Importing settings saves setting up a site by hand.
+
+5
+00:00:10,750 --> 00:00:14,210
+Every difference is shown first; you tick what to take; a
+
+6
+00:00:14,210 --> 00:00:16,950
+safety copy is kept so Undo puts things back.
+
+7
+00:00:16,950 --> 00:00:19,070
+In TOGAF terms: Outside the method:
+
+8
+00:00:19,070 --> 00:00:22,600
+this keeps the tool that holds the Architecture Repository
+
+9
+00:00:22,600 --> 00:00:23,080
+running.
+
+10
+00:00:23,080 --> 00:00:25,150
+Kagiso needs the Super Admin role.
+
+11
+00:00:25,150 --> 00:00:27,760
+The goal: another site's settings are here,
+
+12
+00:00:27,760 --> 00:00:30,010
+after you have seen every difference.
+
+13
+00:00:30,010 --> 00:00:31,280
+Let's do it together.
+
+14
+00:00:32,680 --> 00:00:36,880
+First, we open System Admin, then Settings import and export,
+
+15
+00:00:36,880 --> 00:00:37,370
+Import.
+
+16
+00:00:40,290 --> 00:00:43,010
+Next, we choose the file; read every difference.
+
+17
+00:00:44,410 --> 00:00:47,120
+And finally, we tick what to take; Import.
+
+18
+00:00:47,120 --> 00:00:49,760
+A safety copy is kept; Undo puts it back.
+
+19
+00:00:54,470 --> 00:00:55,610
+That's all it takes.
+
+20
+00:00:55,610 --> 00:00:57,500
+Another site's settings are here,
+
+21
+00:00:57,500 --> 00:00:59,620
+after you have seen every difference.
+
+22
+00:00:59,620 --> 00:01:02,930
+Every field on this screen is explained on this task's own
+
+23
+00:01:02,930 --> 00:01:04,070
+page on the website.
+
+24
+00:01:04,070 --> 00:01:07,390
+That's EA Explorer: from the first question to the board's
+
+25
+00:01:07,390 --> 00:01:08,930
+decision, all in one place.

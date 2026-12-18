@@ -1,0 +1,17 @@
+TITLE: How do I import settings from a file | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Take the settings you tick from another site, seeing every difference first.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/import-settings.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to import settings from a file. Why does it matter? Importing settings saves setting up a site by hand.
+Every difference is shown first; you tick what to take; a safety copy is kept so Undo puts things back. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin role. The goal: another site's settings are here, after you have seen every difference. Let's do it together.
+First, we open System Admin, then Settings import and export, Import.
+Next, we choose the file; read every difference.
+And finally, we tick what to take; Import. A safety copy is kept; Undo puts it back.
+That's all it takes. Another site's settings are here, after you have seen every difference. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

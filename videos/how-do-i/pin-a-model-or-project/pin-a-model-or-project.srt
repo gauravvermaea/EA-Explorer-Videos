@@ -1,0 +1,71 @@
+1
+00:00:00,600 --> 00:00:02,760
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,760 --> 00:00:04,620
+needs to pin a model or project.
+
+3
+00:00:04,620 --> 00:00:05,730
+Why does it matter?
+
+4
+00:00:05,730 --> 00:00:09,230
+Pinning keeps the models and projects you work on at the top
+
+5
+00:00:09,230 --> 00:00:12,730
+of your lists and the menu, so you go straight to your work.
+
+6
+00:00:13,730 --> 00:00:16,320
+In TOGAF terms: General use of the tool,
+
+7
+00:00:16,320 --> 00:00:19,500
+across every part of the Architecture Repository.
+
+8
+00:00:19,500 --> 00:00:22,480
+The goal: what you use most is always at hand.
+
+9
+00:00:22,480 --> 00:00:23,840
+Let's do it together.
+
+10
+00:00:25,240 --> 00:00:28,790
+First, we open Architecture Work, then Recent and pinned.
+
+11
+00:00:32,720 --> 00:00:35,830
+Next, we click the pin beside a model or project.
+
+12
+00:00:37,230 --> 00:00:40,260
+And finally, it stays at the top until you unpin it.
+
+13
+00:00:41,860 --> 00:00:43,100
+That's all it takes.
+
+14
+00:00:43,100 --> 00:00:45,340
+What you use most is always at hand.
+
+15
+00:00:45,340 --> 00:00:48,940
+Every field on this screen is explained on this task's own
+
+16
+00:00:48,940 --> 00:00:50,180
+page on the website.
+
+17
+00:00:50,180 --> 00:00:53,780
+EA Explorer: less copying between spreadsheets and slides,
+
+18
+00:00:53,780 --> 00:00:55,450
+and more real architecture.

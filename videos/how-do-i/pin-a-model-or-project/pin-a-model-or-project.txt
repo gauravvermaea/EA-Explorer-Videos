@@ -1,0 +1,17 @@
+TITLE: How do I pin a model or project | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Getting around
+
+DESCRIPTION:
+Keep the ones you use at the top of your lists and the menu.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/pin-a-model-or-project.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to pin a model or project. Why does it matter? Pinning keeps the models and projects you work on at the top of your lists and the menu, so you go straight to your work.
+In TOGAF terms: General use of the tool, across every part of the Architecture Repository. The goal: what you use most is always at hand. Let's do it together.
+First, we open Architecture Work, then Recent and pinned.
+Next, we click the pin beside a model or project.
+And finally, it stays at the top until you unpin it.
+That's all it takes. What you use most is always at hand. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

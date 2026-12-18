@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,900
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,900 --> 00:00:05,130
+needs to compare business scenarios.
+
+3
+00:00:05,130 --> 00:00:06,310
+Why does it matter?
+
+4
+00:00:06,310 --> 00:00:10,090
+Scenario planning describes two or more possible targets from
+
+5
+00:00:10,090 --> 00:00:11,580
+the same starting point.
+
+6
+00:00:12,580 --> 00:00:16,340
+Comparing them shows what each changes, costs and risks,
+
+7
+00:00:16,340 --> 00:00:18,630
+so the choice is made on evidence.
+
+8
+00:00:18,630 --> 00:00:22,320
+In TOGAF terms: Business scenarios and option analysis,
+
+9
+00:00:22,320 --> 00:00:24,070
+used in phases A, B and E.
+
+10
+00:00:24,070 --> 00:00:28,040
+The goal: possible futures are compared side by side before
+
+11
+00:00:28,040 --> 00:00:28,980
+one is chosen.
+
+12
+00:00:28,980 --> 00:00:30,390
+Let's do it together.
+
+13
+00:00:31,790 --> 00:00:35,550
+First, we open the project, Architecture, then Scenarios.
+
+14
+00:00:39,310 --> 00:00:41,690
+Next, we pick the scenarios to compare.
+
+15
+00:00:43,090 --> 00:00:46,000
+And finally, we read the differences and their scores.
+
+16
+00:00:47,600 --> 00:00:47,920
+Done!
+
+17
+00:00:47,920 --> 00:00:51,560
+Possible futures are compared side by side before one is
+
+18
+00:00:51,560 --> 00:00:52,010
+chosen.
+
+19
+00:00:52,010 --> 00:00:55,780
+Every field on this screen is explained on this task's own
+
+20
+00:00:55,780 --> 00:00:57,080
+page on the website.
+
+21
+00:00:57,080 --> 00:01:00,260
+EA Explorer: open-source enterprise architecture,
+
+22
+00:01:00,260 --> 00:01:01,490
+ready when you are.

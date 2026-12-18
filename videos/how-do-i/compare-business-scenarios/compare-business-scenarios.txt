@@ -1,0 +1,17 @@
+TITLE: How do I compare business scenarios | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Options for the future, side by side, in a project with a scenario model.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/compare-business-scenarios.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to compare business scenarios. Why does it matter? Scenario planning describes two or more possible targets from the same starting point.
+Comparing them shows what each changes, costs and risks, so the choice is made on evidence. In TOGAF terms: Business scenarios and option analysis, used in phases A, B and E. The goal: possible futures are compared side by side before one is chosen. Let's do it together.
+First, we open the project, Architecture, then Scenarios.
+Next, we pick the scenarios to compare.
+And finally, we read the differences and their scores.
+Done! Possible futures are compared side by side before one is chosen. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

@@ -1,0 +1,17 @@
+TITLE: How do I start a blank project | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+A new project with nothing set up yet.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/start-a-blank-project.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to start a blank project. Why does it matter? A blank project lets you set up exactly what you need when no template fits, choosing the ADM phases and deliverables yourself.
+In TOGAF terms: The ADM itself: the phases, steps, deliverables and sign-offs of an architecture project. Thabo needs the Project Admin or Super Admin role. The goal: a project with nothing set up, for work no template fits. Let's do it together.
+First, we open Project Admin, then Wizards, then Blank project.
+Next, we fill in Basics, then each step you need.
+And finally, we press Review; finish.
+And we're done. A project with nothing set up, for work no template fits. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

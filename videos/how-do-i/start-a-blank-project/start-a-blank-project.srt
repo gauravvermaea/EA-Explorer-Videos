@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,460
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,460 --> 00:00:05,430
+needs to start a blank project.
+
+3
+00:00:05,430 --> 00:00:06,640
+Why does it matter?
+
+4
+00:00:06,640 --> 00:00:10,520
+A blank project lets you set up exactly what you need when no
+
+5
+00:00:10,520 --> 00:00:14,020
+template fits, choosing the ADM phases and deliverables
+
+6
+00:00:14,020 --> 00:00:14,590
+yourself.
+
+7
+00:00:15,590 --> 00:00:18,580
+In TOGAF terms: The ADM itself: the phases,
+
+8
+00:00:18,580 --> 00:00:22,820
+steps, deliverables and sign-offs of an architecture project.
+
+9
+00:00:22,820 --> 00:00:26,290
+Thabo needs the Project Admin or Super Admin role.
+
+10
+00:00:26,290 --> 00:00:29,070
+The goal: a project with nothing set up,
+
+11
+00:00:29,070 --> 00:00:30,880
+for work no template fits.
+
+12
+00:00:30,880 --> 00:00:32,340
+Let's do it together.
+
+13
+00:00:33,740 --> 00:00:36,630
+First, we open Project Admin, then Wizards,
+
+14
+00:00:36,630 --> 00:00:37,910
+then Blank project.
+
+15
+00:00:39,530 --> 00:00:42,190
+Next, we fill in Basics, then each step you need.
+
+16
+00:00:43,590 --> 00:00:45,890
+And finally, we press Review; finish.
+
+17
+00:00:47,490 --> 00:00:48,410
+And we're done.
+
+18
+00:00:48,410 --> 00:00:51,930
+A project with nothing set up, for work no template fits.
+
+19
+00:00:51,930 --> 00:00:55,510
+Every field on this screen is explained on this task's own
+
+20
+00:00:55,510 --> 00:00:56,740
+page on the website.
+
+21
+00:00:56,740 --> 00:00:57,480
+EA Explorer.
+
+22
+00:00:57,480 --> 00:01:00,990
+Architecture you can trust, and decisions you can defend.

@@ -1,0 +1,16 @@
+TITLE: How do I unlock a model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Let changes in again after a lock.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/unlock-a-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to unlock a model. Why does it matter? A lock is meant to be short: during a review, a merge or an audit.
+When that moment has passed, unlocking lets architects carry on where they stopped; nothing they had in progress is lost, and the lock and its reason stay in the model's history. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Admin role on the model. The goal: a locked model can be changed again. Let's do it together.
+First, we open Model Admin, then Wizards, Lock or unlock, and pick the locked model.
+And finally, we press Unlock.
+Done! A locked model can be changed again. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

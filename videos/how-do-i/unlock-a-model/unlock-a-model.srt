@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,800
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,800 --> 00:00:05,270
+needs to unlock a model.
+
+3
+00:00:05,270 --> 00:00:06,440
+Why does it matter?
+
+4
+00:00:06,440 --> 00:00:09,200
+A lock is meant to be short: during a review,
+
+5
+00:00:09,200 --> 00:00:10,430
+a merge or an audit.
+
+6
+00:00:11,430 --> 00:00:14,830
+When that moment has passed, unlocking lets architects carry
+
+7
+00:00:14,830 --> 00:00:18,230
+on where they stopped; nothing they had in progress is lost,
+
+8
+00:00:18,230 --> 00:00:21,400
+and the lock and its reason stay in the model's history.
+
+9
+00:00:21,400 --> 00:00:24,920
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+10
+00:00:24,920 --> 00:00:27,470
+Repository: the models at strategic, segment,
+
+11
+00:00:27,470 --> 00:00:29,340
+capability and transition levels.
+
+12
+00:00:29,340 --> 00:00:32,000
+Pieter needs the Model Admin role on the model.
+
+13
+00:00:32,000 --> 00:00:34,610
+The goal: a locked model can be changed again.
+
+14
+00:00:34,610 --> 00:00:35,800
+Let's do it together.
+
+15
+00:00:37,200 --> 00:00:40,850
+First, we open Model Admin, then Wizards, Lock or unlock,
+
+16
+00:00:40,850 --> 00:00:42,520
+and pick the locked model.
+
+17
+00:00:48,330 --> 00:00:50,250
+And finally, we press Unlock.
+
+18
+00:00:54,330 --> 00:00:54,640
+Done!
+
+19
+00:00:54,640 --> 00:00:56,910
+A locked model can be changed again.
+
+20
+00:00:56,910 --> 00:01:00,550
+Every field on this screen is explained on this task's own
+
+21
+00:01:00,550 --> 00:01:01,810
+page on the website.
+
+22
+00:01:01,810 --> 00:01:05,580
+EA Explorer: your whole architecture practice, in one place.
+
+23
+00:01:05,580 --> 00:01:08,220
+Open source, and built for the whole team.

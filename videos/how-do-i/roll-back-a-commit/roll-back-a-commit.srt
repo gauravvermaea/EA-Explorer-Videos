@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,650
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,650 --> 00:00:05,290
+needs to roll back a commit.
+
+3
+00:00:05,290 --> 00:00:06,410
+Why does it matter?
+
+4
+00:00:06,410 --> 00:00:08,520
+When a commit was wrong (a bad load,
+
+5
+00:00:08,520 --> 00:00:12,160
+a mistaken bulk change), rolling it back undoes all of it as a
+
+6
+00:00:12,160 --> 00:00:15,680
+new commit, so the history shows both what happened and that
+
+7
+00:00:15,680 --> 00:00:16,500
+it was undone.
+
+8
+00:00:17,500 --> 00:00:19,720
+In TOGAF terms: Phases B, C and D:
+
+9
+00:00:19,720 --> 00:00:23,240
+recording the building blocks and relationships of the
+
+10
+00:00:23,240 --> 00:00:25,460
+baseline and target architectures.
+
+11
+00:00:25,460 --> 00:00:28,200
+Pieter needs the Committer role or higher.
+
+12
+00:00:28,200 --> 00:00:30,490
+The goal: a whole commit is undone.
+
+13
+00:00:30,490 --> 00:00:31,860
+Let's do it together.
+
+14
+00:00:33,260 --> 00:00:35,400
+First, we open the model's History.
+
+15
+00:00:39,400 --> 00:00:42,970
+Next, we open the commit; Changed since this commit shows what
+
+16
+00:00:42,970 --> 00:00:43,610
+came after.
+
+17
+00:00:47,520 --> 00:00:50,150
+And finally, we press Roll back; confirm.
+
+18
+00:00:54,230 --> 00:00:55,490
+That's all it takes.
+
+19
+00:00:55,490 --> 00:00:57,070
+A whole commit is undone.
+
+20
+00:00:57,070 --> 00:01:00,730
+Every field on this screen is explained on this task's own
+
+21
+00:01:00,730 --> 00:01:01,990
+page on the website.
+
+22
+00:01:01,990 --> 00:01:02,750
+EA Explorer.
+
+23
+00:01:02,750 --> 00:01:06,350
+Architecture you can trust, and decisions you can defend.

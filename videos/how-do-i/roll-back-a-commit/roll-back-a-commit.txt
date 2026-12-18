@@ -1,0 +1,17 @@
+TITLE: How do I roll back a commit | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Undo a whole commit, as a new commit that puts things back.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/roll-back-a-commit.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to roll back a commit. Why does it matter? When a commit was wrong (a bad load, a mistaken bulk change), rolling it back undoes all of it as a new commit, so the history shows both what happened and that it was undone.
+In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Pieter needs the Committer role or higher. The goal: a whole commit is undone. Let's do it together.
+First, we open the model's History.
+Next, we open the commit; Changed since this commit shows what came after.
+And finally, we press Roll back; confirm.
+That's all it takes. A whole commit is undone. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

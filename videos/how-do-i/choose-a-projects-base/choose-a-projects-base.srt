@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,390
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,390 --> 00:00:05,440
+needs to choose a project's base.
+
+3
+00:00:05,440 --> 00:00:06,620
+Why does it matter?
+
+4
+00:00:06,620 --> 00:00:09,030
+The base is what the project builds on:
+
+5
+00:00:09,030 --> 00:00:11,510
+the models and the tag each is taken at.
+
+6
+00:00:12,510 --> 00:00:15,900
+Starting from a tagged moment means the baseline does not
+
+7
+00:00:15,900 --> 00:00:19,410
+shift under the project while others keep changing the live
+
+8
+00:00:19,410 --> 00:00:19,770
+model.
+
+9
+00:00:19,770 --> 00:00:23,040
+In TOGAF terms: The baseline the ADM phases start from,
+
+10
+00:00:23,040 --> 00:00:24,400
+taken at a fixed point.
+
+11
+00:00:24,400 --> 00:00:27,560
+Thabo needs the Project Admin or Lead Architect role.
+
+12
+00:00:27,560 --> 00:00:30,950
+The goal: the project starts from the right models at the
+
+13
+00:00:30,950 --> 00:00:31,720
+right moment.
+
+14
+00:00:31,720 --> 00:00:32,970
+Let's do it together.
+
+15
+00:00:34,370 --> 00:00:37,360
+First, we open the project, Plan, then Base.
+
+16
+00:00:40,060 --> 00:00:43,050
+Next, we pick each model and the tag it is taken at.
+
+17
+00:00:44,450 --> 00:00:46,280
+And finally, we press Save.
+
+18
+00:00:50,440 --> 00:00:51,620
+That's all it takes.
+
+19
+00:00:51,620 --> 00:00:55,220
+The project starts from the right models at the right moment.
+
+20
+00:00:55,220 --> 00:00:58,640
+Every field on this screen is explained on this task's own
+
+21
+00:00:58,640 --> 00:00:59,820
+page on the website.
+
+22
+00:00:59,820 --> 00:01:02,720
+EA Explorer: open-source enterprise architecture,
+
+23
+00:01:02,720 --> 00:01:03,840
+ready when you are.

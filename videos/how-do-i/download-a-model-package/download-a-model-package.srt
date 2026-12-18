@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,730
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,730 --> 00:00:06,080
+needs to download a model as a package.
+
+3
+00:00:06,080 --> 00:00:07,220
+Why does it matter?
+
+4
+00:00:07,220 --> 00:00:09,990
+A model package holds everything of one model,
+
+5
+00:00:09,990 --> 00:00:13,000
+with or without data, optionally with its history.
+
+6
+00:00:14,000 --> 00:00:17,600
+It is how a model moves between installations or into git,
+
+7
+00:00:17,600 --> 00:00:20,820
+and a simple way to keep a copy before major change.
+
+8
+00:00:20,820 --> 00:00:24,660
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+9
+00:00:24,660 --> 00:00:27,450
+Repository: the models at strategic, segment,
+
+10
+00:00:27,450 --> 00:00:29,500
+capability and transition levels.
+
+11
+00:00:29,500 --> 00:00:31,550
+Pieter needs a role on the model.
+
+12
+00:00:31,550 --> 00:00:35,020
+The goal: a whole model is in one file, to keep or move.
+
+13
+00:00:35,020 --> 00:00:36,320
+Let's do it together.
+
+14
+00:00:37,720 --> 00:00:41,260
+First, we open Model Admin, then Wizards on the model and
+
+15
+00:00:41,260 --> 00:00:42,260
+choose Download.
+
+16
+00:00:48,070 --> 00:00:51,720
+Next, we choose Excel or zip, and without data, with data,
+
+17
+00:00:51,720 --> 00:00:53,290
+or deep with its history.
+
+18
+00:00:54,690 --> 00:00:57,680
+And finally, we press Download, or Put it on git.
+
+19
+00:01:05,090 --> 00:01:06,010
+And we're done.
+
+20
+00:01:06,010 --> 00:01:08,850
+A whole model is in one file, to keep or move.
+
+21
+00:01:08,850 --> 00:01:12,430
+Every field on this screen is explained on this task's own
+
+22
+00:01:12,430 --> 00:01:13,660
+page on the website.
+
+23
+00:01:13,660 --> 00:01:17,230
+That's EA Explorer: from the first question to the board's
+
+24
+00:01:17,230 --> 00:01:18,900
+decision, all in one place.

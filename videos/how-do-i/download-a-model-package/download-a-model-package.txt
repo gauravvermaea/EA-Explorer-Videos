@@ -1,0 +1,17 @@
+TITLE: How do I download a model as a package | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+One file of the whole model, to keep, move or put on git.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/download-a-model-package.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to download a model as a package. Why does it matter? A model package holds everything of one model, with or without data, optionally with its history.
+It is how a model moves between installations or into git, and a simple way to keep a copy before major change. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs a role on the model. The goal: a whole model is in one file, to keep or move. Let's do it together.
+First, we open Model Admin, then Wizards on the model and choose Download.
+Next, we choose Excel or zip, and without data, with data, or deep with its history.
+And finally, we press Download, or Put it on git.
+And we're done. A whole model is in one file, to keep or move. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

@@ -1,0 +1,115 @@
+1
+00:00:00,600 --> 00:00:03,700
+Daniel, a developer in Protea's integration team,
+
+2
+00:00:03,700 --> 00:00:05,920
+needs to revoke a token or API key.
+
+3
+00:00:05,920 --> 00:00:07,130
+Why does it matter?
+
+4
+00:00:07,130 --> 00:00:10,930
+When a token or API key may have leaked (pasted into a chat,
+
+5
+00:00:10,930 --> 00:00:14,350
+left in a script on a shared drive, seen on a screen),
+
+6
+00:00:14,350 --> 00:00:16,760
+or the system that used it is retired,
+
+7
+00:00:16,760 --> 00:00:19,610
+revoking it stops every call with it at once.
+
+8
+00:00:20,610 --> 00:00:24,200
+Nothing else is touched: its owner's other credentials and
+
+9
+00:00:24,200 --> 00:00:25,560
+sign-in go on working.
+
+10
+00:00:25,560 --> 00:00:27,730
+In TOGAF terms: Outside the method:
+
+11
+00:00:27,730 --> 00:00:31,440
+this keeps the repository connected to the systems that feed
+
+12
+00:00:31,440 --> 00:00:34,480
+it, so the Architecture Repository stays current.
+
+13
+00:00:34,480 --> 00:00:36,580
+Before starting: your own: anyone.
+
+14
+00:00:36,580 --> 00:00:40,170
+The goal: a credential can no longer be used, from now on.
+
+15
+00:00:40,170 --> 00:00:41,470
+Let's do it together.
+
+16
+00:00:42,870 --> 00:00:46,370
+First, we open Me, then My tokens and keys for your own,
+
+17
+00:00:46,370 --> 00:00:50,180
+or System Admin, then Machine access for a service account's.
+
+18
+00:00:55,820 --> 00:00:58,600
+Next, we find it by its name and Last used.
+
+19
+00:01:02,530 --> 00:01:04,560
+Then, we choose Revoke and confirm.
+
+20
+00:01:04,560 --> 00:01:07,580
+It cannot be used again, and cannot be brought back.
+
+21
+00:01:08,980 --> 00:01:11,450
+And finally, if a system still needs access,
+
+22
+00:01:11,450 --> 00:01:14,880
+make it a new credential and put the new secret where the old
+
+23
+00:01:14,880 --> 00:01:15,330
+one was.
+
+24
+00:01:16,930 --> 00:01:17,250
+Done!
+
+25
+00:01:17,250 --> 00:01:20,290
+A credential can no longer be used, from now on.
+
+26
+00:01:20,290 --> 00:01:23,970
+Every field on this screen is explained on this task's own
+
+27
+00:01:23,970 --> 00:01:25,240
+page on the website.
+
+28
+00:01:25,240 --> 00:01:28,350
+EA Explorer: open-source enterprise architecture,
+
+29
+00:01:28,350 --> 00:01:29,550
+ready when you are.

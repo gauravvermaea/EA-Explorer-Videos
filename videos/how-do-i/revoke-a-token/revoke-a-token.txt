@@ -1,0 +1,18 @@
+TITLE: How do I revoke a token or API key | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Access for systems
+
+DESCRIPTION:
+Stop a credential at once: every call with it is refused from that moment.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/revoke-a-token.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Daniel, a developer in Protea's integration team, needs to revoke a token or API key. Why does it matter? When a token or API key may have leaked (pasted into a chat, left in a script on a shared drive, seen on a screen), or the system that used it is retired, revoking it stops every call with it at once.
+Nothing else is touched: its owner's other credentials and sign-in go on working. In TOGAF terms: Outside the method: this keeps the repository connected to the systems that feed it, so the Architecture Repository stays current. Before starting: your own: anyone. The goal: a credential can no longer be used, from now on. Let's do it together.
+First, we open Me, then My tokens and keys for your own, or System Admin, then Machine access for a service account's.
+Next, we find it by its name and Last used.
+Then, we choose Revoke and confirm. It cannot be used again, and cannot be brought back.
+And finally, if a system still needs access, make it a new credential and put the new secret where the old one was.
+Done! A credential can no longer be used, from now on. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

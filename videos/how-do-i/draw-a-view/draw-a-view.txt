@@ -1,0 +1,19 @@
+TITLE: How do I draw a view | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+A view drawn in the built-in draw.io with the model's own entities, kept in step with the model.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/draw-a-view.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to draw a view. Why does it matter? Some audiences need a picture arranged for them: a context diagram for a board, a landscape for a workshop.
+A drawn view gives you draw.io's freedom while each shape stays bound to the model, so the picture never drifts from the truth. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. Ravi needs a role on the model; drawing relationships into the model needs Architect or higher. The goal: a diagram laid out by hand, every shape a real entity. Let's do it together.
+First, we open the model, its Views tab. Start a new drawn view (name it; it opens in its own tab), or open any picture
+Next, we drag entities in from the search panel; the shapes use the ArchiMate 4 notation. A shape can be a placeholder until
+Then, lines you draw between entities go into the model as your change, only the relationship types the metamodel allows.
+Now, notes, comments and arrows from draw.io's general shapes never touch the model.
+And finally, save: each save is kept as a version. Export as PNG, SVG, PDF or .drawio.
+That's all it takes. A diagram laid out by hand, every shape a real entity. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

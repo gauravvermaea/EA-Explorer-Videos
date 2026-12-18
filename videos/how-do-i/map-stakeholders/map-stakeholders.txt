@@ -1,0 +1,17 @@
+TITLE: How do I map a project's stakeholders | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Who has power and interest, and how to engage each.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/map-stakeholders.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to map a project's stakeholders. Why does it matter? Stakeholders differ in power and interest.
+Mapping them shows whom to manage closely, keep satisfied, keep informed or simply monitor, which shapes the project's communication. In TOGAF terms: Phase A, Architecture Vision: stakeholder management. Thabo needs a role on the project (Architect or higher), unless a step says otherwise. The goal: you know how to engage each stakeholder. Let's do it together.
+First, we open the project, Stakeholders.
+Next, we set each stakeholder's power and interest.
+And finally, we read the map; plan how to engage each group.
+And there it is. You know how to engage each stakeholder. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

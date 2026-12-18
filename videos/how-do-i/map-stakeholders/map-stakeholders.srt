@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,370
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,370 --> 00:00:05,710
+needs to map a project's stakeholders.
+
+3
+00:00:05,710 --> 00:00:06,880
+Why does it matter?
+
+4
+00:00:06,880 --> 00:00:09,470
+Stakeholders differ in power and interest.
+
+5
+00:00:10,470 --> 00:00:13,020
+Mapping them shows whom to manage closely,
+
+6
+00:00:13,020 --> 00:00:15,940
+keep satisfied, keep informed or simply monitor,
+
+7
+00:00:15,940 --> 00:00:18,430
+which shapes the project's communication.
+
+8
+00:00:18,430 --> 00:00:21,170
+In TOGAF terms: Phase A, Architecture Vision:
+
+9
+00:00:21,170 --> 00:00:22,560
+stakeholder management.
+
+10
+00:00:22,560 --> 00:00:25,970
+Thabo needs a role on the project (Architect or higher),
+
+11
+00:00:25,970 --> 00:00:27,730
+unless a step says otherwise.
+
+12
+00:00:27,730 --> 00:00:30,770
+The goal: you know how to engage each stakeholder.
+
+13
+00:00:30,770 --> 00:00:32,040
+Let's do it together.
+
+14
+00:00:33,440 --> 00:00:36,020
+First, we open the project, Stakeholders.
+
+15
+00:00:38,770 --> 00:00:41,740
+Next, we set each stakeholder's power and interest.
+
+16
+00:00:43,140 --> 00:00:46,680
+And finally, we read the map; plan how to engage each group.
+
+17
+00:00:48,280 --> 00:00:49,280
+And there it is.
+
+18
+00:00:49,280 --> 00:00:51,780
+You know how to engage each stakeholder.
+
+19
+00:00:51,780 --> 00:00:55,410
+Every field on this screen is explained on this task's own
+
+20
+00:00:55,410 --> 00:00:56,660
+page on the website.
+
+21
+00:00:56,660 --> 00:00:59,730
+EA Explorer: open-source enterprise architecture,
+
+22
+00:00:59,730 --> 00:01:00,920
+ready when you are.

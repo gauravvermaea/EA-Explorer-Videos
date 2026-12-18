@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,090
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,090 --> 00:00:05,510
+needs to remove a lost authenticator.
+
+3
+00:00:05,510 --> 00:00:06,760
+Why does it matter?
+
+4
+00:00:06,760 --> 00:00:10,290
+Multi-factor sign-in needs the person's authenticator.
+
+5
+00:00:11,290 --> 00:00:15,100
+When it is lost, removing it from the machine lets them set up
+
+6
+00:00:15,100 --> 00:00:17,060
+a new one at their next sign-in.
+
+7
+00:00:17,060 --> 00:00:19,210
+In TOGAF terms: Outside the method:
+
+8
+00:00:19,210 --> 00:00:22,160
+this protects the repository and who reaches it.
+
+9
+00:00:22,160 --> 00:00:24,860
+Kagiso needs to run commands on the machine.
+
+10
+00:00:24,860 --> 00:00:28,670
+The goal: a person who lost their phone can sign in and set up
+
+11
+00:00:28,670 --> 00:00:29,280
+a new one.
+
+12
+00:00:29,280 --> 00:00:30,570
+Let's do it together.
+
+13
+00:00:31,970 --> 00:00:35,740
+First, on the machine: eax access mfa-off <user name>.
+
+14
+00:00:37,140 --> 00:00:40,470
+And finally, they set a new authenticator up at their next
+
+15
+00:00:40,470 --> 00:00:40,930
+sign-in.
+
+16
+00:00:42,530 --> 00:00:42,850
+Done!
+
+17
+00:00:42,850 --> 00:00:46,500
+A person who lost their phone can sign in and set up a new
+
+18
+00:00:46,500 --> 00:00:46,760
+one.
+
+19
+00:00:46,760 --> 00:00:50,420
+Every field on this screen is explained on this task's own
+
+20
+00:00:50,420 --> 00:00:51,680
+page on the website.
+
+21
+00:00:51,680 --> 00:00:54,770
+EA Explorer: open-source enterprise architecture,
+
+22
+00:00:54,770 --> 00:00:55,970
+ready when you are.

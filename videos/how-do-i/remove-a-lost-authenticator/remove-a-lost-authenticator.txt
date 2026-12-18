@@ -1,0 +1,16 @@
+TITLE: How do I remove a lost authenticator | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Security
+
+DESCRIPTION:
+A lost phone: the next sign-in sets a new one up.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/remove-a-lost-authenticator.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to remove a lost authenticator. Why does it matter? Multi-factor sign-in needs the person's authenticator.
+When it is lost, removing it from the machine lets them set up a new one at their next sign-in. In TOGAF terms: Outside the method: this protects the repository and who reaches it. Kagiso needs to run commands on the machine. The goal: a person who lost their phone can sign in and set up a new one. Let's do it together.
+First, on the machine: eax access mfa-off <user name>.
+And finally, they set a new authenticator up at their next sign-in.
+Done! A person who lost their phone can sign in and set up a new one. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

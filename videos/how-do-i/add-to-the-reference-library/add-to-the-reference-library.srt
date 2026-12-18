@@ -1,0 +1,103 @@
+1
+00:00:00,600 --> 00:00:04,470
+Fatima, an industry specialist, needs to add to the enterprise
+
+2
+00:00:04,470 --> 00:00:05,590
+reference library.
+
+3
+00:00:05,590 --> 00:00:06,770
+Why does it matter?
+
+4
+00:00:06,770 --> 00:00:10,330
+The reference library holds material worth reusing across
+
+5
+00:00:10,330 --> 00:00:13,070
+projects: reference architectures, patterns,
+
+6
+00:00:13,070 --> 00:00:15,500
+external frameworks, your own guidance.
+
+7
+00:00:16,500 --> 00:00:19,360
+A project links to it rather than copying it,
+
+8
+00:00:19,360 --> 00:00:21,340
+so improvements reach everyone.
+
+9
+00:00:21,340 --> 00:00:23,950
+In TOGAF terms: The Enterprise Continuum:
+
+10
+00:00:23,950 --> 00:00:27,380
+moving from generic and industry architectures to your
+
+11
+00:00:27,380 --> 00:00:30,690
+organisation's own, and back as reusable references.
+
+12
+00:00:30,690 --> 00:00:32,980
+Fatima needs the Library Admin role.
+
+13
+00:00:32,980 --> 00:00:36,800
+The goal: a reusable reference is there for every project to
+
+14
+00:00:36,800 --> 00:00:37,120
+link.
+
+15
+00:00:37,120 --> 00:00:38,460
+Let's do it together.
+
+16
+00:00:39,860 --> 00:00:44,000
+First, we open Enterprise Repository, then Reference library.
+
+17
+00:00:45,440 --> 00:00:49,000
+Next, we press A new page or Add a document: title,
+
+18
+00:00:49,000 --> 00:00:49,910
+text or file.
+
+19
+00:00:57,150 --> 00:01:00,620
+And finally, we press Save; projects link it with Link from
+
+20
+00:01:00,620 --> 00:01:02,570
+the enterprise reference library.
+
+21
+00:01:09,910 --> 00:01:10,920
+And there it is.
+
+22
+00:01:10,920 --> 00:01:14,470
+A reusable reference is there for every project to link.
+
+23
+00:01:14,470 --> 00:01:18,150
+Every field on this screen is explained on this task's own
+
+24
+00:01:18,150 --> 00:01:19,410
+page on the website.
+
+25
+00:01:19,410 --> 00:01:22,520
+EA Explorer: open-source enterprise architecture,
+
+26
+00:01:22,520 --> 00:01:23,720
+ready when you are.

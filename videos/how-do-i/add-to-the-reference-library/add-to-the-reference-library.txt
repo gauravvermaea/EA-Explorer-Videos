@@ -1,0 +1,17 @@
+TITLE: How do I add to the enterprise reference library | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Industry models
+
+DESCRIPTION:
+A page or document others link from their projects.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/add-to-the-reference-library.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Fatima, an industry specialist, needs to add to the enterprise reference library. Why does it matter? The reference library holds material worth reusing across projects: reference architectures, patterns, external frameworks, your own guidance.
+A project links to it rather than copying it, so improvements reach everyone. In TOGAF terms: The Enterprise Continuum: moving from generic and industry architectures to your organisation's own, and back as reusable references. Fatima needs the Library Admin role. The goal: a reusable reference is there for every project to link. Let's do it together.
+First, we open Enterprise Repository, then Reference library.
+Next, we press A new page or Add a document: title, text or file.
+And finally, we press Save; projects link it with Link from the enterprise reference library.
+And there it is. A reusable reference is there for every project to link. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

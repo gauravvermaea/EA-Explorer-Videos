@@ -1,0 +1,17 @@
+TITLE: How do I build a project's repository now | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Gather the project's deliverables into its Enterprise Repository view.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/build-a-projects-repository.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to build a project's repository now. Why does it matter? Each project has its own view of the Architecture Repository: its deliverables, artifacts and building blocks in the places the TOGAF Standard puts them.
+Building it now refreshes that view from the latest work. In TOGAF terms: The Architecture Repository, as seen by one project. Thabo needs the Project Admin role. The goal: the project's deliverables are gathered into its repository view. Let's do it together.
+First, we open Project Admin, then Wizards, Build a project's repository now.
+Next, we pick the project; confirm.
+And finally, we open the project's Enterprise Repository tab.
+And there it is. The project's deliverables are gathered into its repository view. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

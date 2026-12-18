@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:03,420
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,420 --> 00:00:06,050
+needs to build a project's repository now.
+
+3
+00:00:06,050 --> 00:00:07,240
+Why does it matter?
+
+4
+00:00:07,240 --> 00:00:11,060
+Each project has its own view of the Architecture Repository:
+
+5
+00:00:11,060 --> 00:00:14,890
+its deliverables, artifacts and building blocks in the places
+
+6
+00:00:14,890 --> 00:00:16,700
+the TOGAF Standard puts them.
+
+7
+00:00:17,700 --> 00:00:21,380
+Building it now refreshes that view from the latest work.
+
+8
+00:00:21,380 --> 00:00:24,220
+In TOGAF terms: The Architecture Repository,
+
+9
+00:00:24,220 --> 00:00:25,700
+as seen by one project.
+
+10
+00:00:25,700 --> 00:00:27,960
+Thabo needs the Project Admin role.
+
+11
+00:00:27,960 --> 00:00:31,710
+The goal: the project's deliverables are gathered into its
+
+12
+00:00:31,710 --> 00:00:32,740
+repository view.
+
+13
+00:00:32,740 --> 00:00:34,090
+Let's do it together.
+
+14
+00:00:35,490 --> 00:00:38,350
+First, we open Project Admin, then Wizards,
+
+15
+00:00:38,350 --> 00:00:40,550
+Build a project's repository now.
+
+16
+00:00:46,320 --> 00:00:48,590
+Next, we pick the project; confirm.
+
+17
+00:00:49,990 --> 00:00:53,800
+And finally, we open the project's Enterprise Repository tab.
+
+18
+00:00:57,910 --> 00:00:58,910
+And there it is.
+
+19
+00:00:58,910 --> 00:01:02,620
+The project's deliverables are gathered into its repository
+
+20
+00:01:02,620 --> 00:01:02,930
+view.
+
+21
+00:01:02,930 --> 00:01:06,570
+Every field on this screen is explained on this task's own
+
+22
+00:01:06,570 --> 00:01:07,830
+page on the website.
+
+23
+00:01:07,830 --> 00:01:08,580
+EA Explorer.
+
+24
+00:01:08,580 --> 00:01:12,160
+Architecture you can trust, and decisions you can defend.

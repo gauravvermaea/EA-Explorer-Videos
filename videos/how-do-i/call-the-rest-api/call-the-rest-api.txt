@@ -1,0 +1,19 @@
+TITLE: How do I call the REST API | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Access for systems
+
+DESCRIPTION:
+Everything the screens do, from a script: read a model, add an entity, and see what came back, described with OpenAPI.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/call-the-rest-api.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Daniel, a developer in Protea's integration team, needs to call the REST API. Why does it matter? The REST API is how scripts and other systems work with EA Explorer: every screen is built on it, so everything a person can do on a screen, a script can do with the same rules.
+A change made through the API is the caller's own, waits uncommitted like a person's, and is in the change log. In TOGAF terms: Outside the method: this keeps the repository connected to the systems that feed it, so the Architecture Repository stays current. Before starting: a token or API key with the areas the calls need (see Get a token or an API key), The goal: another system reads or changes the repository through the API, and handles every answer. Let's do it together.
+First, we open https://<your EA Explorer address>/api/docs: every call, what it takes and what it returns.
+Next, we check your credential: GET /api/v1/me answers with the account it acts as.
+Then, we find the model: GET /api/v1/models lists the models the account may see, each with its id (?search= narrows it by name).
+Now, we make the call you need, sending the credential with each one.
+And finally, we read the status and the body (below), and act on a refusal's words.
+And that's it. Another system reads or changes the repository through the API, and handles every answer. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

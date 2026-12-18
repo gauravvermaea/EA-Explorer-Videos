@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,620
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,620 --> 00:00:06,300
+needs to upgrade a model to another framework.
+
+3
+00:00:06,300 --> 00:00:07,400
+Why does it matter?
+
+4
+00:00:07,400 --> 00:00:10,480
+When an organisation changes its modelling framework,
+
+5
+00:00:10,480 --> 00:00:12,630
+existing models need to move with it.
+
+6
+00:00:13,630 --> 00:00:16,800
+Upgrading maps each type and relationship to the new
+
+7
+00:00:16,800 --> 00:00:19,060
+metamodel; the model is tagged first.
+
+8
+00:00:19,060 --> 00:00:22,720
+In TOGAF terms: The content framework and content metamodel:
+
+9
+00:00:22,720 --> 00:00:26,320
+what building blocks and relationships the architecture may
+
+10
+00:00:26,320 --> 00:00:26,630
+hold.
+
+11
+00:00:26,630 --> 00:00:29,500
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:29,500 --> 00:00:33,220
+The goal: a model moves onto another metamodel, type by type.
+
+13
+00:00:33,220 --> 00:00:34,500
+Let's do it together.
+
+14
+00:00:35,900 --> 00:00:38,480
+First, we open Model Admin, then Wizards,
+
+15
+00:00:38,480 --> 00:00:40,300
+Upgrade to another framework.
+
+16
+00:00:46,320 --> 00:00:49,130
+Next, we pick the model and the target framework.
+
+17
+00:00:50,530 --> 00:00:53,850
+And finally, we map each type and relationship; check;
+
+18
+00:00:53,850 --> 00:00:54,340
+confirm.
+
+19
+00:00:54,340 --> 00:00:55,940
+The model is tagged first.
+
+20
+00:00:57,540 --> 00:00:58,570
+And there it is.
+
+21
+00:00:58,570 --> 00:01:01,870
+A model moves onto another metamodel, type by type.
+
+22
+00:01:01,870 --> 00:01:05,620
+Every field on this screen is explained on this task's own
+
+23
+00:01:05,620 --> 00:01:06,910
+page on the website.
+
+24
+00:01:06,910 --> 00:01:10,080
+EA Explorer: open-source enterprise architecture,
+
+25
+00:01:10,080 --> 00:01:11,310
+ready when you are.

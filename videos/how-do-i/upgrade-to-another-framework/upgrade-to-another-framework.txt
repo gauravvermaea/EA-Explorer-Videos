@@ -1,0 +1,17 @@
+TITLE: How do I upgrade a model to another framework | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Metamodels
+
+DESCRIPTION:
+Move a model onto another metamodel, mapping each type.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/upgrade-to-another-framework.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to upgrade a model to another framework. Why does it matter? When an organisation changes its modelling framework, existing models need to move with it.
+Upgrading maps each type and relationship to the new metamodel; the model is tagged first. In TOGAF terms: The content framework and content metamodel: what building blocks and relationships the architecture may hold. Pieter needs the Model Admin role on the model. The goal: a model moves onto another metamodel, type by type. Let's do it together.
+First, we open Model Admin, then Wizards, Upgrade to another framework.
+Next, we pick the model and the target framework.
+And finally, we map each type and relationship; check; confirm. The model is tagged first.
+And there it is. A model moves onto another metamodel, type by type. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

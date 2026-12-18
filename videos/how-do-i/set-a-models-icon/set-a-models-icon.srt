@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:03,750
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,750 --> 00:00:05,440
+needs to set a model's icon.
+
+3
+00:00:05,440 --> 00:00:06,590
+Why does it matter?
+
+4
+00:00:06,590 --> 00:00:10,050
+An icon is a small thing, but in a long list of models it
+
+5
+00:00:10,050 --> 00:00:12,470
+helps people find the right one quickly.
+
+6
+00:00:13,470 --> 00:00:17,540
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+7
+00:00:17,540 --> 00:00:20,490
+Repository: the models at strategic, segment,
+
+8
+00:00:20,490 --> 00:00:22,650
+capability and transition levels.
+
+9
+00:00:22,650 --> 00:00:25,730
+Pieter needs the Model Admin role on the model.
+
+10
+00:00:25,730 --> 00:00:28,880
+The goal: a model is easy to recognise in lists.
+
+11
+00:00:28,880 --> 00:00:30,260
+Let's do it together.
+
+12
+00:00:31,660 --> 00:00:34,210
+First, we open the model and its properties.
+
+13
+00:00:35,610 --> 00:00:38,100
+And finally, we choose the icon; Save.
+
+14
+00:00:42,300 --> 00:00:43,570
+That's all it takes.
+
+15
+00:00:43,570 --> 00:00:45,980
+A model is easy to recognise in lists.
+
+16
+00:00:45,980 --> 00:00:49,660
+Every field on this screen is explained on this task's own
+
+17
+00:00:49,660 --> 00:00:50,930
+page on the website.
+
+18
+00:00:50,930 --> 00:00:54,040
+EA Explorer: open-source enterprise architecture,
+
+19
+00:00:54,040 --> 00:00:55,250
+ready when you are.

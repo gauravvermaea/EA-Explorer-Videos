@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,850
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,850 --> 00:00:04,740
+needs to use the command centre.
+
+3
+00:00:04,740 --> 00:00:05,860
+Why does it matter?
+
+4
+00:00:05,860 --> 00:00:09,350
+The command centre lists every command the machine accepts,
+
+5
+00:00:09,350 --> 00:00:11,240
+fills in the options you choose,
+
+6
+00:00:11,240 --> 00:00:13,020
+and gives you the line to run.
+
+7
+00:00:14,020 --> 00:00:15,860
+Nothing runs from the page.
+
+8
+00:00:15,860 --> 00:00:18,250
+In TOGAF terms: Outside the method:
+
+9
+00:00:18,250 --> 00:00:22,200
+this keeps the tool that holds the Architecture Repository
+
+10
+00:00:22,200 --> 00:00:22,740
+running.
+
+11
+00:00:22,740 --> 00:00:25,880
+Kagiso needs the Super Admin or IT Admin role.
+
+12
+00:00:25,880 --> 00:00:30,040
+The goal: every eax command, with its options, ready to copy.
+
+13
+00:00:30,040 --> 00:00:31,470
+Let's do it together.
+
+14
+00:00:32,870 --> 00:00:36,120
+First, we open System Admin, then Command centre.
+
+15
+00:00:38,480 --> 00:00:41,090
+Next, we pick a command; fill in its options.
+
+16
+00:00:42,490 --> 00:00:45,840
+And finally, we copy the command and run it on the machine.
+
+17
+00:00:47,440 --> 00:00:48,460
+And there it is.
+
+18
+00:00:48,460 --> 00:00:51,730
+Every eax command, with its options, ready to copy.
+
+19
+00:00:51,730 --> 00:00:55,440
+Every field on this screen is explained on this task's own
+
+20
+00:00:55,440 --> 00:00:56,720
+page on the website.
+
+21
+00:00:56,720 --> 00:00:57,490
+EA Explorer.
+
+22
+00:00:57,490 --> 00:01:01,130
+Architecture you can trust, and decisions you can defend.

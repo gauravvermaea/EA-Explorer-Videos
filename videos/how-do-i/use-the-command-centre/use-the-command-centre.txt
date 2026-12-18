@@ -1,0 +1,17 @@
+TITLE: How do I use the command centre | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Every eax command with its options, to copy and run on the machine.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/use-the-command-centre.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to use the command centre. Why does it matter? The command centre lists every command the machine accepts, fills in the options you choose, and gives you the line to run.
+Nothing runs from the page. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: every eax command, with its options, ready to copy. Let's do it together.
+First, we open System Admin, then Command centre.
+Next, we pick a command; fill in its options.
+And finally, we copy the command and run it on the machine.
+And there it is. Every eax command, with its options, ready to copy. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

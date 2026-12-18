@@ -1,0 +1,17 @@
+TITLE: How do I see your background tasks | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Getting around
+
+DESCRIPTION:
+Long jobs you started (copies, loads, backups) and how far they are.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-background-tasks.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to see your background tasks. Why does it matter? Copies, loads and backups run in the background so you can carry on.
+Background tasks shows each one's progress and result. In TOGAF terms: General use of the tool, across every part of the Architecture Repository. The goal: you see how far your long jobs have got. Let's do it together.
+First, we open Home, then Requests, then Background tasks.
+Next, we read each task's progress; open it for its result.
+And finally, you are told when it ends.
+Done! You see how far your long jobs have got. Every field on this screen is explained on this task's own page on the website. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

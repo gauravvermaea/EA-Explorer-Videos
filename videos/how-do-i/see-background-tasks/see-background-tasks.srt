@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:02,870
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,870 --> 00:00:05,010
+needs to see your background tasks.
+
+3
+00:00:05,010 --> 00:00:06,180
+Why does it matter?
+
+4
+00:00:06,180 --> 00:00:09,730
+Copies, loads and backups run in the background so you can
+
+5
+00:00:09,730 --> 00:00:10,280
+carry on.
+
+6
+00:00:11,280 --> 00:00:14,750
+Background tasks shows each one's progress and result.
+
+7
+00:00:14,750 --> 00:00:17,320
+In TOGAF terms: General use of the tool,
+
+8
+00:00:17,320 --> 00:00:20,470
+across every part of the Architecture Repository.
+
+9
+00:00:20,470 --> 00:00:23,680
+The goal: you see how far your long jobs have got.
+
+10
+00:00:23,680 --> 00:00:25,030
+Let's do it together.
+
+11
+00:00:26,430 --> 00:00:30,120
+First, we open Home, then Requests, then Background tasks.
+
+12
+00:00:32,830 --> 00:00:36,300
+Next, we read each task's progress; open it for its result.
+
+13
+00:00:37,700 --> 00:00:39,940
+And finally, you are told when it ends.
+
+14
+00:00:41,540 --> 00:00:41,850
+Done!
+
+15
+00:00:41,850 --> 00:00:44,310
+You see how far your long jobs have got.
+
+16
+00:00:44,310 --> 00:00:47,890
+Every field on this screen is explained on this task's own
+
+17
+00:00:47,890 --> 00:00:49,120
+page on the website.
+
+18
+00:00:49,120 --> 00:00:52,810
+EA Explorer: your whole architecture practice, in one place.
+
+19
+00:00:52,810 --> 00:00:55,400
+Open source, and built for the whole team.

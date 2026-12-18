@@ -1,0 +1,151 @@
+1
+00:00:00,600 --> 00:00:03,880
+Daniel, a developer in Protea's integration team,
+
+2
+00:00:03,880 --> 00:00:06,220
+needs to get a token or an API key.
+
+3
+00:00:06,220 --> 00:00:07,490
+Why does it matter?
+
+4
+00:00:07,490 --> 00:00:11,500
+A script, a scheduled job or another system needs to call EA
+
+5
+00:00:11,500 --> 00:00:14,440
+Explorer without a person typing a password.
+
+6
+00:00:15,440 --> 00:00:17,790
+A token or an API key is that sign-in:
+
+7
+00:00:17,790 --> 00:00:20,870
+it belongs to someone (you, or a service account),
+
+8
+00:00:20,870 --> 00:00:24,510
+it can only do what you tick, and it can be stopped at once
+
+9
+00:00:24,510 --> 00:00:26,300
+without touching anyone else.
+
+10
+00:00:26,300 --> 00:00:29,140
+Sharing a person's password does none of that.
+
+11
+00:00:29,140 --> 00:00:31,300
+In TOGAF terms: Outside the method:
+
+12
+00:00:31,300 --> 00:00:35,000
+this keeps the repository connected to the systems that feed
+
+13
+00:00:35,000 --> 00:00:38,030
+it, so the Architecture Repository stays current.
+
+14
+00:00:38,030 --> 00:00:41,610
+Before starting: for your own token: any signed-in person.
+
+15
+00:00:41,610 --> 00:00:45,250
+The goal: a script or system can call EA Explorer with only
+
+16
+00:00:45,250 --> 00:00:48,270
+the rights it needs, and you can see and stop it.
+
+17
+00:00:48,270 --> 00:00:49,570
+Let's do it together.
+
+18
+00:00:50,970 --> 00:00:54,490
+First, we open Me, then My tokens and keys for your own,
+
+19
+00:00:54,490 --> 00:00:58,190
+or System Admin, then Machine access for a service account.
+
+20
+00:01:03,630 --> 00:01:08,000
+Next, we choose New, pick its kind (token or API key) and give
+
+21
+00:01:08,000 --> 00:01:10,330
+it a name that says what uses it,
+
+22
+00:01:10,330 --> 00:01:12,440
+for example nightly CMDB load.
+
+23
+00:01:13,840 --> 00:01:17,590
+Then, we tick the areas it needs, each read or read-write.
+
+24
+00:01:17,590 --> 00:01:20,940
+Leave the rest empty: an area left empty is refused.
+
+25
+00:01:28,090 --> 00:01:31,050
+Now, if it only ever touches one model or project,
+
+26
+00:01:31,050 --> 00:01:32,410
+pick it under Limit to.
+
+27
+00:01:32,410 --> 00:01:35,840
+If it only calls from known machines, add their addresses.
+
+28
+00:01:39,690 --> 00:01:42,990
+After that, we choose how many days it lives, then Create.
+
+29
+00:01:46,860 --> 00:01:49,020
+And finally, we copy the secret now.
+
+30
+00:01:49,020 --> 00:01:52,620
+It is shown once and kept only as a fingerprint; if you lose
+
+31
+00:01:52,620 --> 00:01:54,480
+it, revoke it and make another.
+
+32
+00:01:56,080 --> 00:01:57,020
+And we're done.
+
+33
+00:01:57,020 --> 00:02:00,770
+A script or system can call EA Explorer with only the rights
+
+34
+00:02:00,770 --> 00:02:03,150
+it needs, and you can see and stop it.
+
+35
+00:02:03,150 --> 00:02:06,780
+Every field on this screen is explained on this task's own
+
+36
+00:02:06,780 --> 00:02:08,030
+page on the website.
+
+37
+00:02:08,030 --> 00:02:11,650
+EA Explorer: less copying between spreadsheets and slides,
+
+38
+00:02:11,650 --> 00:02:13,340
+and more real architecture.

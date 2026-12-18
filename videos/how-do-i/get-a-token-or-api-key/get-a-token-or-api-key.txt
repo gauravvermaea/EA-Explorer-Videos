@@ -1,0 +1,20 @@
+TITLE: How do I get a token or an API key | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Access for systems
+
+DESCRIPTION:
+A credential for a script or another system, limited to the areas, models and projects it needs, for a set time.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/get-a-token-or-api-key.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Daniel, a developer in Protea's integration team, needs to get a token or an API key. Why does it matter? A script, a scheduled job or another system needs to call EA Explorer without a person typing a password.
+A token or an API key is that sign-in: it belongs to someone (you, or a service account), it can only do what you tick, and it can be stopped at once without touching anyone else. Sharing a person's password does none of that. In TOGAF terms: Outside the method: this keeps the repository connected to the systems that feed it, so the Architecture Repository stays current. Before starting: for your own token: any signed-in person. The goal: a script or system can call EA Explorer with only the rights it needs, and you can see and stop it. Let's do it together.
+First, we open Me, then My tokens and keys for your own, or System Admin, then Machine access for a service account.
+Next, we choose New, pick its kind (token or API key) and give it a name that says what uses it, for example nightly CMDB load.
+Then, we tick the areas it needs, each read or read-write. Leave the rest empty: an area left empty is refused.
+Now, if it only ever touches one model or project, pick it under Limit to. If it only calls from known machines, add their addresses.
+After that, we choose how many days it lives, then Create.
+And finally, we copy the secret now. It is shown once and kept only as a fingerprint; if you lose it, revoke it and make another.
+And we're done. A script or system can call EA Explorer with only the rights it needs, and you can see and stop it. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

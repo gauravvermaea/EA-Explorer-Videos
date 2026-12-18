@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:03,270
+Naledi, Protea's chief information officer,
+
+2
+00:00:03,270 --> 00:00:05,880
+needs to see what waits for your approval.
+
+3
+00:00:05,880 --> 00:00:07,060
+Why does it matter?
+
+4
+00:00:07,060 --> 00:00:09,170
+Approvals arrive from many places:
+
+5
+00:00:09,170 --> 00:00:13,020
+deliverable sign-offs, charters, governance records, requests.
+
+6
+00:00:14,020 --> 00:00:16,760
+One list means nothing waits on you unseen,
+
+7
+00:00:16,760 --> 00:00:19,180
+and each item opens with its evidence.
+
+8
+00:00:19,180 --> 00:00:21,730
+In TOGAF terms: General use of the tool,
+
+9
+00:00:21,730 --> 00:00:24,860
+across every part of the Architecture Repository.
+
+10
+00:00:24,860 --> 00:00:28,560
+The goal: you see everything that waits for your decision,
+
+11
+00:00:28,560 --> 00:00:29,320
+in one list.
+
+12
+00:00:29,320 --> 00:00:30,660
+Let's do it together.
+
+13
+00:00:32,060 --> 00:00:35,440
+First, we open Home, then Requests, then Requests to me.
+
+14
+00:00:38,110 --> 00:00:41,770
+Next, we open an item: what it is, who asks, the evidence.
+
+15
+00:00:43,170 --> 00:00:45,170
+And finally, we decide from there,
+
+16
+00:00:45,170 --> 00:00:46,940
+or open the page it came from.
+
+17
+00:00:48,540 --> 00:00:49,390
+And that's it.
+
+18
+00:00:49,390 --> 00:00:53,080
+You see everything that waits for your decision, in one list.
+
+19
+00:00:53,080 --> 00:00:56,590
+Every field on this screen is explained on this task's own
+
+20
+00:00:56,590 --> 00:00:57,810
+page on the website.
+
+21
+00:00:57,810 --> 00:01:01,320
+EA Explorer: less copying between spreadsheets and slides,
+
+22
+00:01:01,320 --> 00:01:02,950
+and more real architecture.

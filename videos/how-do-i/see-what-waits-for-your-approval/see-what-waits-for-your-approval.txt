@@ -1,0 +1,17 @@
+TITLE: How do I see what waits for your approval | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Getting around
+
+DESCRIPTION:
+Every approval, sign-off and question sent to you, in one list.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-what-waits-for-your-approval.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Naledi, Protea's chief information officer, needs to see what waits for your approval. Why does it matter? Approvals arrive from many places: deliverable sign-offs, charters, governance records, requests.
+One list means nothing waits on you unseen, and each item opens with its evidence. In TOGAF terms: General use of the tool, across every part of the Architecture Repository. The goal: you see everything that waits for your decision, in one list. Let's do it together.
+First, we open Home, then Requests, then Requests to me.
+Next, we open an item: what it is, who asks, the evidence.
+And finally, we decide from there, or open the page it came from.
+And that's it. You see everything that waits for your decision, in one list. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

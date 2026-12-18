@@ -1,0 +1,19 @@
+TITLE: How do I load data from Excel | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Download a sheet built for the model, fill it in, upload it and check the preview.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/load-data-from-excel.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to load data from Excel. Why does it matter? Excel is how most architecture data starts.
+Loading a sheet with the model's own columns and drop-downs brings it in with a preview of new, changed and problem rows, and the whole load can be undone. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs the Architect role (or higher) on the model. The goal: many entities and relationships go in at once from a sheet. Let's do it together.
+First, we open the model, Import and export (or Model Admin, then Wizards, Load data).
+Next, we choose the entity types and download the sheet: one sheet per type with drop-downs, and a Relationships sheet.
+Then, we fill it in. Leave the IDs as they are for rows already there; new rows need a name.
+Now, we upload it. A preview shows the new, changed and problem rows before anything loads.
+And finally, load: the rows become your uncommitted changes. Commit them.
+Done! Many entities and relationships go in at once from a sheet. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

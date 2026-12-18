@@ -1,0 +1,17 @@
+TITLE: How do I label entities with tags | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
+
+DESCRIPTION:
+Free labels on entities, to group and filter them.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/tag-entities-with-labels.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to label entities with tags. Why does it matter? Labels group entities in ways the metamodel does not: a programme, a risk theme, a workshop.
+They let you filter views and the grid by what matters this week. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: entities are grouped by your own labels. Let's do it together.
+First, we open the model, Tags.
+Next, we make a tag; add entities to it.
+And finally, we filter the grid and views by it.
+And there it is. Entities are grouped by your own labels. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

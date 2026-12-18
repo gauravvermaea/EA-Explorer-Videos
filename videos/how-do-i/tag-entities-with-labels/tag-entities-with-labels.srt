@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,010
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,010 --> 00:00:05,230
+needs to label entities with tags.
+
+3
+00:00:05,230 --> 00:00:06,470
+Why does it matter?
+
+4
+00:00:06,470 --> 00:00:09,930
+Labels group entities in ways the metamodel does not:
+
+5
+00:00:09,930 --> 00:00:12,410
+a programme, a risk theme, a workshop.
+
+6
+00:00:13,410 --> 00:00:16,930
+They let you filter views and the grid by what matters this
+
+7
+00:00:16,930 --> 00:00:17,230
+week.
+
+8
+00:00:17,230 --> 00:00:19,250
+In TOGAF terms: Phases B, C and D:
+
+9
+00:00:19,250 --> 00:00:22,470
+recording the building blocks and relationships of the
+
+10
+00:00:22,470 --> 00:00:24,500
+baseline and target architectures.
+
+11
+00:00:24,500 --> 00:00:27,720
+Ravi needs a role on the model that may change content
+
+12
+00:00:27,720 --> 00:00:29,040
+(Architect or higher).
+
+13
+00:00:29,040 --> 00:00:32,020
+The goal: entities are grouped by your own labels.
+
+14
+00:00:32,020 --> 00:00:33,270
+Let's do it together.
+
+15
+00:00:34,670 --> 00:00:36,770
+First, we open the model, Tags.
+
+16
+00:00:39,310 --> 00:00:41,830
+Next, we make a tag; add entities to it.
+
+17
+00:00:43,230 --> 00:00:46,060
+And finally, we filter the grid and views by it.
+
+18
+00:00:47,660 --> 00:00:48,630
+And there it is.
+
+19
+00:00:48,630 --> 00:00:51,070
+Entities are grouped by your own labels.
+
+20
+00:00:51,070 --> 00:00:54,590
+Every field on this screen is explained on this task's own
+
+21
+00:00:54,590 --> 00:00:55,810
+page on the website.
+
+22
+00:00:55,810 --> 00:00:59,340
+That's EA Explorer: from the first question to the board's
+
+23
+00:00:59,340 --> 00:01:00,980
+decision, all in one place.

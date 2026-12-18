@@ -1,0 +1,95 @@
+1
+00:00:00,600 --> 00:00:02,940
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,940 --> 00:00:04,970
+needs to check a backup restores.
+
+3
+00:00:04,970 --> 00:00:06,150
+Why does it matter?
+
+4
+00:00:06,150 --> 00:00:09,720
+A backup is only as good as the restore it makes possible.
+
+5
+00:00:10,720 --> 00:00:14,020
+Checking puts the newest backup into scratch copies and
+
+6
+00:00:14,020 --> 00:00:16,480
+compares, without touching the live site,
+
+7
+00:00:16,480 --> 00:00:19,770
+so you find out now rather than on the day you need it.
+
+8
+00:00:19,770 --> 00:00:21,870
+In TOGAF terms: Outside the method:
+
+9
+00:00:21,870 --> 00:00:24,810
+this protects the Architecture Repository itself,
+
+10
+00:00:24,810 --> 00:00:27,030
+the record every ADM phase relies on.
+
+11
+00:00:27,030 --> 00:00:29,670
+Kagiso needs to run commands on the machine.
+
+12
+00:00:29,670 --> 00:00:32,910
+The goal: you know your newest backup really restores.
+
+13
+00:00:32,910 --> 00:00:34,160
+Let's do it together.
+
+14
+00:00:35,560 --> 00:00:37,830
+First, on the machine: eax verify.
+
+15
+00:00:39,230 --> 00:00:42,460
+Next, we read the result: each database and the files
+
+16
+00:00:42,460 --> 00:00:43,010
+compared.
+
+17
+00:00:44,410 --> 00:00:48,100
+And finally, a failure says which part; take a new backup and
+
+18
+00:00:48,100 --> 00:00:48,890
+verify again.
+
+19
+00:00:50,490 --> 00:00:51,400
+And we're done.
+
+20
+00:00:51,400 --> 00:00:54,090
+You know your newest backup really restores.
+
+21
+00:00:54,090 --> 00:00:57,620
+Every field on this screen is explained on this task's own
+
+22
+00:00:57,620 --> 00:00:58,840
+page on the website.
+
+23
+00:00:58,840 --> 00:01:01,830
+EA Explorer: open-source enterprise architecture,
+
+24
+00:01:01,830 --> 00:01:02,990
+ready when you are.

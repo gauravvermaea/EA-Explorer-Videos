@@ -1,0 +1,17 @@
+TITLE: How do I check a backup restores | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Backups and recovery
+
+DESCRIPTION:
+Restore the newest backup into scratch copies and compare; nothing live changes.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/check-a-backup-restores.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to check a backup restores. Why does it matter? A backup is only as good as the restore it makes possible.
+Checking puts the newest backup into scratch copies and compares, without touching the live site, so you find out now rather than on the day you need it. In TOGAF terms: Outside the method: this protects the Architecture Repository itself, the record every ADM phase relies on. Kagiso needs to run commands on the machine. The goal: you know your newest backup really restores. Let's do it together.
+First, on the machine: eax verify.
+Next, we read the result: each database and the files compared.
+And finally, a failure says which part; take a new backup and verify again.
+And we're done. You know your newest backup really restores. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,790
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,790 --> 00:00:05,630
+needs to download a metamodel.
+
+3
+00:00:05,630 --> 00:00:06,800
+Why does it matter?
+
+4
+00:00:06,800 --> 00:00:09,930
+Downloading the metamodel gives everyone a readable
+
+5
+00:00:09,930 --> 00:00:13,310
+description of what the model holds: types, attributes,
+
+6
+00:00:13,310 --> 00:00:15,090
+pick lists and relationships.
+
+7
+00:00:16,090 --> 00:00:19,760
+It is also the starting point for designing a changed or new
+
+8
+00:00:19,760 --> 00:00:20,920
+metamodel in Excel.
+
+9
+00:00:20,920 --> 00:00:24,590
+In TOGAF terms: The content framework and content metamodel:
+
+10
+00:00:24,590 --> 00:00:28,200
+what building blocks and relationships the architecture may
+
+11
+00:00:28,200 --> 00:00:28,510
+hold.
+
+12
+00:00:28,510 --> 00:00:32,110
+The goal: a model's metamodel is in a workbook you can read
+
+13
+00:00:32,110 --> 00:00:32,720
+and share.
+
+14
+00:00:32,720 --> 00:00:34,010
+Let's do it together.
+
+15
+00:00:35,410 --> 00:00:38,050
+First, we open Model Admin, then Wizards,
+
+16
+00:00:38,050 --> 00:00:39,400
+Download a metamodel.
+
+17
+00:00:45,300 --> 00:00:47,780
+And finally, we pick the model; Download.
+
+18
+00:00:51,850 --> 00:00:52,170
+Done!
+
+19
+00:00:52,170 --> 00:00:55,950
+A model's metamodel is in a workbook you can read and share.
+
+20
+00:00:55,950 --> 00:00:59,620
+Every field on this screen is explained on this task's own
+
+21
+00:00:59,620 --> 00:01:00,880
+page on the website.
+
+22
+00:01:00,880 --> 00:01:01,640
+EA Explorer.
+
+23
+00:01:01,640 --> 00:01:05,230
+Architecture you can trust, and decisions you can defend.

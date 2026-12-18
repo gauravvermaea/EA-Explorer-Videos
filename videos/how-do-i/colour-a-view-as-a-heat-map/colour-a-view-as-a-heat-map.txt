@@ -1,0 +1,17 @@
+TITLE: How do I colour a view as a heat map | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+Shapes coloured by a value of their entities, such as cost or maturity.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/colour-a-view-as-a-heat-map.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to colour a view as a heat map. Why does it matter? A heat map colours each shape by a value of its entity: cost, risk, maturity, age.
+It turns a diagram into a judgement: where to invest, what to retire first, which capabilities are weak. It is one of the most persuasive views for a decision-maker. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. The goal: where it is worst shows at a glance. Let's do it together.
+First, we open the view.
+Next, we press Heat map: pick the attribute and the ranges.
+And finally, the legend explains the colours.
+And we're done. Where it is worst shows at a glance. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

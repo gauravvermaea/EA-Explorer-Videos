@@ -1,0 +1,87 @@
+1
+00:00:00,600 --> 00:00:02,980
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,980 --> 00:00:05,350
+needs to colour a view as a heat map.
+
+3
+00:00:05,350 --> 00:00:06,570
+Why does it matter?
+
+4
+00:00:06,570 --> 00:00:10,110
+A heat map colours each shape by a value of its entity:
+
+5
+00:00:10,110 --> 00:00:11,780
+cost, risk, maturity, age.
+
+6
+00:00:12,780 --> 00:00:15,980
+It turns a diagram into a judgement: where to invest,
+
+7
+00:00:15,980 --> 00:00:19,000
+what to retire first, which capabilities are weak.
+
+8
+00:00:19,000 --> 00:00:22,630
+It is one of the most persuasive views for a decision-maker.
+
+9
+00:00:22,630 --> 00:00:25,650
+In TOGAF terms: Architecture views and viewpoints:
+
+10
+00:00:25,650 --> 00:00:28,430
+artifacts that address stakeholders' concerns,
+
+11
+00:00:28,430 --> 00:00:29,460
+in any ADM phase.
+
+12
+00:00:29,460 --> 00:00:32,240
+The goal: where it is worst shows at a glance.
+
+13
+00:00:32,240 --> 00:00:33,510
+Let's do it together.
+
+14
+00:00:34,910 --> 00:00:36,520
+First, we open the view.
+
+15
+00:00:37,920 --> 00:00:41,420
+Next, we press Heat map: pick the attribute and the ranges.
+
+16
+00:00:44,560 --> 00:00:47,280
+And finally, the legend explains the colours.
+
+17
+00:00:48,880 --> 00:00:49,780
+And we're done.
+
+18
+00:00:49,780 --> 00:00:51,930
+Where it is worst shows at a glance.
+
+19
+00:00:51,930 --> 00:00:55,390
+Every field on this screen is explained on this task's own
+
+20
+00:00:55,390 --> 00:00:56,590
+page on the website.
+
+21
+00:00:56,590 --> 00:00:59,520
+EA Explorer: open-source enterprise architecture,
+
+22
+00:00:59,520 --> 00:01:00,650
+ready when you are.

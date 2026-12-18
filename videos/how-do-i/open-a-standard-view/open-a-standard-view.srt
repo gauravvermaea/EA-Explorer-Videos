@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:03,010
+Ravi, a solution architect at Protea,
+
+2
+00:00:03,010 --> 00:00:04,960
+needs to open a standard view.
+
+3
+00:00:04,960 --> 00:00:06,200
+Why does it matter?
+
+4
+00:00:06,200 --> 00:00:09,590
+Standard views answer common architecture questions,
+
+5
+00:00:09,590 --> 00:00:12,130
+each as a diagram, catalogue, heat map,
+
+6
+00:00:12,130 --> 00:00:13,950
+matrix or relationship list.
+
+7
+00:00:14,950 --> 00:00:18,130
+They are the quickest way to see what a model holds.
+
+8
+00:00:18,130 --> 00:00:21,200
+In TOGAF terms: Architecture views and viewpoints:
+
+9
+00:00:21,200 --> 00:00:24,010
+artifacts that address stakeholders' concerns,
+
+10
+00:00:24,010 --> 00:00:25,060
+in any ADM phase.
+
+11
+00:00:25,060 --> 00:00:27,570
+The goal: a ready-made view of the model,
+
+12
+00:00:27,570 --> 00:00:28,850
+in the form you need.
+
+13
+00:00:28,850 --> 00:00:30,140
+Let's do it together.
+
+14
+00:00:31,540 --> 00:00:34,620
+First, we open the model, Views, Standard views.
+
+15
+00:00:39,280 --> 00:00:40,680
+Next, we pick a view.
+
+16
+00:00:42,080 --> 00:00:45,330
+And finally, we switch between diagram, catalogue,
+
+17
+00:00:45,330 --> 00:00:47,610
+heat map, matrix and relationships.
+
+18
+00:00:49,210 --> 00:00:50,200
+And there it is.
+
+19
+00:00:50,200 --> 00:00:53,470
+A ready-made view of the model, in the form you need.
+
+20
+00:00:53,470 --> 00:00:57,060
+Every field on this screen is explained on this task's own
+
+21
+00:00:57,060 --> 00:00:58,300
+page on the website.
+
+22
+00:00:58,300 --> 00:01:01,880
+EA Explorer: less copying between spreadsheets and slides,
+
+23
+00:01:01,880 --> 00:01:03,550
+and more real architecture.

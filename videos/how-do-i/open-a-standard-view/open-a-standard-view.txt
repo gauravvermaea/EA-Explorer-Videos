@@ -1,0 +1,17 @@
+TITLE: How do I open a standard view | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Views and reports
+
+DESCRIPTION:
+One of the 58 standard viewpoints, as a diagram, catalogue, heat map, matrix or relationship list.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/open-a-standard-view.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to open a standard view. Why does it matter? Standard views answer common architecture questions, each as a diagram, catalogue, heat map, matrix or relationship list.
+They are the quickest way to see what a model holds. In TOGAF terms: Architecture views and viewpoints: artifacts that address stakeholders' concerns, in any ADM phase. The goal: a ready-made view of the model, in the form you need. Let's do it together.
+First, we open the model, Views, Standard views.
+Next, we pick a view.
+And finally, we switch between diagram, catalogue, heat map, matrix and relationships.
+And there it is. A ready-made view of the model, in the form you need. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

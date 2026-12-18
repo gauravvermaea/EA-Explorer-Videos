@@ -1,0 +1,16 @@
+TITLE: How do I archive a model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Hide a model from the lists; nothing is lost and it can be reactivated.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/archive-a-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to archive a model. Why does it matter? Over time, models finish their purpose.
+Archiving keeps the lists short for everyone while keeping the model whole, with its history, in case it is needed again. Reactivating brings it back as it was. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Admin role on the model. The goal: a model you no longer use leaves the lists, without losing anything. Let's do it together.
+First, we open Model Admin, then Wizards on the model and choose Archive.
+And finally, we confirm. To bring it back, the same wizard Reactivates it.
+And we're done. A model you no longer use leaves the lists, without losing anything. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

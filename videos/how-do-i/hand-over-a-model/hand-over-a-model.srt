@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,750
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,750 --> 00:00:05,380
+needs to hand a model over.
+
+3
+00:00:05,380 --> 00:00:06,530
+Why does it matter?
+
+4
+00:00:06,530 --> 00:00:07,440
+People move on.
+
+5
+00:00:08,440 --> 00:00:11,850
+Handing over makes the new Model Admins responsible in one
+
+6
+00:00:11,850 --> 00:00:13,720
+step, with the old ones removed,
+
+7
+00:00:13,720 --> 00:00:17,250
+so a model is never left without someone accountable for it.
+
+8
+00:00:17,250 --> 00:00:20,890
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+9
+00:00:20,890 --> 00:00:23,530
+Repository: the models at strategic, segment,
+
+10
+00:00:23,530 --> 00:00:25,470
+capability and transition levels.
+
+11
+00:00:25,470 --> 00:00:28,230
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:28,230 --> 00:00:30,170
+The goal: a model has new owners,
+
+13
+00:00:30,170 --> 00:00:31,930
+and is never left without one.
+
+14
+00:00:31,930 --> 00:00:33,160
+Let's do it together.
+
+15
+00:00:34,560 --> 00:00:38,070
+First, we open Model Admin, then Wizards on the model and
+
+16
+00:00:38,070 --> 00:00:39,110
+choose Hand over.
+
+17
+00:00:45,130 --> 00:00:48,460
+Next, we pick the new Model Admins and, if it changes,
+
+18
+00:00:48,460 --> 00:00:49,070
+the owner.
+
+19
+00:00:50,470 --> 00:00:52,270
+And finally, we confirm.
+
+20
+00:00:53,870 --> 00:00:54,730
+And that's it.
+
+21
+00:00:54,730 --> 00:00:58,030
+A model has new owners, and is never left without one.
+
+22
+00:00:58,030 --> 00:01:01,580
+Every field on this screen is explained on this task's own
+
+23
+00:01:01,580 --> 00:01:02,800
+page on the website.
+
+24
+00:01:02,800 --> 00:01:06,350
+That's EA Explorer: from the first question to the board's
+
+25
+00:01:06,350 --> 00:01:08,000
+decision, all in one place.

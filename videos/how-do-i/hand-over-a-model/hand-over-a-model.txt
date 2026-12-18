@@ -1,0 +1,17 @@
+TITLE: How do I hand a model over | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+New Model Admins in, old ones out; the model always keeps at least one.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/hand-over-a-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to hand a model over. Why does it matter? People move on.
+Handing over makes the new Model Admins responsible in one step, with the old ones removed, so a model is never left without someone accountable for it. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Admin role on the model. The goal: a model has new owners, and is never left without one. Let's do it together.
+First, we open Model Admin, then Wizards on the model and choose Hand over.
+Next, we pick the new Model Admins and, if it changes, the owner.
+And finally, we confirm.
+And that's it. A model has new owners, and is never left without one. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

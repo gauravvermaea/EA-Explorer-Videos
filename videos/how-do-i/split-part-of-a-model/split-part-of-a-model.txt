@@ -1,0 +1,18 @@
+TITLE: How do I split part of a model into a new model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Chosen types or entities, with the relationships between them, copied or moved into a new model.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/split-part-of-a-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to split part of a model into a new model. Why does it matter? When a model grows too broad, or part of it moves to another team, splitting takes chosen types or entities, with their relationships, into a new model.
+The original is tagged first. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Admin role on the model. The goal: part of a model becomes a model of its own. Let's do it together.
+First, we open Model Admin, then Wizards on the model and choose Split part of it into a new model.
+Next, we pick the entity types, or the entities, to take.
+Then, we choose copied or moved, and whether the new model is a child or separate.
+And finally, we name the new model; Split.
+Done! Part of a model becomes a model of its own. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

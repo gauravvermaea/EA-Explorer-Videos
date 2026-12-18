@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,660
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,660 --> 00:00:06,480
+needs to split part of a model into a new model.
+
+3
+00:00:06,480 --> 00:00:07,590
+Why does it matter?
+
+4
+00:00:07,590 --> 00:00:11,120
+When a model grows too broad, or part of it moves to another
+
+5
+00:00:11,120 --> 00:00:13,880
+team, splitting takes chosen types or entities,
+
+6
+00:00:13,880 --> 00:00:16,410
+with their relationships, into a new model.
+
+7
+00:00:17,410 --> 00:00:19,280
+The original is tagged first.
+
+8
+00:00:19,280 --> 00:00:23,260
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+9
+00:00:23,260 --> 00:00:26,160
+Repository: the models at strategic, segment,
+
+10
+00:00:26,160 --> 00:00:28,280
+capability and transition levels.
+
+11
+00:00:28,280 --> 00:00:31,310
+Pieter needs the Model Admin role on the model.
+
+12
+00:00:31,310 --> 00:00:34,720
+The goal: part of a model becomes a model of its own.
+
+13
+00:00:34,720 --> 00:00:36,070
+Let's do it together.
+
+14
+00:00:37,470 --> 00:00:40,840
+First, we open Model Admin, then Wizards on the model and
+
+15
+00:00:40,840 --> 00:00:43,270
+choose Split part of it into a new model.
+
+16
+00:00:49,370 --> 00:00:52,650
+Next, we pick the entity types, or the entities, to take.
+
+17
+00:00:54,050 --> 00:00:55,830
+Then, we choose copied or moved,
+
+18
+00:00:55,830 --> 00:00:58,560
+and whether the new model is a child or separate.
+
+19
+00:00:59,960 --> 00:01:02,500
+And finally, we name the new model; Split.
+
+20
+00:01:04,100 --> 00:01:04,410
+Done!
+
+21
+00:01:04,410 --> 00:01:07,120
+Part of a model becomes a model of its own.
+
+22
+00:01:07,120 --> 00:01:10,770
+Every field on this screen is explained on this task's own
+
+23
+00:01:10,770 --> 00:01:12,030
+page on the website.
+
+24
+00:01:12,030 --> 00:01:12,780
+EA Explorer.
+
+25
+00:01:12,780 --> 00:01:16,370
+Architecture you can trust, and decisions you can defend.

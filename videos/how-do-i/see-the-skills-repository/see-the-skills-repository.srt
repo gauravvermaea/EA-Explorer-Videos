@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:03,340
+Thabo, who runs Protea's architecture office,
+
+2
+00:00:03,340 --> 00:00:05,470
+needs to see the skills repository.
+
+3
+00:00:05,470 --> 00:00:06,630
+Why does it matter?
+
+4
+00:00:06,630 --> 00:00:10,280
+The skills repository shows who can do what in the practice,
+
+5
+00:00:10,280 --> 00:00:13,810
+so work goes to the right people and training to the right
+
+6
+00:00:13,810 --> 00:00:14,120
+gaps.
+
+7
+00:00:15,120 --> 00:00:18,340
+In TOGAF terms: The architecture capability: skills.
+
+8
+00:00:18,340 --> 00:00:21,680
+The goal: you see the architecture skills people have,
+
+9
+00:00:21,680 --> 00:00:22,480
+and the gaps.
+
+10
+00:00:22,480 --> 00:00:23,780
+Let's do it together.
+
+11
+00:00:25,180 --> 00:00:29,400
+First, we open Enterprise Repository, then Skills repository.
+
+12
+00:00:31,350 --> 00:00:33,580
+Next, we filter by skill or level.
+
+13
+00:00:34,980 --> 00:00:38,540
+And finally, people keep their own on My profile and skills.
+
+14
+00:00:42,670 --> 00:00:43,500
+And that's it.
+
+15
+00:00:43,500 --> 00:00:46,940
+You see the architecture skills people have, and the gaps.
+
+16
+00:00:46,940 --> 00:00:50,390
+Every field on this screen is explained on this task's own
+
+17
+00:00:50,390 --> 00:00:51,570
+page on the website.
+
+18
+00:00:51,570 --> 00:00:55,020
+That's EA Explorer: from the first question to the board's
+
+19
+00:00:55,020 --> 00:00:56,620
+decision, all in one place.

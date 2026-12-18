@@ -1,0 +1,17 @@
+TITLE: How do I see the skills repository | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+The architecture skills people have, and the gaps.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-the-skills-repository.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Thabo, who runs Protea's architecture office, needs to see the skills repository. Why does it matter? The skills repository shows who can do what in the practice, so work goes to the right people and training to the right gaps.
+In TOGAF terms: The architecture capability: skills. The goal: you see the architecture skills people have, and the gaps. Let's do it together.
+First, we open Enterprise Repository, then Skills repository.
+Next, we filter by skill or level.
+And finally, people keep their own on My profile and skills.
+And that's it. You see the architecture skills people have, and the gaps. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

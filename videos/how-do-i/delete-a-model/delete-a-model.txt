@@ -1,0 +1,17 @@
+TITLE: How do I delete a model | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Remove a model for good, after a backup.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/delete-a-model.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to delete a model. Why does it matter? Deleting is final, so it is rarely the right choice: archiving keeps a model out of the way without losing it.
+Delete only what was made by mistake or must not be kept; EA Explorer takes a backup first and refuses while other models depend on it. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. Pieter needs the Model Admin role on the model. The goal: a model is gone for good, after a backup. Let's do it together.
+First, we open Model Admin, then Wizards, Delete a model.
+Next, we read what refers to it; a model others derive from cannot go.
+And finally, we type its name to confirm. A backup is taken first.
+And we're done. A model is gone for good, after a backup. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:03,640
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,640 --> 00:00:05,040
+needs to delete a model.
+
+3
+00:00:05,040 --> 00:00:06,150
+Why does it matter?
+
+4
+00:00:06,150 --> 00:00:09,180
+Deleting is final, so it is rarely the right choice:
+
+5
+00:00:09,180 --> 00:00:12,510
+archiving keeps a model out of the way without losing it.
+
+6
+00:00:13,510 --> 00:00:17,150
+Delete only what was made by mistake or must not be kept; EA
+
+7
+00:00:17,150 --> 00:00:20,790
+Explorer takes a backup first and refuses while other models
+
+8
+00:00:20,790 --> 00:00:21,580
+depend on it.
+
+9
+00:00:21,580 --> 00:00:25,340
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+10
+00:00:25,340 --> 00:00:28,070
+Repository: the models at strategic, segment,
+
+11
+00:00:28,070 --> 00:00:30,070
+capability and transition levels.
+
+12
+00:00:30,070 --> 00:00:32,930
+Pieter needs the Model Admin role on the model.
+
+13
+00:00:32,930 --> 00:00:36,020
+The goal: a model is gone for good, after a backup.
+
+14
+00:00:36,020 --> 00:00:37,300
+Let's do it together.
+
+15
+00:00:38,700 --> 00:00:42,440
+First, we open Model Admin, then Wizards, Delete a model.
+
+16
+00:00:48,440 --> 00:00:52,240
+Next, we read what refers to it; a model others derive from
+
+17
+00:00:52,240 --> 00:00:52,880
+cannot go.
+
+18
+00:00:54,280 --> 00:00:56,920
+And finally, we type its name to confirm.
+
+19
+00:00:56,920 --> 00:00:58,460
+A backup is taken first.
+
+20
+00:01:00,060 --> 00:01:00,990
+And we're done.
+
+21
+00:01:00,990 --> 00:01:03,540
+A model is gone for good, after a backup.
+
+22
+00:01:03,540 --> 00:01:07,140
+Every field on this screen is explained on this task's own
+
+23
+00:01:07,140 --> 00:01:08,380
+page on the website.
+
+24
+00:01:08,380 --> 00:01:11,420
+EA Explorer: open-source enterprise architecture,
+
+25
+00:01:11,420 --> 00:01:12,600
+ready when you are.

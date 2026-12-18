@@ -1,0 +1,75 @@
+1
+00:00:00,600 --> 00:00:02,860
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,860 --> 00:00:05,180
+needs to see a project's organisation.
+
+3
+00:00:05,180 --> 00:00:06,340
+Why does it matter?
+
+4
+00:00:06,340 --> 00:00:09,940
+Knowing which parts of the organisation a change touches is
+
+5
+00:00:09,940 --> 00:00:13,600
+the start of understanding who must be involved and who will
+
+6
+00:00:13,600 --> 00:00:14,330
+be affected.
+
+7
+00:00:15,330 --> 00:00:18,410
+In TOGAF terms: Phase B, Business Architecture:
+
+8
+00:00:18,410 --> 00:00:19,780
+the organisation map.
+
+9
+00:00:19,780 --> 00:00:23,520
+The goal: you see the units and people a project touches.
+
+10
+00:00:23,520 --> 00:00:24,890
+Let's do it together.
+
+11
+00:00:26,290 --> 00:00:29,840
+First, we open the project, Business, then Organisation.
+
+12
+00:00:32,820 --> 00:00:36,000
+And finally, we read the units and roles; add the ones
+
+13
+00:00:36,000 --> 00:00:36,470
+missing.
+
+14
+00:00:38,070 --> 00:00:39,070
+And there it is.
+
+15
+00:00:39,070 --> 00:00:42,010
+You see the units and people a project touches.
+
+16
+00:00:42,010 --> 00:00:45,640
+Every field on this screen is explained on this task's own
+
+17
+00:00:45,640 --> 00:00:46,890
+page on the website.
+
+18
+00:00:46,890 --> 00:00:49,960
+EA Explorer: open-source enterprise architecture,
+
+19
+00:00:49,960 --> 00:00:51,150
+ready when you are.

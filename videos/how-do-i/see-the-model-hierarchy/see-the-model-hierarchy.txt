@@ -1,0 +1,17 @@
+TITLE: How do I see the model hierarchy | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Models
+
+DESCRIPTION:
+Which models derive from which.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/see-the-model-hierarchy.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to see the model hierarchy. Why does it matter? Model families (roots, library models, children) form a tree.
+Seeing it shows where a model's metamodel comes from and where its work merges to. In TOGAF terms: The Architecture Landscape in the Architecture Repository: the models at strategic, segment, capability and transition levels. The goal: you see which models derive from which. Let's do it together.
+First, we open Model Admin, then Model hierarchy.
+Next, we read the tree of parents and children.
+And finally, we click a model to open it.
+And there it is. You see which models derive from which. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

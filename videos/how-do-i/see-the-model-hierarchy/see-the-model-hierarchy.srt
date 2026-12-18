@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:03,810
+Pieter, who looks after Protea's architecture model,
+
+2
+00:00:03,810 --> 00:00:05,850
+needs to see the model hierarchy.
+
+3
+00:00:05,850 --> 00:00:07,020
+Why does it matter?
+
+4
+00:00:07,020 --> 00:00:10,790
+Model families (roots, library models, children) form a tree.
+
+5
+00:00:11,790 --> 00:00:15,630
+Seeing it shows where a model's metamodel comes from and where
+
+6
+00:00:15,630 --> 00:00:16,800
+its work merges to.
+
+7
+00:00:16,800 --> 00:00:20,640
+In TOGAF terms: The Architecture Landscape in the Architecture
+
+8
+00:00:20,640 --> 00:00:23,420
+Repository: the models at strategic, segment,
+
+9
+00:00:23,420 --> 00:00:25,460
+capability and transition levels.
+
+10
+00:00:25,460 --> 00:00:28,500
+The goal: you see which models derive from which.
+
+11
+00:00:28,500 --> 00:00:29,790
+Let's do it together.
+
+12
+00:00:31,190 --> 00:00:34,530
+First, we open Model Admin, then Model hierarchy.
+
+13
+00:00:38,180 --> 00:00:40,710
+Next, we read the tree of parents and children.
+
+14
+00:00:42,110 --> 00:00:44,580
+And finally, we click a model to open it.
+
+15
+00:00:46,180 --> 00:00:47,180
+And there it is.
+
+16
+00:00:47,180 --> 00:00:49,630
+You see which models derive from which.
+
+17
+00:00:49,630 --> 00:00:53,260
+Every field on this screen is explained on this task's own
+
+18
+00:00:53,260 --> 00:00:54,520
+page on the website.
+
+19
+00:00:54,520 --> 00:00:57,590
+EA Explorer: open-source enterprise architecture,
+
+20
+00:00:57,590 --> 00:00:58,780
+ready when you are.

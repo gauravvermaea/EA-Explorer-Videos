@@ -1,0 +1,91 @@
+1
+00:00:00,600 --> 00:00:02,850
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,850 --> 00:00:05,450
+needs to see a project's content framework.
+
+3
+00:00:05,450 --> 00:00:06,610
+Why does it matter?
+
+4
+00:00:06,610 --> 00:00:09,700
+The TOGAF content framework lists the deliverables,
+
+5
+00:00:09,700 --> 00:00:13,160
+artifacts and building blocks architecture work produces.
+
+6
+00:00:14,160 --> 00:00:17,680
+Seeing a project against it shows what is there and what is
+
+7
+00:00:17,680 --> 00:00:18,160
+missing.
+
+8
+00:00:18,160 --> 00:00:21,270
+In TOGAF terms: The content framework: deliverables,
+
+9
+00:00:21,270 --> 00:00:23,060
+artifacts and building blocks.
+
+10
+00:00:23,060 --> 00:00:26,460
+The goal: you see what a project has produced against the
+
+11
+00:00:26,460 --> 00:00:27,540
+content framework.
+
+12
+00:00:27,540 --> 00:00:28,790
+Let's do it together.
+
+13
+00:00:30,190 --> 00:00:32,790
+First, we open the project, Architecture,
+
+14
+00:00:32,790 --> 00:00:34,240
+then Content framework.
+
+15
+00:00:36,060 --> 00:00:39,400
+And finally, we open an area; read what is there and what is
+
+16
+00:00:39,400 --> 00:00:39,850
+missing.
+
+17
+00:00:41,450 --> 00:00:42,620
+That's all it takes.
+
+18
+00:00:42,620 --> 00:00:45,840
+You see what a project has produced against the content
+
+19
+00:00:45,840 --> 00:00:46,420
+framework.
+
+20
+00:00:46,420 --> 00:00:49,820
+Every field on this screen is explained on this task's own
+
+21
+00:00:49,820 --> 00:00:50,990
+page on the website.
+
+22
+00:00:50,990 --> 00:00:54,500
+EA Explorer: your whole architecture practice, in one place.
+
+23
+00:00:54,500 --> 00:00:56,950
+Open source, and built for the whole team.

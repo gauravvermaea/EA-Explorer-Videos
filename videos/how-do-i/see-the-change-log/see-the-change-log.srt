@@ -1,0 +1,79 @@
+1
+00:00:00,600 --> 00:00:02,940
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,940 --> 00:00:04,700
+needs to see the change log.
+
+3
+00:00:04,700 --> 00:00:05,900
+Why does it matter?
+
+4
+00:00:05,900 --> 00:00:09,250
+The change log is the running record of what changed,
+
+5
+00:00:09,250 --> 00:00:11,210
+by whom and why, across models.
+
+6
+00:00:12,210 --> 00:00:15,830
+It answers "what happened last week?" and supports audits.
+
+7
+00:00:15,830 --> 00:00:19,330
+In TOGAF terms: Phase H and the Architecture Repository:
+
+8
+00:00:19,330 --> 00:00:23,200
+change to the baseline is controlled, recorded and reversible.
+
+9
+00:00:23,200 --> 00:00:27,070
+The goal: you see every committed change across the models you
+
+10
+00:00:27,070 --> 00:00:27,570
+can see.
+
+11
+00:00:27,570 --> 00:00:28,880
+Let's do it together.
+
+12
+00:00:30,280 --> 00:00:33,380
+First, we open Architecture Work, then Change log.
+
+13
+00:00:36,110 --> 00:00:38,790
+Next, we filter by model, person or date.
+
+14
+00:00:40,190 --> 00:00:43,320
+And finally, we open an entry for before and after.
+
+15
+00:00:44,920 --> 00:00:46,080
+That's all it takes.
+
+16
+00:00:46,080 --> 00:00:49,630
+You see every committed change across the models you can see.
+
+17
+00:00:49,630 --> 00:00:52,990
+Every field on this screen is explained on this task's own
+
+18
+00:00:52,990 --> 00:00:54,160
+page on the website.
+
+19
+00:00:54,160 --> 00:00:57,530
+That's EA Explorer: from the first question to the board's
+
+20
+00:00:57,530 --> 00:00:59,090
+decision, all in one place.

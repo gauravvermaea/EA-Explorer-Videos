@@ -9,9 +9,10 @@ how the work is done, and where it stands, is in the code repository, cloned bes
 - They are made in the code repository's `videos/` folder (ignored by git there, never checked in): `videos\make-all.ps1`
   films the How do I pages and the stories on the screens (`-Kind how-do-i`, `-Only <names>`); command-line How do I
   pages get no video (owner, 15 Dec 2026).
-- They are copied into `videos/` here (the same folders: `how-do-i/<page>/`, `Guides/`, `EA-Explorere-At-Work/`) and
+- They are copied into `videos/` here (the same folders: `how-do-i/<page>/`, `Demos/<name>/`, `Guides/`, `EA-Explorere-At-Work/`) and
   pushed one at a time by `push-videos.ps1` (files of 100 MB or more are refused by GitHub). `work\prepare-19.5.ps1 -Videos`
-  in the code repository does both.
+  in the code repository does both; since 23 Dec 2026 `videos\make-videos.ps1` makes what is left, copies it here (a video of
+  95 MB or more made smaller first) and pushes it.
 - `push-videos.ps1`, `make-page.py` and `index.html` are this folder's own and stay out of git (`.gitignore`).
 
 ## YouTube

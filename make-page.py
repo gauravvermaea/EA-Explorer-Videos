@@ -17,6 +17,7 @@ VIDEOS = HERE / "videos"
 
 TABS = [  # (tab, folder under videos/ or "" for the top level, what it is)
     ("Start here", "", "The Story and the two-minute film: EA Explorer in a few minutes."),
+    ("Demos", "Demos", "The demos: EA Explorer told as stories at Protea Insurance, from the short product demo to each role."),
     ("Guides", "Guides", "The guides: each walks through one of the printed guides."),
     ("EA Explorer at work", "EA-Explorere-At-Work", "Short stories of people at work in EA Explorer, one for each role."),
     ("How do I", "how-do-i", "Short videos, one task each."),

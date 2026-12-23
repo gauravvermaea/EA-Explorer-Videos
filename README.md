@@ -8,11 +8,12 @@ The same videos are on YouTube: [youtube.com/@ea-explorer-os](https://www.youtub
 | Folder | What is in it |
 | --- | --- |
 | `videos/` | *The Story* and the *Two Minute Video* |
+| `videos/Demos/` | The demos: the short and the full product demo, one for each role, and the deep dives (trade-offs, setting up a practice, XML, security) |
 | `videos/Guides/` | The guides: overview, install, admin, developer, operator, DR, security and more |
 | `videos/EA-Explorere-At-Work/` | EA Explorer at work: a day at Protea Insurance, one video for each role, and more |
 | `videos/how-do-i/` | The short "How do I ...?" videos, one task each |
 
-Each "How do I" and "At work" video has its own folder with the `.mp4`, its subtitles (`.srt`) and its
+Each "How do I", "Demos" and "At work" video has its own folder with the `.mp4`, its subtitles (`.srt`) and its
 transcript (`.txt`).
 
 To download everything: **Code > Download ZIP**, or `git clone https://github.com/gauravvermaea/EA-Explorer-Videos.git`.

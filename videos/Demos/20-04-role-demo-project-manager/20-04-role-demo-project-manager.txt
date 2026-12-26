@@ -1,0 +1,90 @@
+TITLE: EA Explorer for project managers
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, project manager, architecture governance
+
+DESCRIPTION:
+Lindiwe runs the project; the architects run the architecture
+
+This story is for project managers. Lindiwe runs Protea's claims transformation: its plan, its people and its governance. She changes no architecture herself, and she always knows where the project stands.
+
+Chapters:
+0:00 Introduction
+0:15 Monday morning at Protea Insurance
+1:38 Lindiwe runs the project; the architects run the architecture
+2:29 A change starts as a project
+3:50 The people who care, and what they need to know
+4:55 Keeping the project moving
+5:35 Decisions that can be proved
+6:49 Projects at every stage, side by side
+8:09 Asking for help, and asking people what they know
+8:39 Help, wherever you are
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+This story is for project managers. Lindiwe runs Protea's claims transformation: its plan, its people and its governance. She changes no architecture herself, and she always knows where the project stands.
+Monday morning at Protea Insurance.
+Zanele Khumalo is Protea's lead architect. She has a board meeting on Friday, three projects asking for her time, and a CIO who wants to know whether the claims transformation is on track. Her day starts here, because everything she is part of is on one page.
+Two things are waiting for her: Ravi wants a review of his payments design, and the architecture board has a decision to sign. She does not have to remember who asked what, or dig through her inbox for it.
+Her models are where she left them on Friday: the estate, the target state, the scenario the board is weighing. Each one has its own people and its own history, so nobody overwrites anybody.
+And her projects. At Protea every change to the architecture happens inside a project, so when the board asks why something was decided, the answer is in one place, with the people who decided it.
+Someone in the corridor asks her about the claims platform. She searches, and finds it in the estate, in two projects and in a decision record, before the conversation is over.
+Zanele set her profile once: how she wants to be told about things, and the theme she likes for long evenings.
+Her tasks from every project and every model are in one list, so nothing waits on her without her knowing.
+Lindiwe runs the project; the architects run the architecture.
+Lindiwe Sithole is the claims transformation's project manager. She is not an architect, and she does not want to be one. Her job is the plan, the people and the governance. She reads every model, and changes none.
+Every second Friday she updates the status: this week amber, because the technology architecture waits for the infrastructure team.
+She keeps the stakeholders close, and the right ones informed.
+She raises the risk that the infrastructure team is late, and follows it until it is closed.
+And when a new architect joins, she gives them the Architect role on the project. She can give or take only three roles, Project Manager, Architect and Stakeholder, and never her own.
+A change starts as a project.
+Protea has decided to transform how it handles claims by 2028. Zanele does not start with a slide deck. She starts with a project, and its home tells everyone where it stands: what is due, what waits for sign-off, what is at risk.
+The first thing she writes is the charter: the question the project answers, its sponsor, its scope, how success will be measured. Naledi approved it before any work began, so nobody argues about the goal in month six.
+The project's base says which models it starts from and which it will change, so every gap and every decision later points at real content, not at someone's memory.
+And the TOGAF ADM gives the work its shape: the preliminary phase, the vision, the business, data, application and technology architectures, and the plan to get there, each with its steps and deliverables.
+Zanele put the steps in the order Protea works, and gave each to someone.
+A new project starts from a template, from another project, or blank. The wizard asks its questions once.
+Each phase has its documents, with versions, and a step that does not apply can be marked not needed, with a reason. The method fits the project, not the other way round.
+The people who care, and what they need to know.
+A transformation succeeds or fails on its people. Zanele lists the stakeholders with their concerns in their own words: the head of claims worries about service levels, finance about the cost of running two systems.
+The organisation the project serves, its units and who does what in them.
+Each concern becomes a key question the project must answer. When an answer is ready, it points to the views and documents that hold it, and the person who asked decides whether it answers them.
+The reviews, the workshops and the sign-off dates are on the project's calendar, which anyone can follow from their own calendar application.
+And the tasks, so everyone knows what they owe whom, by when.
+The stakeholder matrix shows power and interest at a glance: whom to keep close, whom to keep informed.
+An answer nobody has accepted is not an answer yet. The question stays open until the person who asked agrees.
+Keeping the project moving.
+Lindiwe keeps the plan: the milestones, the phases and their dates, and a status report every two weeks, green, amber or red, with what happens next.
+The content framework shows which deliverables the method asks for and which the project already has, so nothing is forgotten at the end.
+The documents live with the project, with their versions, checked out and in, never as attachments lost in someone's inbox.
+New documents start from Protea's own templates.
+And whatever else the project needs to track has a sheet of its own.
+Decisions that can be proved.
+Protea's principles come from the architecture board. The project refines them for claims, and every decision is checked against them.
+The standards the new platform must meet, and how compliance will be reviewed.
+Everything that needs a decision lives in the governance log: decisions, risks, issues, dispensations, change requests, each with its owner and its history. When the new platform cannot meet a standard yet, it gets a dispensation with an end date, not a quiet exception.
+Sign-off is built in. The right people approve, with a quorum where it matters, and the evidence is kept with the approval.
+And the project report tells the whole story for anyone who missed it: what was asked, what was decided, what is signed, what is still open. Naledi reads it on Friday morning instead of holding a status meeting.
+The architecture board sees what waits for it across every project, and a dispensation about to end is listed before it does.
+A risk is approved by both sign-off people in turn, or sent back with a reason, changed, and sent again. Every step is kept.
+Projects at every stage, side by side.
+Naledi has five other architecture projects under way, and each is at a different stage. She wants to know, without a meeting, which ones need her.
+Protea's motor claims intake started last week: a kick-off status report, green, and the vision milestone five weeks away. Nothing to worry about yet.
+Fynbos broker onboarding has its vision agreed: the preliminary phase and the architecture vision are complete, and business architecture starts next.
+Karoo Re's finance systems are half way. Business, data and applications are signed off, but the status is amber: the technology architecture waits for an infrastructure team on a data centre move. That one needs a phone call.
+Protea's policy platform is planning its move, and its migration plan milestone is late. Amber again, with the reason and the next step written down.
+And Fynbos's HR systems consolidation is complete: every phase done, the project marked complete, its report the record of what was decided and why.
+Each project's tasks are shared between its project manager, its architect and its lead architect, so Naledi knows who to call.
+Asking for help, and asking people what they know.
+When a claims manager needs access to the estate, she asks on the service desk, and the request reaches the right group.
+The group works its queue, and she is told when it is done.
+When Pieter needs every application owner to confirm their applications, he sends a survey, and the answers come back into the model, after review.
+And once a year the practice measures its own maturity.
+Help, wherever you are.
+When Ravi forgets how to do something, the documentation is inside the application and on the website: a How do I page for every task, printed guides, tutorials and videos.
+And every page, tab, field and button has its own help, a question mark away.
+A project run in the open, from the charter to the last sign-off. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

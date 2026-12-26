@@ -1,0 +1,723 @@
+1
+00:00:00,600 --> 00:00:02,820
+This story is for project managers.
+
+2
+00:00:02,820 --> 00:00:06,230
+Lindiwe runs Protea's claims transformation: its plan,
+
+3
+00:00:06,230 --> 00:00:08,130
+its people and its governance.
+
+4
+00:00:08,130 --> 00:00:10,410
+She changes no architecture herself,
+
+5
+00:00:10,410 --> 00:00:13,320
+and she always knows where the project stands.
+
+6
+00:00:14,520 --> 00:00:16,770
+Monday morning at Protea Insurance.
+
+7
+00:00:17,770 --> 00:00:20,310
+Zanele Khumalo is Protea's lead architect.
+
+8
+00:00:20,310 --> 00:00:22,360
+She has a board meeting on Friday,
+
+9
+00:00:22,360 --> 00:00:24,480
+three projects asking for her time,
+
+10
+00:00:24,480 --> 00:00:28,170
+and a CIO who wants to know whether the claims transformation
+
+11
+00:00:28,170 --> 00:00:28,890
+is on track.
+
+12
+00:00:28,890 --> 00:00:32,520
+Her day starts here, because everything she is part of is on
+
+13
+00:00:32,520 --> 00:00:33,060
+one page.
+
+14
+00:00:34,460 --> 00:00:37,700
+Two things are waiting for her: Ravi wants a review of his
+
+15
+00:00:37,700 --> 00:00:41,100
+payments design, and the architecture board has a decision to
+
+16
+00:00:41,100 --> 00:00:41,380
+sign.
+
+17
+00:00:41,380 --> 00:00:43,890
+She does not have to remember who asked what,
+
+18
+00:00:43,890 --> 00:00:45,670
+or dig through her inbox for it.
+
+19
+00:00:47,070 --> 00:00:50,420
+Her models are where she left them on Friday: the estate,
+
+20
+00:00:50,420 --> 00:00:53,530
+the target state, the scenario the board is weighing.
+
+21
+00:00:53,530 --> 00:00:56,340
+Each one has its own people and its own history,
+
+22
+00:00:56,340 --> 00:00:58,050
+so nobody overwrites anybody.
+
+23
+00:00:59,450 --> 00:01:00,440
+And her projects.
+
+24
+00:01:00,440 --> 00:01:03,890
+At Protea every change to the architecture happens inside a
+
+25
+00:01:03,890 --> 00:01:07,270
+project, so when the board asks why something was decided,
+
+26
+00:01:07,270 --> 00:01:10,720
+the answer is in one place, with the people who decided it.
+
+27
+00:01:12,120 --> 00:01:15,570
+Someone in the corridor asks her about the claims platform.
+
+28
+00:01:15,570 --> 00:01:17,970
+She searches, and finds it in the estate,
+
+29
+00:01:17,970 --> 00:01:20,370
+in two projects and in a decision record,
+
+30
+00:01:20,370 --> 00:01:22,240
+before the conversation is over.
+
+31
+00:01:23,640 --> 00:01:26,890
+Zanele set her profile once: how she wants to be told about
+
+32
+00:01:26,890 --> 00:01:29,640
+things, and the theme she likes for long evenings.
+
+33
+00:01:31,040 --> 00:01:34,320
+Her tasks from every project and every model are in one list,
+
+34
+00:01:34,320 --> 00:01:36,680
+so nothing waits on her without her knowing.
+
+35
+00:01:38,280 --> 00:01:41,970
+Lindiwe runs the project; the architects run the architecture.
+
+36
+00:01:42,970 --> 00:01:46,170
+Lindiwe Sithole is the claims transformation's project
+
+37
+00:01:46,170 --> 00:01:46,650
+manager.
+
+38
+00:01:46,650 --> 00:01:50,030
+She is not an architect, and she does not want to be one.
+
+39
+00:01:50,030 --> 00:01:53,050
+Her job is the plan, the people and the governance.
+
+40
+00:01:53,050 --> 00:01:55,430
+She reads every model, and changes none.
+
+41
+00:01:56,830 --> 00:01:59,300
+Every second Friday she updates the status:
+
+42
+00:01:59,300 --> 00:02:02,860
+this week amber, because the technology architecture waits for
+
+43
+00:02:02,860 --> 00:02:04,240
+the infrastructure team.
+
+44
+00:02:05,640 --> 00:02:08,900
+She keeps the stakeholders close, and the right ones informed.
+
+45
+00:02:10,300 --> 00:02:13,400
+She raises the risk that the infrastructure team is late,
+
+46
+00:02:13,400 --> 00:02:15,250
+and follows it until it is closed.
+
+47
+00:02:16,650 --> 00:02:20,130
+And when a new architect joins, she gives them the Architect
+
+48
+00:02:20,130 --> 00:02:21,300
+role on the project.
+
+49
+00:02:21,300 --> 00:02:23,500
+She can give or take only three roles,
+
+50
+00:02:23,500 --> 00:02:27,100
+Project Manager, Architect and Stakeholder, and never her own.
+
+51
+00:02:28,700 --> 00:02:30,550
+A change starts as a project.
+
+52
+00:02:31,550 --> 00:02:35,580
+Protea has decided to transform how it handles claims by 2028.
+
+53
+00:02:35,580 --> 00:02:38,190
+Zanele does not start with a slide deck.
+
+54
+00:02:38,190 --> 00:02:42,090
+She starts with a project, and its home tells everyone where
+
+55
+00:02:42,090 --> 00:02:45,220
+it stands: what is due, what waits for sign-off,
+
+56
+00:02:45,220 --> 00:02:46,260
+what is at risk.
+
+57
+00:02:47,660 --> 00:02:50,100
+The first thing she writes is the charter:
+
+58
+00:02:50,100 --> 00:02:53,420
+the question the project answers, its sponsor, its scope,
+
+59
+00:02:53,420 --> 00:02:55,110
+how success will be measured.
+
+60
+00:02:55,110 --> 00:02:57,500
+Naledi approved it before any work began,
+
+61
+00:02:57,500 --> 00:03:00,120
+so nobody argues about the goal in month six.
+
+62
+00:03:01,520 --> 00:03:04,990
+The project's base says which models it starts from and which
+
+63
+00:03:04,990 --> 00:03:08,390
+it will change, so every gap and every decision later points
+
+64
+00:03:08,390 --> 00:03:10,720
+at real content, not at someone's memory.
+
+65
+00:03:12,120 --> 00:03:14,740
+And the TOGAF ADM gives the work its shape:
+
+66
+00:03:14,740 --> 00:03:17,670
+the preliminary phase, the vision, the business,
+
+67
+00:03:17,670 --> 00:03:20,540
+data, application and technology architectures,
+
+68
+00:03:20,540 --> 00:03:23,590
+and the plan to get there, each with its steps and
+
+69
+00:03:23,590 --> 00:03:24,380
+deliverables.
+
+70
+00:03:25,780 --> 00:03:28,370
+Zanele put the steps in the order Protea works,
+
+71
+00:03:28,370 --> 00:03:29,750
+and gave each to someone.
+
+72
+00:03:31,150 --> 00:03:34,570
+A new project starts from a template, from another project,
+
+73
+00:03:34,570 --> 00:03:35,090
+or blank.
+
+74
+00:03:35,090 --> 00:03:37,120
+The wizard asks its questions once.
+
+75
+00:03:38,520 --> 00:03:41,090
+Each phase has its documents, with versions,
+
+76
+00:03:41,090 --> 00:03:44,350
+and a step that does not apply can be marked not needed,
+
+77
+00:03:44,350 --> 00:03:45,170
+with a reason.
+
+78
+00:03:45,170 --> 00:03:48,260
+The method fits the project, not the other way round.
+
+79
+00:03:49,860 --> 00:03:52,290
+The people who care, and what they need to know.
+
+80
+00:03:53,290 --> 00:03:56,200
+A transformation succeeds or fails on its people.
+
+81
+00:03:56,200 --> 00:03:59,870
+Zanele lists the stakeholders with their concerns in their own
+
+82
+00:03:59,870 --> 00:04:03,140
+words: the head of claims worries about service levels,
+
+83
+00:04:03,140 --> 00:04:05,860
+finance about the cost of running two systems.
+
+84
+00:04:07,260 --> 00:04:09,250
+The organisation the project serves,
+
+85
+00:04:09,250 --> 00:04:11,240
+its units and who does what in them.
+
+86
+00:04:12,640 --> 00:04:16,100
+Each concern becomes a key question the project must answer.
+
+87
+00:04:16,100 --> 00:04:19,610
+When an answer is ready, it points to the views and documents
+
+88
+00:04:19,610 --> 00:04:22,900
+that hold it, and the person who asked decides whether it
+
+89
+00:04:22,900 --> 00:04:23,650
+answers them.
+
+90
+00:04:25,050 --> 00:04:28,370
+The reviews, the workshops and the sign-off dates are on the
+
+91
+00:04:28,370 --> 00:04:31,580
+project's calendar, which anyone can follow from their own
+
+92
+00:04:31,580 --> 00:04:32,740
+calendar application.
+
+93
+00:04:34,140 --> 00:04:37,600
+And the tasks, so everyone knows what they owe whom, by when.
+
+94
+00:04:39,000 --> 00:04:42,330
+The stakeholder matrix shows power and interest at a glance:
+
+95
+00:04:42,330 --> 00:04:44,650
+whom to keep close, whom to keep informed.
+
+96
+00:04:46,050 --> 00:04:49,380
+An answer nobody has accepted is not an answer yet.
+
+97
+00:04:49,380 --> 00:04:53,170
+The question stays open until the person who asked agrees.
+
+98
+00:04:54,920 --> 00:04:56,520
+Keeping the project moving.
+
+99
+00:04:57,520 --> 00:04:59,940
+Lindiwe keeps the plan: the milestones,
+
+100
+00:04:59,940 --> 00:05:03,470
+the phases and their dates, and a status report every two
+
+101
+00:05:03,470 --> 00:05:06,620
+weeks, green, amber or red, with what happens next.
+
+102
+00:05:08,020 --> 00:05:11,470
+The content framework shows which deliverables the method asks
+
+103
+00:05:11,470 --> 00:05:13,590
+for and which the project already has,
+
+104
+00:05:13,590 --> 00:05:15,540
+so nothing is forgotten at the end.
+
+105
+00:05:16,940 --> 00:05:19,060
+The documents live with the project,
+
+106
+00:05:19,060 --> 00:05:21,410
+with their versions, checked out and in,
+
+107
+00:05:21,410 --> 00:05:24,050
+never as attachments lost in someone's inbox.
+
+108
+00:05:25,450 --> 00:05:28,130
+New documents start from Protea's own templates.
+
+109
+00:05:29,530 --> 00:05:32,650
+And whatever else the project needs to track has a sheet of
+
+110
+00:05:32,650 --> 00:05:33,070
+its own.
+
+111
+00:05:34,670 --> 00:05:36,380
+Decisions that can be proved.
+
+112
+00:05:37,380 --> 00:05:40,400
+Protea's principles come from the architecture board.
+
+113
+00:05:40,400 --> 00:05:42,460
+The project refines them for claims,
+
+114
+00:05:42,460 --> 00:05:44,910
+and every decision is checked against them.
+
+115
+00:05:46,310 --> 00:05:48,500
+The standards the new platform must meet,
+
+116
+00:05:48,500 --> 00:05:50,430
+and how compliance will be reviewed.
+
+117
+00:05:51,830 --> 00:05:55,580
+Everything that needs a decision lives in the governance log:
+
+118
+00:05:55,580 --> 00:05:59,090
+decisions, risks, issues, dispensations, change requests,
+
+119
+00:05:59,090 --> 00:06:01,300
+each with its owner and its history.
+
+120
+00:06:01,300 --> 00:06:04,320
+When the new platform cannot meet a standard yet,
+
+121
+00:06:04,320 --> 00:06:06,780
+it gets a dispensation with an end date,
+
+122
+00:06:06,780 --> 00:06:08,130
+not a quiet exception.
+
+123
+00:06:09,530 --> 00:06:10,680
+Sign-off is built in.
+
+124
+00:06:10,680 --> 00:06:13,810
+The right people approve, with a quorum where it matters,
+
+125
+00:06:13,810 --> 00:06:16,170
+and the evidence is kept with the approval.
+
+126
+00:06:17,570 --> 00:06:20,990
+And the project report tells the whole story for anyone who
+
+127
+00:06:20,990 --> 00:06:23,550
+missed it: what was asked, what was decided,
+
+128
+00:06:23,550 --> 00:06:25,580
+what is signed, what is still open.
+
+129
+00:06:25,580 --> 00:06:29,110
+Naledi reads it on Friday morning instead of holding a status
+
+130
+00:06:29,110 --> 00:06:29,580
+meeting.
+
+131
+00:06:30,980 --> 00:06:34,240
+The architecture board sees what waits for it across every
+
+132
+00:06:34,240 --> 00:06:37,610
+project, and a dispensation about to end is listed before it
+
+133
+00:06:37,610 --> 00:06:37,890
+does.
+
+134
+00:06:39,290 --> 00:06:42,580
+A risk is approved by both sign-off people in turn,
+
+135
+00:06:42,580 --> 00:06:45,940
+or sent back with a reason, changed, and sent again.
+
+136
+00:06:45,940 --> 00:06:47,170
+Every step is kept.
+
+137
+00:06:48,770 --> 00:06:51,380
+Projects at every stage, side by side.
+
+138
+00:06:52,380 --> 00:06:55,480
+Naledi has five other architecture projects under way,
+
+139
+00:06:55,480 --> 00:06:57,370
+and each is at a different stage.
+
+140
+00:06:57,370 --> 00:07:00,700
+She wants to know, without a meeting, which ones need her.
+
+141
+00:07:02,100 --> 00:07:05,140
+Protea's motor claims intake started last week:
+
+142
+00:07:05,140 --> 00:07:07,210
+a kick-off status report, green,
+
+143
+00:07:07,210 --> 00:07:09,860
+and the vision milestone five weeks away.
+
+144
+00:07:09,860 --> 00:07:11,600
+Nothing to worry about yet.
+
+145
+00:07:13,000 --> 00:07:15,780
+Fynbos broker onboarding has its vision agreed:
+
+146
+00:07:15,780 --> 00:07:18,920
+the preliminary phase and the architecture vision are
+
+147
+00:07:18,920 --> 00:07:21,770
+complete, and business architecture starts next.
+
+148
+00:07:23,170 --> 00:07:25,680
+Karoo Re's finance systems are half way.
+
+149
+00:07:25,680 --> 00:07:28,630
+Business, data and applications are signed off,
+
+150
+00:07:28,630 --> 00:07:32,520
+but the status is amber: the technology architecture waits for
+
+151
+00:07:32,520 --> 00:07:35,350
+an infrastructure team on a data centre move.
+
+152
+00:07:35,350 --> 00:07:37,110
+That one needs a phone call.
+
+153
+00:07:38,510 --> 00:07:41,320
+Protea's policy platform is planning its move,
+
+154
+00:07:41,320 --> 00:07:43,820
+and its migration plan milestone is late.
+
+155
+00:07:43,820 --> 00:07:47,480
+Amber again, with the reason and the next step written down.
+
+156
+00:07:48,880 --> 00:07:52,120
+And Fynbos's HR systems consolidation is complete:
+
+157
+00:07:52,120 --> 00:07:55,090
+every phase done, the project marked complete,
+
+158
+00:07:55,090 --> 00:07:58,330
+its report the record of what was decided and why.
+
+159
+00:07:59,730 --> 00:08:03,280
+Each project's tasks are shared between its project manager,
+
+160
+00:08:03,280 --> 00:08:05,470
+its architect and its lead architect,
+
+161
+00:08:05,470 --> 00:08:07,130
+so Naledi knows who to call.
+
+162
+00:08:08,730 --> 00:08:11,420
+Asking for help, and asking people what they know.
+
+163
+00:08:12,420 --> 00:08:15,200
+When a claims manager needs access to the estate,
+
+164
+00:08:15,200 --> 00:08:18,440
+she asks on the service desk, and the request reaches the
+
+165
+00:08:18,440 --> 00:08:19,130
+right group.
+
+166
+00:08:20,530 --> 00:08:23,470
+The group works its queue, and she is told when it is done.
+
+167
+00:08:24,870 --> 00:08:28,240
+When Pieter needs every application owner to confirm their
+
+168
+00:08:28,240 --> 00:08:30,110
+applications, he sends a survey,
+
+169
+00:08:30,110 --> 00:08:33,310
+and the answers come back into the model, after review.
+
+170
+00:08:34,710 --> 00:08:37,610
+And once a year the practice measures its own maturity.
+
+171
+00:08:39,210 --> 00:08:40,630
+Help, wherever you are.
+
+172
+00:08:41,630 --> 00:08:43,980
+When Ravi forgets how to do something,
+
+173
+00:08:43,980 --> 00:08:47,330
+the documentation is inside the application and on the
+
+174
+00:08:47,330 --> 00:08:49,810
+website: a How do I page for every task,
+
+175
+00:08:49,810 --> 00:08:52,100
+printed guides, tutorials and videos.
+
+176
+00:08:53,500 --> 00:08:56,700
+And every page, tab, field and button has its own help,
+
+177
+00:08:56,700 --> 00:08:57,930
+a question mark away.
+
+178
+00:08:59,530 --> 00:09:02,860
+A project run in the open, from the charter to the last
+
+179
+00:09:02,860 --> 00:09:03,410
+sign-off.
+
+180
+00:09:03,410 --> 00:09:07,040
+EA Explorer: your whole architecture practice, in one place.
+
+181
+00:09:07,040 --> 00:09:09,590
+Open source, and built for the whole team.

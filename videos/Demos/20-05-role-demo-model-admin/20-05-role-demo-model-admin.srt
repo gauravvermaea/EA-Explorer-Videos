@@ -1,0 +1,703 @@
+1
+00:00:00,600 --> 00:00:02,900
+This story is for model administrators.
+
+2
+00:00:02,900 --> 00:00:04,900
+If people stop trusting the model,
+
+3
+00:00:04,900 --> 00:00:07,200
+they go back to their own spreadsheets.
+
+4
+00:00:07,200 --> 00:00:10,610
+Pieter's job is to make sure that never happens at Protea.
+
+5
+00:00:11,810 --> 00:00:14,060
+Monday morning at Protea Insurance.
+
+6
+00:00:15,060 --> 00:00:17,600
+Zanele Khumalo is Protea's lead architect.
+
+7
+00:00:17,600 --> 00:00:19,650
+She has a board meeting on Friday,
+
+8
+00:00:19,650 --> 00:00:21,770
+three projects asking for her time,
+
+9
+00:00:21,770 --> 00:00:25,460
+and a CIO who wants to know whether the claims transformation
+
+10
+00:00:25,460 --> 00:00:26,180
+is on track.
+
+11
+00:00:26,180 --> 00:00:29,810
+Her day starts here, because everything she is part of is on
+
+12
+00:00:29,810 --> 00:00:30,350
+one page.
+
+13
+00:00:31,750 --> 00:00:34,990
+Two things are waiting for her: Ravi wants a review of his
+
+14
+00:00:34,990 --> 00:00:38,390
+payments design, and the architecture board has a decision to
+
+15
+00:00:38,390 --> 00:00:38,670
+sign.
+
+16
+00:00:38,670 --> 00:00:41,180
+She does not have to remember who asked what,
+
+17
+00:00:41,180 --> 00:00:42,960
+or dig through her inbox for it.
+
+18
+00:00:44,360 --> 00:00:47,710
+Her models are where she left them on Friday: the estate,
+
+19
+00:00:47,710 --> 00:00:50,820
+the target state, the scenario the board is weighing.
+
+20
+00:00:50,820 --> 00:00:53,630
+Each one has its own people and its own history,
+
+21
+00:00:53,630 --> 00:00:55,340
+so nobody overwrites anybody.
+
+22
+00:00:56,740 --> 00:00:57,730
+And her projects.
+
+23
+00:00:57,730 --> 00:01:01,180
+At Protea every change to the architecture happens inside a
+
+24
+00:01:01,180 --> 00:01:04,560
+project, so when the board asks why something was decided,
+
+25
+00:01:04,560 --> 00:01:08,010
+the answer is in one place, with the people who decided it.
+
+26
+00:01:09,410 --> 00:01:12,860
+Someone in the corridor asks her about the claims platform.
+
+27
+00:01:12,860 --> 00:01:15,260
+She searches, and finds it in the estate,
+
+28
+00:01:15,260 --> 00:01:17,660
+in two projects and in a decision record,
+
+29
+00:01:17,660 --> 00:01:19,530
+before the conversation is over.
+
+30
+00:01:20,930 --> 00:01:24,180
+Zanele set her profile once: how she wants to be told about
+
+31
+00:01:24,180 --> 00:01:26,930
+things, and the theme she likes for long evenings.
+
+32
+00:01:28,330 --> 00:01:31,610
+Her tasks from every project and every model are in one list,
+
+33
+00:01:31,610 --> 00:01:33,970
+so nothing waits on her without her knowing.
+
+34
+00:01:35,570 --> 00:01:37,890
+Agreeing how Protea describes itself.
+
+35
+00:01:38,890 --> 00:01:41,740
+Pieter van Wyk keeps Protea's model honest.
+
+36
+00:01:41,740 --> 00:01:45,840
+His first job was to agree what Protea records about each kind
+
+37
+00:01:45,840 --> 00:01:48,490
+of thing: an owner, a lifecycle, a cost,
+
+38
+00:01:48,490 --> 00:01:49,940
+a TIME classification.
+
+39
+00:01:49,940 --> 00:01:53,850
+Protea's model is ArchiMate 4, with a few extensions of its
+
+40
+00:01:53,850 --> 00:01:54,110
+own.
+
+41
+00:01:55,510 --> 00:01:58,450
+When the claims team asked to record recovery rates,
+
+42
+00:01:58,450 --> 00:02:00,320
+Pieter did not just add a column.
+
+43
+00:02:00,320 --> 00:02:02,810
+He drafted the change, the team reviewed it,
+
+44
+00:02:02,810 --> 00:02:04,800
+the architecture board approved it,
+
+45
+00:02:04,800 --> 00:02:08,250
+and only then was it pushed down to every model that uses it.
+
+46
+00:02:09,650 --> 00:02:12,060
+His rules warn instead of block, on purpose.
+
+47
+00:02:12,060 --> 00:02:15,390
+He would rather people save what they know today and fill the
+
+48
+00:02:15,390 --> 00:02:18,670
+gaps tomorrow than keep it in a spreadsheet because the tool
+
+49
+00:02:18,670 --> 00:02:19,710
+would not let them.
+
+50
+00:02:21,110 --> 00:02:23,740
+Each type belongs to a domain, strategy,
+
+51
+00:02:23,740 --> 00:02:25,980
+business, application, technology,
+
+52
+00:02:25,980 --> 00:02:30,000
+motivation or implementation, with its own colour and icon in
+
+53
+00:02:30,000 --> 00:02:30,720
+every view.
+
+54
+00:02:32,120 --> 00:02:34,970
+A change can be forced down to every child model,
+
+55
+00:02:34,970 --> 00:02:38,570
+or offered, and a child's model administrator can turn it down
+
+56
+00:02:38,570 --> 00:02:39,380
+with a reason.
+
+57
+00:02:40,980 --> 00:02:43,010
+Keeping the family of models in order.
+
+58
+00:02:44,010 --> 00:02:46,410
+Pieter looks after more than the estate:
+
+59
+00:02:46,410 --> 00:02:49,650
+reference models, target states, every project's copy.
+
+60
+00:02:49,650 --> 00:02:51,450
+Each has an owner and a state.
+
+61
+00:02:52,850 --> 00:02:54,020
+They form a family.
+
+62
+00:02:54,020 --> 00:02:57,220
+The claims project's model is a child of the estate:
+
+63
+00:02:57,220 --> 00:03:00,670
+changes flow down to it, and its work comes back up as a
+
+64
+00:03:00,670 --> 00:03:01,040
+merge.
+
+65
+00:03:02,440 --> 00:03:05,620
+Metamodel drafts wait here until the board approves them.
+
+66
+00:03:07,020 --> 00:03:09,760
+When the finance team wanted a model of their own,
+
+67
+00:03:09,760 --> 00:03:12,270
+Pieter copied the estate with its parent link,
+
+68
+00:03:12,270 --> 00:03:15,010
+so they get Protea's changes without redoing them.
+
+69
+00:03:16,410 --> 00:03:19,470
+Before the board reviewed the target, he tagged it.
+
+70
+00:03:19,470 --> 00:03:21,750
+The tag keeps the model, and its KPIs,
+
+71
+00:03:21,750 --> 00:03:23,540
+exactly as the board saw them.
+
+72
+00:03:24,940 --> 00:03:27,800
+And while the auditors look at the estate, he freezes it.
+
+73
+00:03:29,200 --> 00:03:32,130
+Each model has its own people, so access follows
+
+74
+00:03:32,130 --> 00:03:33,040
+responsibility.
+
+75
+00:03:34,440 --> 00:03:36,750
+When a business unit needed its own estate,
+
+76
+00:03:36,750 --> 00:03:39,220
+Pieter split its part into a model of its own.
+
+77
+00:03:40,620 --> 00:03:43,680
+Changes made in the parent flow down to the children,
+
+78
+00:03:43,680 --> 00:03:45,360
+each clash shown and decided.
+
+79
+00:03:46,760 --> 00:03:49,730
+And what is no longer used is archived: out of the way,
+
+80
+00:03:49,730 --> 00:03:51,620
+kept, and brought back when needed.
+
+81
+00:03:53,220 --> 00:03:56,020
+A model people trust, because someone looks after it.
+
+82
+00:03:57,020 --> 00:03:59,580
+Every Monday Pieter looks at the quality score.
+
+83
+00:03:59,580 --> 00:04:01,430
+If people stop trusting the model,
+
+84
+00:04:01,430 --> 00:04:04,810
+they go back to their own spreadsheets, and the model is dead.
+
+85
+00:04:06,210 --> 00:04:09,540
+Two claims applications turned out to be the same one,
+
+86
+00:04:09,540 --> 00:04:10,470
+recorded twice.
+
+87
+00:04:10,470 --> 00:04:12,880
+He merges them, keeping both histories.
+
+88
+00:04:14,280 --> 00:04:17,250
+The data quality wizard takes him to the worst first.
+
+89
+00:04:18,650 --> 00:04:21,910
+And quality across every model tells the practice where to put
+
+90
+00:04:21,910 --> 00:04:22,490
+its effort.
+
+91
+00:04:24,090 --> 00:04:26,410
+Getting what other people know into the model.
+
+92
+00:04:27,410 --> 00:04:30,950
+Half of what Protea knows about its applications is in other
+
+93
+00:04:30,950 --> 00:04:32,240
+people's spreadsheets.
+
+94
+00:04:32,240 --> 00:04:33,900
+Pieter does not retype them.
+
+95
+00:04:33,900 --> 00:04:36,490
+He sends a template, gets it back filled in,
+
+96
+00:04:36,490 --> 00:04:38,020
+and maps its columns once.
+
+97
+00:04:39,420 --> 00:04:41,980
+Every upload is previewed first: what is new,
+
+98
+00:04:41,980 --> 00:04:45,060
+what changes, what clashes with what is already there.
+
+99
+00:04:45,060 --> 00:04:48,300
+Nothing reaches the model until it has been looked at and
+
+100
+00:04:48,300 --> 00:04:48,870
+committed.
+
+101
+00:04:50,270 --> 00:04:53,840
+The infrastructure team's tool sends a delivery every week.
+
+102
+00:04:53,840 --> 00:04:57,470
+Pieter accepts it, or declines it with a reason the team can
+
+103
+00:04:57,470 --> 00:04:57,890
+act on.
+
+104
+00:04:59,290 --> 00:05:02,890
+And what Protea's own AI found in documents and systems
+
+105
+00:05:02,890 --> 00:05:06,830
+arrives as proposals, for a person to review before anything
+
+106
+00:05:06,830 --> 00:05:07,350
+changes.
+
+107
+00:05:08,750 --> 00:05:11,210
+Each search is kept as a discovery project,
+
+108
+00:05:11,210 --> 00:05:13,670
+so Pieter knows where every fact came from.
+
+109
+00:05:15,070 --> 00:05:17,710
+The bring-in guide walks a newcomer through it:
+
+110
+00:05:17,710 --> 00:05:20,810
+what do you have, upload it, check it, map it, load it.
+
+111
+00:05:20,810 --> 00:05:24,180
+Mistakes are shown with their row and reason before anything
+
+112
+00:05:24,180 --> 00:05:24,690
+is saved.
+
+113
+00:05:26,090 --> 00:05:29,570
+If a delivery arrives while Ravi has uncommitted changes to
+
+114
+00:05:29,570 --> 00:05:32,470
+the same application, his commit shows the clash,
+
+115
+00:05:32,470 --> 00:05:33,350
+and he decides.
+
+116
+00:05:34,950 --> 00:05:37,720
+Taking a model to another tool, and bringing it back.
+
+117
+00:05:38,720 --> 00:05:41,940
+Protea's auditors use another ArchiMate tool.
+
+118
+00:05:41,940 --> 00:05:45,020
+Kabelo used to export screenshots for them.
+
+119
+00:05:45,020 --> 00:05:49,180
+Now he downloads the model itself: as Excel, as a package,
+
+120
+00:05:49,180 --> 00:05:49,900
+or as XML.
+
+121
+00:05:51,300 --> 00:05:55,290
+In XML, the auditors' tool reads the ArchiMate 4 exchange
+
+122
+00:05:55,290 --> 00:05:59,140
+format, so they open Protea's estate in their own tool.
+
+123
+00:05:59,140 --> 00:06:02,990
+EA Explorer's own XML keeps everything a package holds,
+
+124
+00:06:02,990 --> 00:06:04,670
+for another EA Explorer.
+
+125
+00:06:06,070 --> 00:06:10,120
+Protea's CMDB speaks neither, so Kabelo added its format
+
+126
+00:06:10,120 --> 00:06:14,100
+himself: an XSD and two XSLT stylesheets, one each way.
+
+127
+00:06:14,100 --> 00:06:16,850
+Every file is checked against its XSD,
+
+128
+00:06:16,850 --> 00:06:20,470
+and nothing in it can reach a file or the network.
+
+129
+00:06:22,070 --> 00:06:25,140
+Changing the model without breaking it for everyone else.
+
+130
+00:06:26,140 --> 00:06:28,300
+Ravi is ready to record what he learnt.
+
+131
+00:06:28,300 --> 00:06:30,970
+His changes are his alone until he commits them,
+
+132
+00:06:30,970 --> 00:06:33,900
+so he can try things out without anyone else seeing a
+
+133
+00:06:33,900 --> 00:06:35,010
+half-finished model.
+
+134
+00:06:36,410 --> 00:06:38,260
+When he commits, he says why.
+
+135
+00:06:38,260 --> 00:06:41,820
+And if Pieter changed the same application this morning,
+
+136
+00:06:41,820 --> 00:06:44,940
+EA Explorer shows Ravi the clash, and he chooses:
+
+137
+00:06:44,940 --> 00:06:47,620
+his value, Pieter's, or one they agree on.
+
+138
+00:06:47,620 --> 00:06:49,210
+Nothing is lost silently.
+
+139
+00:06:50,610 --> 00:06:54,170
+Every commit stays in the history: who, when, what and why.
+
+140
+00:06:54,170 --> 00:06:57,240
+When an audit asks how the estate looked last June,
+
+141
+00:06:57,240 --> 00:07:00,740
+the answer is one click away, and any change can be rolled
+
+142
+00:07:00,740 --> 00:07:01,040
+back.
+
+143
+00:07:02,440 --> 00:07:05,170
+Zanele follows the change log across every model,
+
+144
+00:07:05,170 --> 00:07:07,900
+so she knows what moved this week without asking.
+
+145
+00:07:09,300 --> 00:07:12,750
+And when the claims project's copy of the estate is ready,
+
+146
+00:07:12,750 --> 00:07:15,550
+it comes back to its parent as a merge request.
+
+147
+00:07:15,550 --> 00:07:18,890
+Pieter reviews it field by field, decides the conflicts,
+
+148
+00:07:18,890 --> 00:07:19,540
+and merges.
+
+149
+00:07:20,940 --> 00:07:24,320
+A junior architect can ask for a commit instead of making it:
+
+150
+00:07:24,320 --> 00:07:26,860
+a reviewer looks at the change and commits it,
+
+151
+00:07:26,860 --> 00:07:28,580
+or sends it back with a reason.
+
+152
+00:07:29,980 --> 00:07:33,290
+A tag marks a moment, such as the target the board approved.
+
+153
+00:07:33,290 --> 00:07:36,220
+Comparing it with today lists every difference since.
+
+154
+00:07:37,820 --> 00:07:39,670
+Not starting from a blank page.
+
+155
+00:07:40,670 --> 00:07:44,050
+When Protea started, it did not invent its capability map.
+
+156
+00:07:44,050 --> 00:07:47,540
+It started from the insurance reference model in the library
+
+157
+00:07:47,540 --> 00:07:48,710
+and made it its own.
+
+158
+00:07:48,710 --> 00:07:51,390
+There are reference models for ten industries,
+
+159
+00:07:51,390 --> 00:07:53,250
+and new ones arrive from GitHub.
+
+160
+00:07:54,650 --> 00:07:58,100
+The reference library keeps what the practice works from.
+
+161
+00:07:58,100 --> 00:08:01,850
+Pieter uploaded Protea's licensed TOGAF and ArchiMate books as
+
+162
+00:08:01,850 --> 00:08:04,940
+a folder each, and the regulators' papers as a zip,
+
+163
+00:08:04,940 --> 00:08:08,630
+so an architect searching for retention finds the page in the
+
+164
+00:08:08,630 --> 00:08:10,870
+standard and the regulation together.
+
+165
+00:08:12,270 --> 00:08:14,410
+And whole projects are kept as examples,
+
+166
+00:08:14,410 --> 00:08:16,610
+so the next team starts from what worked.
+
+167
+00:08:18,210 --> 00:08:19,630
+Help, wherever you are.
+
+168
+00:08:20,630 --> 00:08:22,980
+When Ravi forgets how to do something,
+
+169
+00:08:22,980 --> 00:08:26,330
+the documentation is inside the application and on the
+
+170
+00:08:26,330 --> 00:08:28,810
+website: a How do I page for every task,
+
+171
+00:08:28,810 --> 00:08:31,100
+printed guides, tutorials and videos.
+
+172
+00:08:32,500 --> 00:08:35,700
+And every page, tab, field and button has its own help,
+
+173
+00:08:35,700 --> 00:08:36,930
+a question mark away.
+
+174
+00:08:38,530 --> 00:08:41,850
+A model people trust, because someone keeps it that way.
+
+175
+00:08:41,850 --> 00:08:45,420
+EA Explorer: your whole architecture practice, in one place.
+
+176
+00:08:45,420 --> 00:08:47,910
+Open source, and built for the whole team.

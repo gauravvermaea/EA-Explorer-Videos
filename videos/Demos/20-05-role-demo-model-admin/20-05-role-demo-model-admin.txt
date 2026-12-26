@@ -1,0 +1,88 @@
+TITLE: EA Explorer for model administrators
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, model administrator, metamodel, data quality
+
+DESCRIPTION:
+Pieter keeps Protea's models ones everyone can trust
+
+This story is for model administrators. If people stop trusting the model, they go back to their own spreadsheets. Pieter's job is to make sure that never happens at Protea.
+
+Chapters:
+0:00 Introduction
+0:19 Monday morning at Protea Insurance
+2:15 Agreeing how Protea describes itself
+3:41 Keeping the family of models in order
+5:33 A model people trust, because someone looks after it
+6:20 Getting what other people know into the model
+7:59 Taking a model to another tool, and bringing it back
+8:53 Changing the model without breaking it for everyone else
+10:40 Not starting from a blank page
+11:34 Help, wherever you are
+(The times are worked out from the words until the video is filmed.)
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+This story is for model administrators. If people stop trusting the model, they go back to their own spreadsheets. Pieter's job is to make sure that never happens at Protea.
+Monday morning at Protea Insurance.
+Zanele Khumalo is Protea's lead architect. She has a board meeting on Friday, three projects asking for her time, and a CIO who wants to know whether the claims transformation is on track. Her day starts here, because everything she is part of is on one page.
+Two things are waiting for her: Ravi wants a review of his payments design, and the architecture board has a decision to sign. She does not have to remember who asked what, or dig through her inbox for it.
+Her models are where she left them on Friday: the estate, the target state, the scenario the board is weighing. Each one has its own people and its own history, so nobody overwrites anybody.
+And her projects. At Protea every change to the architecture happens inside a project, so when the board asks why something was decided, the answer is in one place, with the people who decided it.
+Someone in the corridor asks her about the claims platform. She searches, and finds it in the estate, in two projects and in a decision record, before the conversation is over.
+Zanele set her profile once: how she wants to be told about things, and the theme she likes for long evenings.
+Her tasks from every project and every model are in one list, so nothing waits on her without her knowing.
+Agreeing how Protea describes itself.
+Pieter van Wyk keeps Protea's model honest. His first job was to agree what Protea records about each kind of thing: an owner, a lifecycle, a cost, a TIME classification. Protea's model is ArchiMate 4, with a few extensions of its own.
+When the claims team asked to record recovery rates, Pieter did not just add a column. He drafted the change, the team reviewed it, the architecture board approved it, and only then was it pushed down to every model that uses it.
+His rules warn instead of block, on purpose. He would rather people save what they know today and fill the gaps tomorrow than keep it in a spreadsheet because the tool would not let them.
+Each type belongs to a domain, strategy, business, application, technology, motivation or implementation, with its own colour and icon in every view.
+A change can be forced down to every child model, or offered, and a child's model administrator can turn it down with a reason.
+Keeping the family of models in order.
+Pieter looks after more than the estate: reference models, target states, every project's copy. Each has an owner and a state.
+They form a family. The claims project's model is a child of the estate: changes flow down to it, and its work comes back up as a merge.
+Metamodel drafts wait here until the board approves them.
+When the finance team wanted a model of their own, Pieter copied the estate with its parent link, so they get Protea's changes without redoing them.
+Before the board reviewed the target, he tagged it. The tag keeps the model, and its KPIs, exactly as the board saw them.
+And while the auditors look at the estate, he freezes it.
+Each model has its own people, so access follows responsibility.
+When a business unit needed its own estate, Pieter split its part into a model of its own.
+Changes made in the parent flow down to the children, each clash shown and decided.
+And what is no longer used is archived: out of the way, kept, and brought back when needed.
+A model people trust, because someone looks after it.
+Every Monday Pieter looks at the quality score. If people stop trusting the model, they go back to their own spreadsheets, and the model is dead.
+Two claims applications turned out to be the same one, recorded twice. He merges them, keeping both histories.
+The data quality wizard takes him to the worst first.
+And quality across every model tells the practice where to put its effort.
+Getting what other people know into the model.
+Half of what Protea knows about its applications is in other people's spreadsheets. Pieter does not retype them. He sends a template, gets it back filled in, and maps its columns once.
+Every upload is previewed first: what is new, what changes, what clashes with what is already there. Nothing reaches the model until it has been looked at and committed.
+The infrastructure team's tool sends a delivery every week. Pieter accepts it, or declines it with a reason the team can act on.
+And what Protea's own AI found in documents and systems arrives as proposals, for a person to review before anything changes.
+Each search is kept as a discovery project, so Pieter knows where every fact came from.
+The bring-in guide walks a newcomer through it: what do you have, upload it, check it, map it, load it. Mistakes are shown with their row and reason before anything is saved.
+If a delivery arrives while Ravi has uncommitted changes to the same application, his commit shows the clash, and he decides.
+Taking a model to another tool, and bringing it back.
+Protea's auditors use another ArchiMate tool. Kabelo used to export screenshots for them. Now he downloads the model itself: as Excel, as a package, or as XML.
+In XML, the auditors' tool reads the ArchiMate 4 exchange format, so they open Protea's estate in their own tool. EA Explorer's own XML keeps everything a package holds, for another EA Explorer.
+Protea's CMDB speaks neither, so Kabelo added its format himself: an XSD and two XSLT stylesheets, one each way. Every file is checked against its XSD, and nothing in it can reach a file or the network.
+Changing the model without breaking it for everyone else.
+Ravi is ready to record what he learnt. His changes are his alone until he commits them, so he can try things out without anyone else seeing a half-finished model.
+When he commits, he says why. And if Pieter changed the same application this morning, EA Explorer shows Ravi the clash, and he chooses: his value, Pieter's, or one they agree on. Nothing is lost silently.
+Every commit stays in the history: who, when, what and why. When an audit asks how the estate looked last June, the answer is one click away, and any change can be rolled back.
+Zanele follows the change log across every model, so she knows what moved this week without asking.
+And when the claims project's copy of the estate is ready, it comes back to its parent as a merge request. Pieter reviews it field by field, decides the conflicts, and merges.
+A junior architect can ask for a commit instead of making it: a reviewer looks at the change and commits it, or sends it back with a reason.
+A tag marks a moment, such as the target the board approved. Comparing it with today lists every difference since.
+Not starting from a blank page.
+When Protea started, it did not invent its capability map. It started from the insurance reference model in the library and made it its own. There are reference models for ten industries, and new ones arrive from GitHub.
+The reference library keeps what the practice works from. Pieter uploaded Protea's licensed TOGAF and ArchiMate books as a folder each, and the regulators' papers as a zip, so an architect searching for retention finds the page in the standard and the regulation together.
+And whole projects are kept as examples, so the next team starts from what worked.
+Help, wherever you are.
+When Ravi forgets how to do something, the documentation is inside the application and on the website: a How do I page for every task, printed guides, tutorials and videos.
+And every page, tab, field and button has its own help, a question mark away.
+A model people trust, because someone keeps it that way. EA Explorer: your whole architecture practice, in one place. Open source, and built for the whole team.

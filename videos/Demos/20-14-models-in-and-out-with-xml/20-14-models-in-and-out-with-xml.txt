@@ -1,0 +1,42 @@
+TITLE: Models in and out, with XML | EA Explorer
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, ArchiMate exchange format, XML, XSLT
+
+DESCRIPTION:
+The ArchiMate 4 exchange format, EA Explorer's own, and formats you add
+
+Protea's auditors use another ArchiMate tool, and its CMDB speaks a format of its own. This is how Kabelo gets models in and out of EA Explorer for both.
+
+Chapters:
+0:00 Introduction
+0:19 Taking a model to another tool, and bringing it back
+1:13 Getting what other people know into the model
+2:24 Fitting into the tools Protea already has
+(The times are worked out from the words until the video is filmed.)
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+Protea's auditors use another ArchiMate tool, and its CMDB speaks a format of its own. This is how Kabelo gets models in and out of EA Explorer for both.
+Taking a model to another tool, and bringing it back.
+Protea's auditors use another ArchiMate tool. Kabelo used to export screenshots for them. Now he downloads the model itself: as Excel, as a package, or as XML.
+In XML, the auditors' tool reads the ArchiMate 4 exchange format, so they open Protea's estate in their own tool. EA Explorer's own XML keeps everything a package holds, for another EA Explorer.
+Protea's CMDB speaks neither, so Kabelo added its format himself: an XSD and two XSLT stylesheets, one each way. Every file is checked against its XSD, and nothing in it can reach a file or the network.
+Getting what other people know into the model.
+Half of what Protea knows about its applications is in other people's spreadsheets. Pieter does not retype them. He sends a template, gets it back filled in, and maps its columns once.
+Every upload is previewed first: what is new, what changes, what clashes with what is already there. Nothing reaches the model until it has been looked at and committed.
+The infrastructure team's tool sends a delivery every week. Pieter accepts it, or declines it with a reason the team can act on.
+And what Protea's own AI found in documents and systems arrives as proposals, for a person to review before anything changes.
+Each search is kept as a discovery project, so Pieter knows where every fact came from.
+Fitting into the tools Protea already has.
+Kabelo Nkosi connects Protea's other tools to EA Explorer. His first discovery: everything on every screen goes through a documented REST API, which he can try from the browser before writing a line of code.
+His scripts sign in as a service account with a key, and Lerato gives it exactly the rights it needs.
+The finance team wanted application costs in Power BI. Kabelo pointed it at the model's OData feed, and they had it the same afternoon.
+The CMDB pushes its servers in every week as a delivery, which Pieter reviews before anything changes.
+When a decision is signed, a signed webhook tells the project tool.
+And the AI assistants connect through MCP, each working as the person who connected it.
+Your architecture is yours, in a format any tool can read. EA Explorer: open-source enterprise architecture, ready when you are.

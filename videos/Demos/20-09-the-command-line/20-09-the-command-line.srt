@@ -1,0 +1,163 @@
+1
+00:00:00,600 --> 00:00:03,520
+Everything that runs EA Explorer is one command.
+
+2
+00:00:03,520 --> 00:00:06,980
+Here is Lerato's week, as the common commands cheat sheet
+
+3
+00:00:06,980 --> 00:00:07,520
+lists it.
+
+4
+00:00:08,720 --> 00:00:11,660
+The eax command, with the common commands cheat sheet.
+
+5
+00:00:12,860 --> 00:00:16,650
+Lerato runs Protea's installation with one command: eax.
+
+6
+00:00:16,650 --> 00:00:18,880
+On Windows it is eax dot p s one,
+
+7
+00:00:18,880 --> 00:00:21,850
+in the installation's folder; on Linux, eax.
+
+8
+00:00:21,850 --> 00:00:24,020
+The common commands cheat sheet,
+
+9
+00:00:24,020 --> 00:00:27,400
+a one-page PDF on the website and the deploy page,
+
+10
+00:00:27,400 --> 00:00:29,770
+lists the ones she uses every week.
+
+11
+00:00:30,970 --> 00:00:34,680
+eax up starts EA Explorer, and eax up wait all waits until
+
+12
+00:00:34,680 --> 00:00:35,890
+every part answers.
+
+13
+00:00:35,890 --> 00:00:37,040
+eax down stops it.
+
+14
+00:00:37,040 --> 00:00:39,080
+eax status says what is running,
+
+15
+00:00:39,080 --> 00:00:42,730
+and eax status problems lists only what needs looking at.
+
+16
+00:00:43,930 --> 00:00:46,660
+eax clean restart starts again from nothing,
+
+17
+00:00:46,660 --> 00:00:49,830
+with the sample data loaded: for a laptop or a test
+
+18
+00:00:49,830 --> 00:00:52,510
+installation, never for one with real data.
+
+19
+00:00:53,710 --> 00:00:57,570
+eax backup now takes a backup, eax backup list shows them,
+
+20
+00:00:57,570 --> 00:00:59,570
+and eax restore puts one back.
+
+21
+00:00:59,570 --> 00:01:02,100
+eax dr makes a disaster recovery pack.
+
+22
+00:01:03,300 --> 00:01:05,450
+eax upgrade goes to the next release,
+
+23
+00:01:05,450 --> 00:01:08,410
+and eax upgrade latest steps through to the newest,
+
+24
+00:01:08,410 --> 00:01:11,490
+one release at a time, with a backup first each time.
+
+25
+00:01:12,690 --> 00:01:16,400
+eax test runs the smoke test, eax test quick a check of under
+
+26
+00:01:16,400 --> 00:01:20,170
+fifteen minutes, and eax test full the overnight run; eax test
+
+27
+00:01:20,170 --> 00:01:22,180
+summary reads the latest results.
+
+28
+00:01:23,380 --> 00:01:26,830
+eax logs shows a part's log, eax errors explains an error
+
+29
+00:01:26,830 --> 00:01:30,210
+code, and eax access admins lists who can administer the
+
+30
+00:01:30,210 --> 00:01:31,000
+installation.
+
+31
+00:01:32,000 --> 00:01:35,530
+For those who prefer a screen, the command centre inside EA
+
+32
+00:01:35,530 --> 00:01:39,190
+Explorer has the schedules, the clean-ups and the jobs behind
+
+33
+00:01:39,190 --> 00:01:39,490
+them.
+
+34
+00:01:40,890 --> 00:01:42,890
+What eax test runs shows here too,
+
+35
+00:01:42,890 --> 00:01:44,590
+with its history and reports.
+
+36
+00:01:45,990 --> 00:01:48,280
+And every command has a How do I page,
+
+37
+00:01:48,280 --> 00:01:50,200
+with its options and an example.
+
+38
+00:01:51,800 --> 00:01:53,390
+One command to run it all.
+
+39
+00:01:53,390 --> 00:01:56,680
+The cheat sheet is on the website and the deploy page.
+
+40
+00:01:56,680 --> 00:01:57,420
+EA Explorer.
+
+41
+00:01:57,420 --> 00:02:00,900
+Architecture you can trust, and decisions you can defend.

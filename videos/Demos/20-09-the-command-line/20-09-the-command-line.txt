@@ -1,0 +1,34 @@
+TITLE: The eax command line | EA Explorer
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, command line, eax, cheat sheet
+
+DESCRIPTION:
+The main commands, with the common commands cheat sheet
+
+Everything that runs EA Explorer is one command. Here is Lerato's week, as the common commands cheat sheet lists it.
+
+Chapters:
+0:00 Introduction
+0:15 The eax command, with the common commands cheat sheet
+(The times are worked out from the words until the video is filmed.)
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+Everything that runs EA Explorer is one command. Here is Lerato's week, as the common commands cheat sheet lists it.
+The eax command, with the common commands cheat sheet.
+Lerato runs Protea's installation with one command: eax. On Windows it is eax dot p s one, in the installation's folder; on Linux, eax. The common commands cheat sheet, a one-page PDF on the website and the deploy page, lists the ones she uses every week.
+eax up starts EA Explorer, and eax up wait all waits until every part answers. eax down stops it. eax status says what is running, and eax status problems lists only what needs looking at.
+eax clean restart starts again from nothing, with the sample data loaded: for a laptop or a test installation, never for one with real data.
+eax backup now takes a backup, eax backup list shows them, and eax restore puts one back. eax dr makes a disaster recovery pack.
+eax upgrade goes to the next release, and eax upgrade latest steps through to the newest, one release at a time, with a backup first each time.
+eax test runs the smoke test, eax test quick a check of under fifteen minutes, and eax test full the overnight run; eax test summary reads the latest results.
+eax logs shows a part's log, eax errors explains an error code, and eax access admins lists who can administer the installation.
+For those who prefer a screen, the command centre inside EA Explorer has the schedules, the clean-ups and the jobs behind them.
+What eax test runs shows here too, with its history and reports.
+And every command has a How do I page, with its options and an example.
+One command to run it all. The cheat sheet is on the website and the deploy page. EA Explorer. Architecture you can trust, and decisions you can defend.

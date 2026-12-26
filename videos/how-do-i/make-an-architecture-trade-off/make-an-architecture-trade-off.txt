@@ -1,0 +1,29 @@
+TITLE: How do I make an architecture trade-off | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
+
+DESCRIPTION:
+Weigh the options for an architecture question against weighted criteria, choose, and send the decision for sign-off.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/make-an-architecture-trade-off.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Ravi, a solution architect at Protea, needs to make an architecture trade-off. Why does it matter? Every architecture gives something up to get something else.
+A trade-off made in a meeting is forgotten by the next one; made here, its criteria, scores and reasons stay with the project, and anyone can see later why it was decided that way. In TOGAF terms: Trade-off analysis in the ADM: the criteria come from the Architecture Vision, the principles and the requirements, and the decision is recorded and governed as an architecture decision. Ravi needs the Architect role on the project. The goal: a decision with its criteria, scored options, reasons and sign-off, kept as an architecture decision record. Let's do it together.
+First, we open the project, then Trade-offs, and + New trade-off: write the question being decided.
+Next, we press The question and criteria: add the criteria, each weighted 1 to 5; Suggest from vision, principles and requirements offers one for each item no criterion comes from yet.
+Then, we press Next: the options ,: + Add an option for each, with its pros and cons and a score of 1 to 5 against every criterion.
+Now, we press Next: compare ,: the weighted totals, the highest marked; ⬇ Excel downloads them.
+After that, we press Next: decide ,: select one option or several, each for the criteria it serves; write why. What the selection meets and does not is shown criterion by criterion.
+And finally, we press Save, then Send for sign-off…, or Record a decision taken outside…. The decision record is in the Governance log.
+Let's look at one done properly. The sample project has four trade-offs, each at a different stage: one with only its criteria, one being weighed, one waiting for its signature and one signed.
+We open TO-001: where should claim documents live after the move to the new claims platform? The question comes first, and what is traded off: speed for the assessor against the cost of keeping records.
+Six criteria, each weighted from one to five. Every criterion says where it comes from: the vision, a principle, a requirement, the sponsor's ask or a key question. One that comes from nowhere does not get in.
+On the options, three of them: keep the documents in the old system, move them to a cloud store, or keep them in the new platform. Each has its pros and cons, and a score against every criterion.
+The comparison is plain arithmetic: each score times its weight, added up, the highest marked. Anyone who wants to check the sums downloads them to Excel.
+No option wins on everything, so two are taken together: the cloud store for where documents live, the old system's retention rules for how long they are kept. Why, and what it costs, are written down.
+What the selection meets, partly meets and does not meet is shown criterion by criterion, before anyone signs. This one is waiting for the second of its two signatures.
+TO-002, build or buy the claims platform, was signed months ago. It is locked: its scores and reasons can no longer change, and its decision record is accepted.
+Every trade-off sent for sign-off is an architecture decision record in the governance log, so a year from now anyone can read why it was decided that way, without the people who were in the room.
+That's all it takes. A decision with its criteria, scored options, reasons and sign-off, kept as an architecture decision record. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

@@ -1,0 +1,319 @@
+1
+00:00:00,600 --> 00:00:02,730
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,730 --> 00:00:05,030
+needs to make an architecture trade-off.
+
+3
+00:00:05,030 --> 00:00:06,120
+Why does it matter?
+
+4
+00:00:06,120 --> 00:00:09,570
+Every architecture gives something up to get something else.
+
+5
+00:00:10,570 --> 00:00:14,290
+A trade-off made in a meeting is forgotten by the next one;
+
+6
+00:00:14,290 --> 00:00:17,880
+made here, its criteria, scores and reasons stay with the
+
+7
+00:00:17,880 --> 00:00:21,790
+project, and anyone can see later why it was decided that way.
+
+8
+00:00:21,790 --> 00:00:24,690
+In TOGAF terms: Trade-off analysis in the ADM:
+
+9
+00:00:24,690 --> 00:00:27,650
+the criteria come from the Architecture Vision,
+
+10
+00:00:27,650 --> 00:00:29,920
+the principles and the requirements,
+
+11
+00:00:29,920 --> 00:00:33,700
+and the decision is recorded and governed as an architecture
+
+12
+00:00:33,700 --> 00:00:34,270
+decision.
+
+13
+00:00:34,270 --> 00:00:37,100
+Ravi needs the Architect role on the project.
+
+14
+00:00:37,100 --> 00:00:39,560
+The goal: a decision with its criteria,
+
+15
+00:00:39,560 --> 00:00:41,890
+scored options, reasons and sign-off,
+
+16
+00:00:41,890 --> 00:00:44,410
+kept as an architecture decision record.
+
+17
+00:00:44,410 --> 00:00:45,740
+Let's do it together.
+
+18
+00:00:47,140 --> 00:00:49,760
+First, we open the project, then Trade-offs,
+
+19
+00:00:49,760 --> 00:00:52,970
+and + New trade-off: write the question being decided.
+
+20
+00:01:01,790 --> 00:01:04,540
+Next, we press The question and criteria:
+
+21
+00:01:04,540 --> 00:01:08,570
+add the criteria, each weighted 1 to 5; Suggest from vision,
+
+22
+00:01:08,570 --> 00:01:12,270
+principles and requirements offers one for each item no
+
+23
+00:01:12,270 --> 00:01:13,950
+criterion comes from yet.
+
+24
+00:01:20,920 --> 00:01:23,310
+Then, we press Next: the options ,:
+
+25
+00:01:23,310 --> 00:01:27,420
++ Add an option for each, with its pros and cons and a score
+
+26
+00:01:27,420 --> 00:01:29,740
+of 1 to 5 against every criterion.
+
+27
+00:01:33,500 --> 00:01:36,920
+Now, we press Next: compare ,: the weighted totals,
+
+28
+00:01:36,920 --> 00:01:39,810
+the highest marked; ⬇ Excel downloads them.
+
+29
+00:01:43,830 --> 00:01:46,190
+After that, we press Next: decide ,:
+
+30
+00:01:46,190 --> 00:01:50,240
+select one option or several, each for the criteria it serves;
+
+31
+00:01:50,240 --> 00:01:50,900
+write why.
+
+32
+00:01:50,900 --> 00:01:54,760
+What the selection meets and does not is shown criterion by
+
+33
+00:01:54,760 --> 00:01:55,410
+criterion.
+
+34
+00:01:56,810 --> 00:02:00,060
+And finally, we press Save, then Send for sign-off…,
+
+35
+00:02:00,060 --> 00:02:02,310
+or Record a decision taken outside….
+
+36
+00:02:02,310 --> 00:02:05,120
+The decision record is in the Governance log.
+
+37
+00:02:15,970 --> 00:02:17,900
+Let's look at one done properly.
+
+38
+00:02:17,900 --> 00:02:20,240
+The sample project has four trade-offs,
+
+39
+00:02:20,240 --> 00:02:23,490
+each at a different stage: one with only its criteria,
+
+40
+00:02:23,490 --> 00:02:26,860
+one being weighed, one waiting for its signature and one
+
+41
+00:02:26,860 --> 00:02:27,280
+signed.
+
+42
+00:02:28,680 --> 00:02:32,390
+We open TO-001: where should claim documents live after the
+
+43
+00:02:32,390 --> 00:02:34,410
+move to the new claims platform?
+
+44
+00:02:34,410 --> 00:02:37,490
+The question comes first, and what is traded off:
+
+45
+00:02:37,490 --> 00:02:41,200
+speed for the assessor against the cost of keeping records.
+
+46
+00:02:45,230 --> 00:02:48,040
+Six criteria, each weighted from one to five.
+
+47
+00:02:48,040 --> 00:02:51,350
+Every criterion says where it comes from: the vision,
+
+48
+00:02:51,350 --> 00:02:54,720
+a principle, a requirement, the sponsor's ask or a key
+
+49
+00:02:54,720 --> 00:02:55,280
+question.
+
+50
+00:02:55,280 --> 00:02:58,030
+One that comes from nowhere does not get in.
+
+51
+00:03:00,320 --> 00:03:04,100
+On the options, three of them: keep the documents in the old
+
+52
+00:03:04,100 --> 00:03:06,300
+system, move them to a cloud store,
+
+53
+00:03:06,300 --> 00:03:08,370
+or keep them in the new platform.
+
+54
+00:03:08,370 --> 00:03:11,710
+Each has its pros and cons, and a score against every
+
+55
+00:03:11,710 --> 00:03:12,340
+criterion.
+
+56
+00:03:19,610 --> 00:03:21,760
+The comparison is plain arithmetic:
+
+57
+00:03:21,760 --> 00:03:25,320
+each score times its weight, added up, the highest marked.
+
+58
+00:03:25,320 --> 00:03:28,940
+Anyone who wants to check the sums downloads them to Excel.
+
+59
+00:03:33,460 --> 00:03:36,820
+No option wins on everything, so two are taken together:
+
+60
+00:03:36,820 --> 00:03:39,280
+the cloud store for where documents live,
+
+61
+00:03:39,280 --> 00:03:42,880
+the old system's retention rules for how long they are kept.
+
+62
+00:03:42,880 --> 00:03:45,330
+Why, and what it costs, are written down.
+
+63
+00:03:49,840 --> 00:03:53,520
+What the selection meets, partly meets and does not meet is
+
+64
+00:03:53,520 --> 00:03:56,640
+shown criterion by criterion, before anyone signs.
+
+65
+00:03:56,640 --> 00:04:00,200
+This one is waiting for the second of its two signatures.
+
+66
+00:04:04,230 --> 00:04:07,140
+TO-002, build or buy the claims platform,
+
+67
+00:04:07,140 --> 00:04:08,690
+was signed months ago.
+
+68
+00:04:08,690 --> 00:04:12,800
+It is locked: its scores and reasons can no longer change,
+
+69
+00:04:12,800 --> 00:04:15,360
+and its decision record is accepted.
+
+70
+00:04:16,760 --> 00:04:20,170
+Every trade-off sent for sign-off is an architecture decision
+
+71
+00:04:20,170 --> 00:04:23,460
+record in the governance log, so a year from now anyone can
+
+72
+00:04:23,460 --> 00:04:25,310
+read why it was decided that way,
+
+73
+00:04:25,310 --> 00:04:27,540
+without the people who were in the room.
+
+74
+00:04:29,140 --> 00:04:30,380
+That's all it takes.
+
+75
+00:04:30,380 --> 00:04:33,170
+A decision with its criteria, scored options,
+
+76
+00:04:33,170 --> 00:04:37,020
+reasons and sign-off, kept as an architecture decision record.
+
+77
+00:04:37,020 --> 00:04:40,620
+Every field on this screen is explained on this task's own
+
+78
+00:04:40,620 --> 00:04:41,860
+page on the website.
+
+79
+00:04:41,860 --> 00:04:45,460
+That's EA Explorer: from the first question to the board's
+
+80
+00:04:45,460 --> 00:04:47,130
+decision, all in one place.

@@ -1,0 +1,113 @@
+TITLE: EA Explorer for administrators
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, administrator, backup, disaster recovery
+
+DESCRIPTION:
+Lerato runs Protea's installation, and can prove it is safe
+
+This story is for the people who run EA Explorer. Lerato looks after Protea's installation: who gets in, what runs, what happens on a bad day, and how she proves to the security team that it is safe.
+
+Chapters:
+0:00 Introduction
+0:22 Monday morning at Protea Insurance
+2:18 The right people, with the right access
+3:34 Running the installation
+5:05 Ready for the bad day
+6:29 Making it Protea's own, and proving it works
+7:40 Security that can be proved, not just promised
+9:14 Every project set up the same way
+10:04 Asking for help, and asking people what they know
+10:52 How EA Explorer is built
+12:46 The eax command, with the common commands cheat sheet
+15:07 Help, wherever you are
+(The times are worked out from the words until the video is filmed.)
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+This story is for the people who run EA Explorer. Lerato looks after Protea's installation: who gets in, what runs, what happens on a bad day, and how she proves to the security team that it is safe.
+Monday morning at Protea Insurance.
+Zanele Khumalo is Protea's lead architect. She has a board meeting on Friday, three projects asking for her time, and a CIO who wants to know whether the claims transformation is on track. Her day starts here, because everything she is part of is on one page.
+Two things are waiting for her: Ravi wants a review of his payments design, and the architecture board has a decision to sign. She does not have to remember who asked what, or dig through her inbox for it.
+Her models are where she left them on Friday: the estate, the target state, the scenario the board is weighing. Each one has its own people and its own history, so nobody overwrites anybody.
+And her projects. At Protea every change to the architecture happens inside a project, so when the board asks why something was decided, the answer is in one place, with the people who decided it.
+Someone in the corridor asks her about the claims platform. She searches, and finds it in the estate, in two projects and in a decision record, before the conversation is over.
+Zanele set her profile once: how she wants to be told about things, and the theme she likes for long evenings.
+Her tasks from every project and every model are in one list, so nothing waits on her without her knowing.
+The right people, with the right access.
+Lerato Mokoena runs EA Explorer for Protea. When a new architect joins on Monday, she does not create accounts by hand: people and their roles come from Protea's directory.
+Each directory group maps to a role, so access follows the organisation's own lists. When someone leaves the architecture team, they leave EA Explorer too.
+Multi-factor sign-in, allowed addresses, session length: Lerato set them once, for everyone.
+Scripts and other tools sign in as service accounts, each with only the rights it needs, never with a person's password.
+Someone can be a model administrator of the estate and only a stakeholder in a project, and sees exactly what each allows.
+And if sign-in itself is down, break-glass access lets Lerato in, with every use recorded.
+Running the installation.
+Lerato's morning starts with health: every part of EA Explorer, up or not, and why.
+Each part is a container, with its memory and its CPU. She switches optional ones on only where they are needed, such as virus scanning on the server.
+The job queue shows what runs in the background and what failed overnight.
+When something does fail, the logs of every part are searched in one place.
+And she watches what grows: memory, disk, the database, before it becomes a problem.
+When Protea's whole architecture team moves onto it, sizing tells her what the server needs.
+The estate page shows where each part runs and whether it is healthy.
+Database upkeep runs on a schedule, with the results kept.
+And optimisation says what takes the most memory or time, and what to do about it.
+Ready for the bad day.
+Every night EA Explorer backs itself up. Lerato does not just trust that it works: the full test restores a backup and compares every table and every file.
+When Pieter deleted the wrong model last spring, she restored just that model, not the whole installation.
+A disaster recovery pack holds everything needed to rebuild Protea's installation somewhere else, and the drill proves the pack works before the day it is needed.
+Protea's second site stands by, paired with the first.
+And updates come only from the published releases, one release at a time, with a full backup taken first.
+A model's own backups are kept beside it, and the important ones pinned, so they are never cleaned up by mistake.
+The DR drill rebuilds the installation from its pack and checks it, so Protea knows the pack works.
+Making it Protea's own, and proving it works.
+The settings say what people see first and how the installation behaves.
+Protea's logo and colours, so it feels like Protea's tool, not someone else's.
+Alerts reach Lerato and her team by e-mail or webhook when something needs them.
+Certificates and passwords are rotated on a schedule, and never shown on a screen.
+And once a week Lerato runs the self-test: thousands of checks, overnight, with a report she can read in the morning.
+Settings move from the test installation to the real one, so both are set up the same way.
+And a banner tells everyone about Saturday's maintenance.
+Security that can be proved, not just promised.
+Protea's security team asked Lerato a fair question: how do we know EA Explorer is safe? Her answer is not a promise. It is a set of tests anyone can run and read.
+Every full test attacks the installation: it tries to inject SQL into every endpoint that takes a value, checks every security header, tries uploads that should be refused, and checks that one person cannot read another's data.
+Every query in the code has been reviewed and listed with why it is safe, and a test fails the moment a new one appears that nobody has reviewed. The application's own database login cannot drop or change a table, so even a mistake could not destroy the data.
+The front door sends the headers browsers use to protect people, and sign-in can demand a second factor.
+Passwords and certificates are rotated, and never appear in a log or on a screen.
+And every script that connects does so with only the rights it needs, so a leaked key cannot do much.
+Every project set up the same way.
+Protea's architecture office wants every project to start and finish the same way, without paperwork for its own sake. Project admin has the wizards to do it: derive a project from another, review compliance, finish a project.
+Projects start from templates, nineteen kinds, each with its phases, steps and the key questions that kind of project should answer.
+The organisation's principles, which each project refines.
+And finishing a project freezes its models and keeps its story.
+Asking for help, and asking people what they know.
+When a claims manager needs access to the estate, she asks on the service desk, and the request reaches the right group.
+The group works its queue, and she is told when it is done.
+When Pieter needs every application owner to confirm their applications, he sends a survey, and the answers come back into the model, after review.
+And once a year the practice measures its own maturity.
+How EA Explorer is built.
+When Protea's security team reviewed EA Explorer, they wanted to know what is inside it. The answer fits on a page: a set of containers, started together with one command, behind one front door.
+Here they are on Lerato's server: the web application, the API, the repository database, reports, documents, the drawing service, sign-in and the front door. Optional parts, such as virus scanning or reading text from scanned documents, run only where they are switched on.
+The data lives in PostgreSQL, split by purpose: the repository, the projects, the reports, the audit trail. Row-level security means a person only ever reads what they may, whatever is asking: a screen, a script or an AI.
+The API is written in Python. Every screen, script and AI assistant goes through it, and every call is checked for who is asking. Reports run on Apache Superset, over views made from the repository; documents on Mayan EDMS; sign-in on Keycloak.
+EA Explorer describes its own installation as architecture, on the estate page: its parts, where they run, and how they connect.
+The system page shows the versions, the database's migrations, and when each part started.
+It runs on a laptop, a server or a cloud, with no licence fees, and the code, the tests and the guides are all open source on GitHub.
+The eax command, with the common commands cheat sheet.
+Lerato runs Protea's installation with one command: eax. On Windows it is eax dot p s one, in the installation's folder; on Linux, eax. The common commands cheat sheet, a one-page PDF on the website and the deploy page, lists the ones she uses every week.
+eax up starts EA Explorer, and eax up wait all waits until every part answers. eax down stops it. eax status says what is running, and eax status problems lists only what needs looking at.
+eax clean restart starts again from nothing, with the sample data loaded: for a laptop or a test installation, never for one with real data.
+eax backup now takes a backup, eax backup list shows them, and eax restore puts one back. eax dr makes a disaster recovery pack.
+eax upgrade goes to the next release, and eax upgrade latest steps through to the newest, one release at a time, with a backup first each time.
+eax test runs the smoke test, eax test quick a check of under fifteen minutes, and eax test full the overnight run; eax test summary reads the latest results.
+eax logs shows a part's log, eax errors explains an error code, and eax access admins lists who can administer the installation.
+For those who prefer a screen, the command centre inside EA Explorer has the schedules, the clean-ups and the jobs behind them.
+What eax test runs shows here too, with its history and reports.
+And every command has a How do I page, with its options and an example.
+Help, wherever you are.
+When Ravi forgets how to do something, the documentation is inside the application and on the website: a How do I page for every task, printed guides, tutorials and videos.
+And every page, tab, field and button has its own help, a question mark away.
+An installation Lerato can run with confidence, and prove. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

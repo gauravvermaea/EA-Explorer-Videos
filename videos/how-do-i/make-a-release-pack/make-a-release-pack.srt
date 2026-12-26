@@ -1,0 +1,139 @@
+1
+00:00:00,600 --> 00:00:02,980
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,980 --> 00:00:04,810
+needs to make a release pack.
+
+3
+00:00:04,810 --> 00:00:06,000
+Why does it matter?
+
+4
+00:00:06,000 --> 00:00:09,640
+Some machines cannot reach the internet: a secure network,
+
+5
+00:00:09,640 --> 00:00:11,520
+a site with no outside access.
+
+6
+00:00:12,520 --> 00:00:15,770
+A release pack carries a whole release there: its files,
+
+7
+00:00:15,770 --> 00:00:18,620
+every image it runs and a checksum for each file,
+
+8
+00:00:18,620 --> 00:00:21,520
+so nothing has to be downloaded on the other side.
+
+9
+00:00:21,520 --> 00:00:23,550
+In TOGAF terms: Outside the method:
+
+10
+00:00:23,550 --> 00:00:26,920
+this keeps the tool that holds the Architecture Repository
+
+11
+00:00:26,920 --> 00:00:27,390
+running.
+
+12
+00:00:27,390 --> 00:00:29,710
+Kagiso needs a machine with EA Explorer,
+
+13
+00:00:29,710 --> 00:00:32,550
+Docker and internet, and several GB of free disk.
+
+14
+00:00:32,550 --> 00:00:35,340
+The goal: one folder holds the release, checked,
+
+15
+00:00:35,340 --> 00:00:36,560
+ready to copy across.
+
+16
+00:00:36,560 --> 00:00:37,780
+Let's do it together.
+
+17
+00:00:39,180 --> 00:00:42,080
+First, we choose the release: the one to install,
+
+18
+00:00:42,080 --> 00:00:45,400
+or the next one after the release the other machine runs
+
+19
+00:00:45,400 --> 00:00:48,840
+(System Admin, then Updates shows the releases published).
+
+20
+00:00:54,020 --> 00:00:56,780
+Next, on the machine with internet:
+
+21
+00:00:56,780 --> 00:01:01,660
+eax release-pack make 19.5.0 --out D:\packs (or latest for the
+
+22
+00:01:01,660 --> 00:01:02,920
+newest release).
+
+23
+00:01:04,320 --> 00:01:07,650
+Then, it copies the release's files from GitHub,
+
+24
+00:01:07,650 --> 00:01:11,820
+pulls every image (EA Explorer's own and the others it runs:
+
+25
+00:01:11,820 --> 00:01:14,870
+PostgreSQL, Keycloak, Valkey, nginx, Mayan),
+
+26
+00:01:14,870 --> 00:01:18,900
+saves each image as a file and writes a checksum for every
+
+27
+00:01:18,900 --> 00:01:19,250
+file.
+
+28
+00:01:20,650 --> 00:01:24,990
+And finally, we copy the whole folder, eax-release-19.5.0,
+
+29
+00:01:24,990 --> 00:01:28,360
+to the other machine: a USB drive or a share.
+
+30
+00:01:29,960 --> 00:01:30,850
+And that's it.
+
+31
+00:01:30,850 --> 00:01:34,670
+One folder holds the release, checked, ready to copy across.
+
+32
+00:01:34,670 --> 00:01:38,360
+Every field on this screen is explained on this task's own
+
+33
+00:01:38,360 --> 00:01:39,630
+page on the website.
+
+34
+00:01:39,630 --> 00:01:42,750
+EA Explorer: open-source enterprise architecture,
+
+35
+00:01:42,750 --> 00:01:43,960
+ready when you are.

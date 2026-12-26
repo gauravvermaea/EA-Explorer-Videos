@@ -1,0 +1,18 @@
+TITLE: How do I make a release pack | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Put a whole release, its files and every image, in one folder, to install or upgrade where there is no internet.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/make-a-release-pack.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to make a release pack. Why does it matter? Some machines cannot reach the internet: a secure network, a site with no outside access.
+A release pack carries a whole release there: its files, every image it runs and a checksum for each file, so nothing has to be downloaded on the other side. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs a machine with EA Explorer, Docker and internet, and several GB of free disk. The goal: one folder holds the release, checked, ready to copy across. Let's do it together.
+First, we choose the release: the one to install, or the next one after the release the other machine runs (System Admin, then Updates shows the releases published).
+Next, on the machine with internet: eax release-pack make 19.5.0 --out D:\packs (or latest for the newest release).
+Then, it copies the release's files from GitHub, pulls every image (EA Explorer's own and the others it runs: PostgreSQL, Keycloak, Valkey, nginx, Mayan), saves each image as a file and writes a checksum for every file.
+And finally, we copy the whole folder, eax-release-19.5.0, to the other machine: a USB drive or a share.
+And that's it. One folder holds the release, checked, ready to copy across. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

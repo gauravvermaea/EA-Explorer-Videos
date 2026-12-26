@@ -1,0 +1,75 @@
+TITLE: EA Explorer for integration developers
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, integration, REST API, OData, MCP
+
+DESCRIPTION:
+Kabelo connects Protea's tools: the API, OData, deliveries, XML and MCP
+
+This story is for integration developers. Kabelo connects Protea's other tools to EA Explorer: the CMDB, the reporting tools, the project tools and the AI assistants. Every way in and out, and why each exists.
+
+Chapters:
+0:00 Introduction
+0:21 Monday morning at Protea Insurance
+2:17 Fitting into the tools Protea already has
+4:00 Getting what other people know into the model
+5:38 Taking a model to another tool, and bringing it back
+6:33 Protea's own AI, working as the person who asks
+7:41 The right people, with the right access
+8:56 Help, wherever you are
+(The times are worked out from the words until the video is filmed.)
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+This story is for integration developers. Kabelo connects Protea's other tools to EA Explorer: the CMDB, the reporting tools, the project tools and the AI assistants. Every way in and out, and why each exists.
+Monday morning at Protea Insurance.
+Zanele Khumalo is Protea's lead architect. She has a board meeting on Friday, three projects asking for her time, and a CIO who wants to know whether the claims transformation is on track. Her day starts here, because everything she is part of is on one page.
+Two things are waiting for her: Ravi wants a review of his payments design, and the architecture board has a decision to sign. She does not have to remember who asked what, or dig through her inbox for it.
+Her models are where she left them on Friday: the estate, the target state, the scenario the board is weighing. Each one has its own people and its own history, so nobody overwrites anybody.
+And her projects. At Protea every change to the architecture happens inside a project, so when the board asks why something was decided, the answer is in one place, with the people who decided it.
+Someone in the corridor asks her about the claims platform. She searches, and finds it in the estate, in two projects and in a decision record, before the conversation is over.
+Zanele set her profile once: how she wants to be told about things, and the theme she likes for long evenings.
+Her tasks from every project and every model are in one list, so nothing waits on her without her knowing.
+Fitting into the tools Protea already has.
+Kabelo Nkosi connects Protea's other tools to EA Explorer. His first discovery: everything on every screen goes through a documented REST API, which he can try from the browser before writing a line of code.
+His scripts sign in as a service account with a key, and Lerato gives it exactly the rights it needs.
+The finance team wanted application costs in Power BI. Kabelo pointed it at the model's OData feed, and they had it the same afternoon.
+The CMDB pushes its servers in every week as a delivery, which Pieter reviews before anything changes.
+When a decision is signed, a signed webhook tells the project tool.
+And the AI assistants connect through MCP, each working as the person who connected it.
+Every refusal has a message a person can read, so Kabelo's scripts fail with reasons, not codes.
+The feed only carries committed content, and only the models the account may read.
+And whole models go in and out as packages or XML.
+Getting what other people know into the model.
+Half of what Protea knows about its applications is in other people's spreadsheets. Pieter does not retype them. He sends a template, gets it back filled in, and maps its columns once.
+Every upload is previewed first: what is new, what changes, what clashes with what is already there. Nothing reaches the model until it has been looked at and committed.
+The infrastructure team's tool sends a delivery every week. Pieter accepts it, or declines it with a reason the team can act on.
+And what Protea's own AI found in documents and systems arrives as proposals, for a person to review before anything changes.
+Each search is kept as a discovery project, so Pieter knows where every fact came from.
+The bring-in guide walks a newcomer through it: what do you have, upload it, check it, map it, load it. Mistakes are shown with their row and reason before anything is saved.
+If a delivery arrives while Ravi has uncommitted changes to the same application, his commit shows the clash, and he decides.
+Taking a model to another tool, and bringing it back.
+Protea's auditors use another ArchiMate tool. Kabelo used to export screenshots for them. Now he downloads the model itself: as Excel, as a package, or as XML.
+In XML, the auditors' tool reads the ArchiMate 4 exchange format, so they open Protea's estate in their own tool. EA Explorer's own XML keeps everything a package holds, for another EA Explorer.
+Protea's CMDB speaks neither, so Kabelo added its format himself: an XSD and two XSLT stylesheets, one each way. Every file is checked against its XSD, and nothing in it can reach a file or the network.
+Protea's own AI, working as the person who asks.
+Protea already trusts one AI assistant. Zanele connects it to EA Explorer through MCP, the protocol AI assistants use to work with other tools.
+She asks it to find duplicate applications in the estate, and to draft the key questions for a new project. It uses about a hundred and forty tools, and only ever with her own permissions.
+Every change it proposes waits for her yes, and everything it did is listed here. The AI helps; Zanele decides.
+Guided prompts help it with bigger jobs: a quality review, what two models share, a presentation with its sources.
+And content marked not for AI is never given to it, whatever it asks.
+The right people, with the right access.
+Lerato Mokoena runs EA Explorer for Protea. When a new architect joins on Monday, she does not create accounts by hand: people and their roles come from Protea's directory.
+Each directory group maps to a role, so access follows the organisation's own lists. When someone leaves the architecture team, they leave EA Explorer too.
+Multi-factor sign-in, allowed addresses, session length: Lerato set them once, for everyone.
+Scripts and other tools sign in as service accounts, each with only the rights it needs, never with a person's password.
+Someone can be a model administrator of the estate and only a stakeholder in a project, and sees exactly what each allows.
+And if sign-in itself is down, break-glass access lets Lerato in, with every use recorded.
+Help, wherever you are.
+When Ravi forgets how to do something, the documentation is inside the application and on the website: a How do I page for every task, printed guides, tutorials and videos.
+And every page, tab, field and button has its own help, a question mark away.
+Everything on the screens is in the API, so EA Explorer fits the tools Protea already has. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

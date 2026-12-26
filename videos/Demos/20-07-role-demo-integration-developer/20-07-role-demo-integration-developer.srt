@@ -1,0 +1,551 @@
+1
+00:00:00,600 --> 00:00:03,370
+This story is for integration developers.
+
+2
+00:00:03,370 --> 00:00:06,880
+Kabelo connects Protea's other tools to EA Explorer:
+
+3
+00:00:06,880 --> 00:00:10,870
+the CMDB, the reporting tools, the project tools and the AI
+
+4
+00:00:10,870 --> 00:00:11,610
+assistants.
+
+5
+00:00:11,610 --> 00:00:14,450
+Every way in and out, and why each exists.
+
+6
+00:00:15,650 --> 00:00:17,900
+Monday morning at Protea Insurance.
+
+7
+00:00:18,900 --> 00:00:21,440
+Zanele Khumalo is Protea's lead architect.
+
+8
+00:00:21,440 --> 00:00:23,490
+She has a board meeting on Friday,
+
+9
+00:00:23,490 --> 00:00:25,610
+three projects asking for her time,
+
+10
+00:00:25,610 --> 00:00:29,300
+and a CIO who wants to know whether the claims transformation
+
+11
+00:00:29,300 --> 00:00:30,020
+is on track.
+
+12
+00:00:30,020 --> 00:00:33,650
+Her day starts here, because everything she is part of is on
+
+13
+00:00:33,650 --> 00:00:34,190
+one page.
+
+14
+00:00:35,590 --> 00:00:38,830
+Two things are waiting for her: Ravi wants a review of his
+
+15
+00:00:38,830 --> 00:00:42,230
+payments design, and the architecture board has a decision to
+
+16
+00:00:42,230 --> 00:00:42,510
+sign.
+
+17
+00:00:42,510 --> 00:00:45,020
+She does not have to remember who asked what,
+
+18
+00:00:45,020 --> 00:00:46,800
+or dig through her inbox for it.
+
+19
+00:00:48,200 --> 00:00:51,550
+Her models are where she left them on Friday: the estate,
+
+20
+00:00:51,550 --> 00:00:54,660
+the target state, the scenario the board is weighing.
+
+21
+00:00:54,660 --> 00:00:57,470
+Each one has its own people and its own history,
+
+22
+00:00:57,470 --> 00:00:59,180
+so nobody overwrites anybody.
+
+23
+00:01:00,580 --> 00:01:01,570
+And her projects.
+
+24
+00:01:01,570 --> 00:01:05,020
+At Protea every change to the architecture happens inside a
+
+25
+00:01:05,020 --> 00:01:08,400
+project, so when the board asks why something was decided,
+
+26
+00:01:08,400 --> 00:01:11,850
+the answer is in one place, with the people who decided it.
+
+27
+00:01:13,250 --> 00:01:16,700
+Someone in the corridor asks her about the claims platform.
+
+28
+00:01:16,700 --> 00:01:19,100
+She searches, and finds it in the estate,
+
+29
+00:01:19,100 --> 00:01:21,510
+in two projects and in a decision record,
+
+30
+00:01:21,510 --> 00:01:23,380
+before the conversation is over.
+
+31
+00:01:24,780 --> 00:01:28,030
+Zanele set her profile once: how she wants to be told about
+
+32
+00:01:28,030 --> 00:01:30,780
+things, and the theme she likes for long evenings.
+
+33
+00:01:32,180 --> 00:01:35,450
+Her tasks from every project and every model are in one list,
+
+34
+00:01:35,450 --> 00:01:37,800
+so nothing waits on her without her knowing.
+
+35
+00:01:39,400 --> 00:01:41,800
+Fitting into the tools Protea already has.
+
+36
+00:01:42,800 --> 00:01:46,540
+Kabelo Nkosi connects Protea's other tools to EA Explorer.
+
+37
+00:01:46,540 --> 00:01:50,540
+His first discovery: everything on every screen goes through a
+
+38
+00:01:50,540 --> 00:01:54,480
+documented REST API, which he can try from the browser before
+
+39
+00:01:54,480 --> 00:01:55,960
+writing a line of code.
+
+40
+00:01:57,360 --> 00:02:00,350
+His scripts sign in as a service account with a key,
+
+41
+00:02:00,350 --> 00:02:03,120
+and Lerato gives it exactly the rights it needs.
+
+42
+00:02:04,520 --> 00:02:07,980
+The finance team wanted application costs in Power BI.
+
+43
+00:02:07,980 --> 00:02:10,810
+Kabelo pointed it at the model's OData feed,
+
+44
+00:02:10,810 --> 00:02:13,050
+and they had it the same afternoon.
+
+45
+00:02:14,450 --> 00:02:18,030
+The CMDB pushes its servers in every week as a delivery,
+
+46
+00:02:18,030 --> 00:02:20,900
+which Pieter reviews before anything changes.
+
+47
+00:02:22,300 --> 00:02:25,730
+When a decision is signed, a signed webhook tells the project
+
+48
+00:02:25,730 --> 00:02:26,010
+tool.
+
+49
+00:02:27,410 --> 00:02:30,020
+And the AI assistants connect through MCP,
+
+50
+00:02:30,020 --> 00:02:32,760
+each working as the person who connected it.
+
+51
+00:02:34,160 --> 00:02:37,050
+Every refusal has a message a person can read,
+
+52
+00:02:37,050 --> 00:02:40,120
+so Kabelo's scripts fail with reasons, not codes.
+
+53
+00:02:41,520 --> 00:02:43,760
+The feed only carries committed content,
+
+54
+00:02:43,760 --> 00:02:46,050
+and only the models the account may read.
+
+55
+00:02:47,450 --> 00:02:50,870
+And whole models go in and out as packages or XML.
+
+56
+00:02:52,470 --> 00:02:54,790
+Getting what other people know into the model.
+
+57
+00:02:55,790 --> 00:02:59,330
+Half of what Protea knows about its applications is in other
+
+58
+00:02:59,330 --> 00:03:00,620
+people's spreadsheets.
+
+59
+00:03:00,620 --> 00:03:02,280
+Pieter does not retype them.
+
+60
+00:03:02,280 --> 00:03:04,870
+He sends a template, gets it back filled in,
+
+61
+00:03:04,870 --> 00:03:06,400
+and maps its columns once.
+
+62
+00:03:07,800 --> 00:03:10,360
+Every upload is previewed first: what is new,
+
+63
+00:03:10,360 --> 00:03:13,440
+what changes, what clashes with what is already there.
+
+64
+00:03:13,440 --> 00:03:16,680
+Nothing reaches the model until it has been looked at and
+
+65
+00:03:16,680 --> 00:03:17,250
+committed.
+
+66
+00:03:18,650 --> 00:03:22,180
+The infrastructure team's tool sends a delivery every week.
+
+67
+00:03:22,180 --> 00:03:25,760
+Pieter accepts it, or declines it with a reason the team can
+
+68
+00:03:25,760 --> 00:03:26,180
+act on.
+
+69
+00:03:27,580 --> 00:03:31,180
+And what Protea's own AI found in documents and systems
+
+70
+00:03:31,180 --> 00:03:35,120
+arrives as proposals, for a person to review before anything
+
+71
+00:03:35,120 --> 00:03:35,640
+changes.
+
+72
+00:03:37,040 --> 00:03:39,500
+Each search is kept as a discovery project,
+
+73
+00:03:39,500 --> 00:03:41,960
+so Pieter knows where every fact came from.
+
+74
+00:03:43,360 --> 00:03:46,000
+The bring-in guide walks a newcomer through it:
+
+75
+00:03:46,000 --> 00:03:49,100
+what do you have, upload it, check it, map it, load it.
+
+76
+00:03:49,100 --> 00:03:52,470
+Mistakes are shown with their row and reason before anything
+
+77
+00:03:52,470 --> 00:03:52,980
+is saved.
+
+78
+00:03:54,380 --> 00:03:57,860
+If a delivery arrives while Ravi has uncommitted changes to
+
+79
+00:03:57,860 --> 00:04:00,750
+the same application, his commit shows the clash,
+
+80
+00:04:00,750 --> 00:04:01,630
+and he decides.
+
+81
+00:04:03,230 --> 00:04:06,000
+Taking a model to another tool, and bringing it back.
+
+82
+00:04:07,000 --> 00:04:10,220
+Protea's auditors use another ArchiMate tool.
+
+83
+00:04:10,220 --> 00:04:13,300
+Kabelo used to export screenshots for them.
+
+84
+00:04:13,300 --> 00:04:17,460
+Now he downloads the model itself: as Excel, as a package,
+
+85
+00:04:17,460 --> 00:04:18,180
+or as XML.
+
+86
+00:04:19,580 --> 00:04:23,570
+In XML, the auditors' tool reads the ArchiMate 4 exchange
+
+87
+00:04:23,570 --> 00:04:27,420
+format, so they open Protea's estate in their own tool.
+
+88
+00:04:27,420 --> 00:04:31,270
+EA Explorer's own XML keeps everything a package holds,
+
+89
+00:04:31,270 --> 00:04:32,950
+for another EA Explorer.
+
+90
+00:04:34,350 --> 00:04:38,400
+Protea's CMDB speaks neither, so Kabelo added its format
+
+91
+00:04:38,400 --> 00:04:42,380
+himself: an XSD and two XSLT stylesheets, one each way.
+
+92
+00:04:42,380 --> 00:04:45,130
+Every file is checked against its XSD,
+
+93
+00:04:45,130 --> 00:04:48,750
+and nothing in it can reach a file or the network.
+
+94
+00:04:50,350 --> 00:04:53,490
+Protea's own AI, working as the person who asks.
+
+95
+00:04:54,490 --> 00:04:57,200
+Protea already trusts one AI assistant.
+
+96
+00:04:57,200 --> 00:05:00,400
+Zanele connects it to EA Explorer through MCP,
+
+97
+00:05:00,400 --> 00:05:04,290
+the protocol AI assistants use to work with other tools.
+
+98
+00:05:05,690 --> 00:05:08,990
+She asks it to find duplicate applications in the estate,
+
+99
+00:05:08,990 --> 00:05:11,830
+and to draft the key questions for a new project.
+
+100
+00:05:11,830 --> 00:05:14,140
+It uses about a hundred and forty tools,
+
+101
+00:05:14,140 --> 00:05:16,400
+and only ever with her own permissions.
+
+102
+00:05:17,800 --> 00:05:20,550
+Every change it proposes waits for her yes,
+
+103
+00:05:20,550 --> 00:05:22,910
+and everything it did is listed here.
+
+104
+00:05:22,910 --> 00:05:24,760
+The AI helps; Zanele decides.
+
+105
+00:05:26,160 --> 00:05:28,530
+Guided prompts help it with bigger jobs:
+
+106
+00:05:28,530 --> 00:05:30,890
+a quality review, what two models share,
+
+107
+00:05:30,890 --> 00:05:32,780
+a presentation with its sources.
+
+108
+00:05:34,180 --> 00:05:37,430
+And content marked not for AI is never given to it,
+
+109
+00:05:37,430 --> 00:05:38,510
+whatever it asks.
+
+110
+00:05:40,110 --> 00:05:42,290
+The right people, with the right access.
+
+111
+00:05:43,290 --> 00:05:46,010
+Lerato Mokoena runs EA Explorer for Protea.
+
+112
+00:05:46,010 --> 00:05:48,340
+When a new architect joins on Monday,
+
+113
+00:05:48,340 --> 00:05:50,680
+she does not create accounts by hand:
+
+114
+00:05:50,680 --> 00:05:53,970
+people and their roles come from Protea's directory.
+
+115
+00:05:55,370 --> 00:05:57,630
+Each directory group maps to a role,
+
+116
+00:05:57,630 --> 00:06:00,580
+so access follows the organisation's own lists.
+
+117
+00:06:00,580 --> 00:06:03,220
+When someone leaves the architecture team,
+
+118
+00:06:03,220 --> 00:06:04,920
+they leave EA Explorer too.
+
+119
+00:06:06,320 --> 00:06:08,780
+Multi-factor sign-in, allowed addresses,
+
+120
+00:06:08,780 --> 00:06:11,910
+session length: Lerato set them once, for everyone.
+
+121
+00:06:13,310 --> 00:06:16,290
+Scripts and other tools sign in as service accounts,
+
+122
+00:06:16,290 --> 00:06:18,300
+each with only the rights it needs,
+
+123
+00:06:18,300 --> 00:06:20,070
+never with a person's password.
+
+124
+00:06:21,470 --> 00:06:25,090
+Someone can be a model administrator of the estate and only a
+
+125
+00:06:25,090 --> 00:06:28,660
+stakeholder in a project, and sees exactly what each allows.
+
+126
+00:06:30,060 --> 00:06:33,880
+And if sign-in itself is down, break-glass access lets Lerato
+
+127
+00:06:33,880 --> 00:06:35,630
+in, with every use recorded.
+
+128
+00:06:37,230 --> 00:06:38,650
+Help, wherever you are.
+
+129
+00:06:39,650 --> 00:06:42,000
+When Ravi forgets how to do something,
+
+130
+00:06:42,000 --> 00:06:45,350
+the documentation is inside the application and on the
+
+131
+00:06:45,350 --> 00:06:47,830
+website: a How do I page for every task,
+
+132
+00:06:47,830 --> 00:06:50,120
+printed guides, tutorials and videos.
+
+133
+00:06:51,520 --> 00:06:54,720
+And every page, tab, field and button has its own help,
+
+134
+00:06:54,720 --> 00:06:55,950
+a question mark away.
+
+135
+00:06:57,550 --> 00:07:00,210
+Everything on the screens is in the API,
+
+136
+00:07:00,210 --> 00:07:03,470
+so EA Explorer fits the tools Protea already has.
+
+137
+00:07:03,470 --> 00:07:07,340
+EA Explorer: less copying between spreadsheets and slides,
+
+138
+00:07:07,340 --> 00:07:09,130
+and more real architecture.

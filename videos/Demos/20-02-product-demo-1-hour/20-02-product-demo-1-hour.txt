@@ -1,0 +1,271 @@
+TITLE: EA Explorer: the full product demo
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, product demo, full demo, EA repository
+
+DESCRIPTION:
+A year at Protea Insurance: the practice set up, the claims transformation run, the platform kept safe
+
+Welcome to EA Explorer! This is the full story, an hour long. We follow Protea Insurance for a year: setting up its architecture practice, running the transformation of its claims, making its hardest trade-offs in the open, and keeping the platform under all of it safe and running. You will meet the people who do it, and see why each part matters to them.
+
+Chapters:
+0:00 Introduction
+0:31 Monday morning at Protea Insurance
+2:28 Setting up Protea's architecture practice
+4:52 From answers to a working practice
+6:19 Not starting from a blank page
+7:12 Knowing what Protea has, before anyone changes it
+9:29 Agreeing how Protea describes itself
+10:55 Getting what other people know into the model
+12:33 Changing the model without breaking it for everyone else
+14:20 Pictures that are never out of date
+16:03 Answers for the people who ask the questions
+17:53 A change starts as a project
+19:42 The people who care, and what they need to know
+21:14 Designing the business, not just the systems
+22:07 From today to tomorrow, difference by difference
+23:26 A trade-off, made in the open
+25:55 Why it was decided that way
+27:41 Deciding when nobody knows the future
+28:18 Decisions that can be proved
+29:59 Lindiwe runs the project; the architects run the architecture
+31:08 Keeping the project moving
+32:06 Projects at every stage, side by side
+33:46 Protea's own AI, working as the person who asks
+34:54 Taking a model to another tool, and bringing it back
+35:49 Keeping the family of models in order
+37:40 A model people trust, because someone looks after it
+38:28 Asking for help, and asking people what they know
+39:16 The right people, with the right access
+40:32 Running the installation
+42:03 Ready for the bad day
+43:27 Security that can be proved, not just promised
+45:01 Help, wherever you are
+(The times are worked out from the words until the video is filmed.)
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+Welcome to EA Explorer! This is the full story, an hour long. We follow Protea Insurance for a year: setting up its architecture practice, running the transformation of its claims, making its hardest trade-offs in the open, and keeping the platform under all of it safe and running. You will meet the people who do it, and see why each part matters to them.
+Monday morning at Protea Insurance.
+Zanele Khumalo is Protea's lead architect. She has a board meeting on Friday, three projects asking for her time, and a CIO who wants to know whether the claims transformation is on track. Her day starts here, because everything she is part of is on one page.
+Two things are waiting for her: Ravi wants a review of his payments design, and the architecture board has a decision to sign. She does not have to remember who asked what, or dig through her inbox for it.
+Her models are where she left them on Friday: the estate, the target state, the scenario the board is weighing. Each one has its own people and its own history, so nobody overwrites anybody.
+And her projects. At Protea every change to the architecture happens inside a project, so when the board asks why something was decided, the answer is in one place, with the people who decided it.
+Someone in the corridor asks her about the claims platform. She searches, and finds it in the estate, in two projects and in a decision record, before the conversation is over.
+Zanele set her profile once: how she wants to be told about things, and the theme she likes for long evenings.
+Her tasks from every project and every model are in one list, so nothing waits on her without her knowing.
+Setting up Protea's architecture practice.
+Before Protea could run architecture projects, it needed an architecture practice: what it is for, who is in it, how it decides, and how anyone would know it works. Naledi asked Zanele to set one up, and Zanele treated it as what it is: an architecture project of its own.
+Among the project templates is one for exactly this: Establish or evolve the EA capability. It comes with twelve key questions every new practice has to answer.
+Zanele starts the project from it. The wizard asks what the project is for, which models it uses and who is in it, and its Key questions step already holds the twelve, each marked as suggested. She can reword them, add her own, or take one out.
+A few weeks in, the project's home shows a warning: seven of the twelve suggested questions are not accepted yet. Nothing is blocked. It is a reminder, in the place Zanele looks every morning, of what the practice still has to settle.
+Which work will the practice support first? Portfolio, then projects, then strategy. How will the team be organised? IT-centric for the first year, reviewed next March. Naledi accepted both answers herself.
+Others are answered and waiting: how deep the work goes, how decisions are governed, how success is measured. One was sent back: four architects is a number, not an answer to how the skills gap will be filled.
+And three are still open: which parts of the capability exist today, what the repository will hold, and the order the practice will be built in. Those are the next workshops.
+A question can be reworded and it still counts as the suggestion it came from, so Zanele can say it in Protea's words without the reminder losing track.
+From answers to a working practice.
+The people who asked are the stakeholders: the CIO, the chief architect, the architecture board, the programme office. Each one's acceptance is what makes an answer count.
+Twelve principles, taken from the library and agreed by the board, guide every decision the practice will make.
+The board's way of working is recorded in the governance log: a meeting every second Tuesday, decision records, dispensations of six months at most.
+Where the practice stands is measured with a maturity assessment: level two today, level three by the end of next year, with governance and the repository the weakest parts.
+And the success measures become the project's KPIs, each with a baseline, a target and an owner: duplicates down from eleven to four, every investment over five million rand reviewed, the repository's quality above eighty percent.
+The project report tells the story of the practice's first year, for the board and for whoever leads the practice next.
+Not starting from a blank page.
+When Protea started, it did not invent its capability map. It started from the insurance reference model in the library and made it its own. There are reference models for ten industries, and new ones arrive from GitHub.
+The reference library keeps what the practice works from. Pieter uploaded Protea's licensed TOGAF and ArchiMate books as a folder each, and the regulators' papers as a zip, so an architect searching for retention finds the page in the standard and the regulation together.
+And whole projects are kept as examples, so the next team starts from what worked.
+Knowing what Protea has, before anyone changes it.
+Ravi has been asked to change how claims are paid. Before he designs anything, he needs to know what Protea runs today, and whether he can believe it. This is Protea's estate: who looks after it, how complete it is, and what changed this month.
+He starts from the payments application and looks at what it touches: the processes that use it, the capabilities it supports, the servers it runs on. Three steps out and he already knows who he has to talk to.
+The details are in the grid. He notices two applications with no owner. That is a question for Pieter, not a mystery for Ravi to solve by himself.
+Payments sits under claims settlement, under claims management. Seeing where it fits tells Ravi which other teams will feel his change.
+And because the metamodel only allows relationships that make sense, he can trust what he reads: an application realises a service, a service serves a process, never the other way round.
+Ravi filters the grid to the payments applications, hides the columns he does not need, and keeps the layout as his own view for next time. He types into it like a spreadsheet, and it checks him like a database.
+One step out, two, three: the network grows from the payments application, and answers the question every change starts with: what depends on this?
+The repository page shows every model Protea keeps, with its owner and how complete it is.
+Even the architecture team's skills are recorded, so a project can find the right person.
+Agreeing how Protea describes itself.
+Pieter van Wyk keeps Protea's model honest. His first job was to agree what Protea records about each kind of thing: an owner, a lifecycle, a cost, a TIME classification. Protea's model is ArchiMate 4, with a few extensions of its own.
+When the claims team asked to record recovery rates, Pieter did not just add a column. He drafted the change, the team reviewed it, the architecture board approved it, and only then was it pushed down to every model that uses it.
+His rules warn instead of block, on purpose. He would rather people save what they know today and fill the gaps tomorrow than keep it in a spreadsheet because the tool would not let them.
+Each type belongs to a domain, strategy, business, application, technology, motivation or implementation, with its own colour and icon in every view.
+A change can be forced down to every child model, or offered, and a child's model administrator can turn it down with a reason.
+Getting what other people know into the model.
+Half of what Protea knows about its applications is in other people's spreadsheets. Pieter does not retype them. He sends a template, gets it back filled in, and maps its columns once.
+Every upload is previewed first: what is new, what changes, what clashes with what is already there. Nothing reaches the model until it has been looked at and committed.
+The infrastructure team's tool sends a delivery every week. Pieter accepts it, or declines it with a reason the team can act on.
+And what Protea's own AI found in documents and systems arrives as proposals, for a person to review before anything changes.
+Each search is kept as a discovery project, so Pieter knows where every fact came from.
+The bring-in guide walks a newcomer through it: what do you have, upload it, check it, map it, load it. Mistakes are shown with their row and reason before anything is saved.
+If a delivery arrives while Ravi has uncommitted changes to the same application, his commit shows the clash, and he decides.
+Changing the model without breaking it for everyone else.
+Ravi is ready to record what he learnt. His changes are his alone until he commits them, so he can try things out without anyone else seeing a half-finished model.
+When he commits, he says why. And if Pieter changed the same application this morning, EA Explorer shows Ravi the clash, and he chooses: his value, Pieter's, or one they agree on. Nothing is lost silently.
+Every commit stays in the history: who, when, what and why. When an audit asks how the estate looked last June, the answer is one click away, and any change can be rolled back.
+Zanele follows the change log across every model, so she knows what moved this week without asking.
+And when the claims project's copy of the estate is ready, it comes back to its parent as a merge request. Pieter reviews it field by field, decides the conflicts, and merges.
+A junior architect can ask for a commit instead of making it: a reviewer looks at the change and commits it, or sends it back with a reason.
+A tag marks a moment, such as the target the board approved. Comparing it with today lists every difference since.
+Pictures that are never out of date.
+On Thursday Zanele needs pictures for the board. In most organisations that means a day of redrawing diagrams that were out of date the day after they were drawn. At Protea, the pictures are drawn from the data.
+She opens the view she needs, and there is Protea as it is this morning. When Ravi fixes an owner in the grid this afternoon, this picture will already show it.
+The board's real question is what is being phased out, so she colours the same view by lifecycle. What is retiring stands out, and the conversation starts in the right place.
+For the payments review she keeps a view of her own: only the types and relationships Ravi's design touches.
+And for Naledi, the business view: capabilities, value streams and the applications behind them, on one page an executive can read in a minute.
+Click any element and its details open beside the picture. The picture is a way into the data, never a copy of it.
+For a hand-drawn picture, the drawing tool has every ArchiMate shape, and each shape stays bound to the element it stands for.
+Answers for the people who ask the questions.
+Naledi, the CIO, never opens a model. She asks questions: what do we spend on applications, what is out of support, what has no owner? Those questions already have reports, more than a hundred and fifty of them, built in.
+The numbers she watches are KPIs, kept every month and at every tag: applications by TIME classification, the total annual cost, technology past its end of life. She sees the trend, not just today's number.
+And she can see that the data behind them is looked after: how complete it is, and what is still missing. A number from a model nobody maintains is not a number anyone should act on.
+For the whole practice, the repository's measures: how many models, how complete, how much is changing.
+Which is what the architecture board looks at first, every second Tuesday.
+The reports are grouped by who asks: the chief executive, finance, the CIO, the architects.
+Pieter added Protea's own KPIs: applications still in production that are planned for elimination, and the cost of what Protea will invest in.
+And the quality report goes to the owners who will put it right, as PDF and Excel.
+A change starts as a project.
+Protea has decided to transform how it handles claims by 2028. Zanele does not start with a slide deck. She starts with a project, and its home tells everyone where it stands: what is due, what waits for sign-off, what is at risk.
+The first thing she writes is the charter: the question the project answers, its sponsor, its scope, how success will be measured. Naledi approved it before any work began, so nobody argues about the goal in month six.
+The project's base says which models it starts from and which it will change, so every gap and every decision later points at real content, not at someone's memory.
+And the TOGAF ADM gives the work its shape: the preliminary phase, the vision, the business, data, application and technology architectures, and the plan to get there, each with its steps and deliverables.
+Zanele put the steps in the order Protea works, and gave each to someone.
+A new project starts from a template, from another project, or blank. The wizard asks its questions once.
+Each phase has its documents, with versions, and a step that does not apply can be marked not needed, with a reason. The method fits the project, not the other way round.
+The people who care, and what they need to know.
+A transformation succeeds or fails on its people. Zanele lists the stakeholders with their concerns in their own words: the head of claims worries about service levels, finance about the cost of running two systems.
+The organisation the project serves, its units and who does what in them.
+Each concern becomes a key question the project must answer. When an answer is ready, it points to the views and documents that hold it, and the person who asked decides whether it answers them.
+The reviews, the workshops and the sign-off dates are on the project's calendar, which anyone can follow from their own calendar application.
+And the tasks, so everyone knows what they owe whom, by when.
+The stakeholder matrix shows power and interest at a glance: whom to keep close, whom to keep informed.
+An answer nobody has accepted is not an answer yet. The question stays open until the person who asked agrees.
+Designing the business, not just the systems.
+Protea's claims change is not only a new system. Zanele and the head of claims start with the business model canvas: who the customers are, what they get, what it costs, with each block pointing at what supports it.
+Then the customer's journey through a claim, step by step, with how the customer feels at each one. The worst moment, waiting for an assessor, is where the change matters most.
+And the operating model, today and in 2028: the teams, the locations, the suppliers. Every difference between the two becomes a task someone owns.
+From today to tomorrow, difference by difference.
+With the target designed, Ravi compares it with today. The gap analysis lists every difference as TOGAF names them: new, changed, removed. Each gap can become a work package with a click.
+When Naledi asks what changed since the board approved the target, Ravi compares the tag the board saw with the model as it is now.
+And when Protea bought a smaller insurer, common analysis showed which of its applications Protea already had.
+Build or buy the new claims platform? Each option is a scenario, a model of its own, scored on the same measures, with the reasons kept beside the scores.
+The gap analysis the board saw is kept, so it can be read again months later.
+Gaps become work packages, and work packages become a migration plan with its roadmap.
+A trade-off, made in the open.
+The move to the new claims platform raises a question nobody can avoid: where should the claim documents live afterwards? In the old system, in the cloud, in the new platform? Every answer gives something up. Zanele makes the trade-off here, where everyone can see how it was made.
+She starts with what matters, not with the options. Six criteria, each with a weight, and each traced to where it comes from: the vision, a principle, a requirement, the sponsor's ask, a key question. A criterion that comes from nowhere does not get in.
+Then the options, three of them, each with its pros and cons, and a score from one to five against every criterion. Ravi scores the cloud store; the records manager scores the old system's retention rules.
+The comparison is plain arithmetic: each score times its weight, added up, the highest marked. Finance downloads it to Excel and checks the sums themselves.
+No single option wins on everything. So Zanele takes two: the cloud store for where documents live, the old system's retention rules for how long they are kept. What the selection meets, partly meets and does not meet is shown criterion by criterion, before anyone signs.
+She sends it for sign-off. It becomes an architecture decision record in the governance log, on its way to the project's sign-off people, and it waits there for the second signature it needs.
+Each option also says which of the project's own items it satisfies, partly satisfies or goes against: the requirement for seven years' retention, the principle of a single source for documents. Nothing outside the project can be pointed at.
+Before it is sent, the decision lists its warnings: a criterion not met, a reason not written. They do not stop Zanele, but she reads them before anyone else has to.
+Why it was decided that way.
+A trade-off made in a meeting is forgotten by the next one. A year from now, when someone asks why claim documents live in the cloud, Protea will not need the people who were in the room.
+The criteria came from what people asked. The head of claims asked how quickly an assessor can see a claim's documents; that question became a criterion with the heaviest weight.
+Protea's principles shaped them too. Keep records only as long as the law asks is a principle, so the criterion traced to it carries its weight in the argument.
+The build-or-buy decision was made the same way months ago. It is signed off and locked: its scores and reasons can no longer be changed, and its decision record is accepted.
+How brokers submit claims is still being weighed: three options scored, nothing chosen yet. Anyone can see where the thinking is.
+And one has only its criteria so far: one cloud or two for disaster recovery. Agreeing what matters, before anyone has a favourite, is the hardest and most useful part.
+Naledi sees every decision record of every project in the governance log, so the next project learns from this one.
+Deciding when nobody knows the future.
+The board asks Lindiwe what the transformation will cost. The honest answer is a range. So she runs the plan thousands of times with ranges instead of single guesses, and gives the board a likelihood instead of a promise she cannot keep.
+And each option is tested as a scenario of its own, on the same measures, so the board compares like with like.
+Decisions that can be proved.
+Protea's principles come from the architecture board. The project refines them for claims, and every decision is checked against them.
+The standards the new platform must meet, and how compliance will be reviewed.
+Everything that needs a decision lives in the governance log: decisions, risks, issues, dispensations, change requests, each with its owner and its history. When the new platform cannot meet a standard yet, it gets a dispensation with an end date, not a quiet exception.
+Sign-off is built in. The right people approve, with a quorum where it matters, and the evidence is kept with the approval.
+And the project report tells the whole story for anyone who missed it: what was asked, what was decided, what is signed, what is still open. Naledi reads it on Friday morning instead of holding a status meeting.
+The architecture board sees what waits for it across every project, and a dispensation about to end is listed before it does.
+A risk is approved by both sign-off people in turn, or sent back with a reason, changed, and sent again. Every step is kept.
+Lindiwe runs the project; the architects run the architecture.
+Lindiwe Sithole is the claims transformation's project manager. She is not an architect, and she does not want to be one. Her job is the plan, the people and the governance. She reads every model, and changes none.
+Every second Friday she updates the status: this week amber, because the technology architecture waits for the infrastructure team.
+She keeps the stakeholders close, and the right ones informed.
+She raises the risk that the infrastructure team is late, and follows it until it is closed.
+And when a new architect joins, she gives them the Architect role on the project. She can give or take only three roles, Project Manager, Architect and Stakeholder, and never her own.
+Keeping the project moving.
+Lindiwe keeps the plan: the milestones, the phases and their dates, and a status report every two weeks, green, amber or red, with what happens next.
+The content framework shows which deliverables the method asks for and which the project already has, so nothing is forgotten at the end.
+The documents live with the project, with their versions, checked out and in, never as attachments lost in someone's inbox.
+New documents start from Protea's own templates.
+And whatever else the project needs to track has a sheet of its own.
+Projects at every stage, side by side.
+Naledi has five other architecture projects under way, and each is at a different stage. She wants to know, without a meeting, which ones need her.
+Protea's motor claims intake started last week: a kick-off status report, green, and the vision milestone five weeks away. Nothing to worry about yet.
+Fynbos broker onboarding has its vision agreed: the preliminary phase and the architecture vision are complete, and business architecture starts next.
+Karoo Re's finance systems are half way. Business, data and applications are signed off, but the status is amber: the technology architecture waits for an infrastructure team on a data centre move. That one needs a phone call.
+Protea's policy platform is planning its move, and its migration plan milestone is late. Amber again, with the reason and the next step written down.
+And Fynbos's HR systems consolidation is complete: every phase done, the project marked complete, its report the record of what was decided and why.
+Each project's tasks are shared between its project manager, its architect and its lead architect, so Naledi knows who to call.
+Protea's own AI, working as the person who asks.
+Protea already trusts one AI assistant. Zanele connects it to EA Explorer through MCP, the protocol AI assistants use to work with other tools.
+She asks it to find duplicate applications in the estate, and to draft the key questions for a new project. It uses about a hundred and forty tools, and only ever with her own permissions.
+Every change it proposes waits for her yes, and everything it did is listed here. The AI helps; Zanele decides.
+Guided prompts help it with bigger jobs: a quality review, what two models share, a presentation with its sources.
+And content marked not for AI is never given to it, whatever it asks.
+Taking a model to another tool, and bringing it back.
+Protea's auditors use another ArchiMate tool. Kabelo used to export screenshots for them. Now he downloads the model itself: as Excel, as a package, or as XML.
+In XML, the auditors' tool reads the ArchiMate 4 exchange format, so they open Protea's estate in their own tool. EA Explorer's own XML keeps everything a package holds, for another EA Explorer.
+Protea's CMDB speaks neither, so Kabelo added its format himself: an XSD and two XSLT stylesheets, one each way. Every file is checked against its XSD, and nothing in it can reach a file or the network.
+Keeping the family of models in order.
+Pieter looks after more than the estate: reference models, target states, every project's copy. Each has an owner and a state.
+They form a family. The claims project's model is a child of the estate: changes flow down to it, and its work comes back up as a merge.
+Metamodel drafts wait here until the board approves them.
+When the finance team wanted a model of their own, Pieter copied the estate with its parent link, so they get Protea's changes without redoing them.
+Before the board reviewed the target, he tagged it. The tag keeps the model, and its KPIs, exactly as the board saw them.
+And while the auditors look at the estate, he freezes it.
+Each model has its own people, so access follows responsibility.
+When a business unit needed its own estate, Pieter split its part into a model of its own.
+Changes made in the parent flow down to the children, each clash shown and decided.
+And what is no longer used is archived: out of the way, kept, and brought back when needed.
+A model people trust, because someone looks after it.
+Every Monday Pieter looks at the quality score. If people stop trusting the model, they go back to their own spreadsheets, and the model is dead.
+Two claims applications turned out to be the same one, recorded twice. He merges them, keeping both histories.
+The data quality wizard takes him to the worst first.
+And quality across every model tells the practice where to put its effort.
+Asking for help, and asking people what they know.
+When a claims manager needs access to the estate, she asks on the service desk, and the request reaches the right group.
+The group works its queue, and she is told when it is done.
+When Pieter needs every application owner to confirm their applications, he sends a survey, and the answers come back into the model, after review.
+And once a year the practice measures its own maturity.
+The right people, with the right access.
+Lerato Mokoena runs EA Explorer for Protea. When a new architect joins on Monday, she does not create accounts by hand: people and their roles come from Protea's directory.
+Each directory group maps to a role, so access follows the organisation's own lists. When someone leaves the architecture team, they leave EA Explorer too.
+Multi-factor sign-in, allowed addresses, session length: Lerato set them once, for everyone.
+Scripts and other tools sign in as service accounts, each with only the rights it needs, never with a person's password.
+Someone can be a model administrator of the estate and only a stakeholder in a project, and sees exactly what each allows.
+And if sign-in itself is down, break-glass access lets Lerato in, with every use recorded.
+Running the installation.
+Lerato's morning starts with health: every part of EA Explorer, up or not, and why.
+Each part is a container, with its memory and its CPU. She switches optional ones on only where they are needed, such as virus scanning on the server.
+The job queue shows what runs in the background and what failed overnight.
+When something does fail, the logs of every part are searched in one place.
+And she watches what grows: memory, disk, the database, before it becomes a problem.
+When Protea's whole architecture team moves onto it, sizing tells her what the server needs.
+The estate page shows where each part runs and whether it is healthy.
+Database upkeep runs on a schedule, with the results kept.
+And optimisation says what takes the most memory or time, and what to do about it.
+Ready for the bad day.
+Every night EA Explorer backs itself up. Lerato does not just trust that it works: the full test restores a backup and compares every table and every file.
+When Pieter deleted the wrong model last spring, she restored just that model, not the whole installation.
+A disaster recovery pack holds everything needed to rebuild Protea's installation somewhere else, and the drill proves the pack works before the day it is needed.
+Protea's second site stands by, paired with the first.
+And updates come only from the published releases, one release at a time, with a full backup taken first.
+A model's own backups are kept beside it, and the important ones pinned, so they are never cleaned up by mistake.
+The DR drill rebuilds the installation from its pack and checks it, so Protea knows the pack works.
+Security that can be proved, not just promised.
+Protea's security team asked Lerato a fair question: how do we know EA Explorer is safe? Her answer is not a promise. It is a set of tests anyone can run and read.
+Every full test attacks the installation: it tries to inject SQL into every endpoint that takes a value, checks every security header, tries uploads that should be refused, and checks that one person cannot read another's data.
+Every query in the code has been reviewed and listed with why it is safe, and a test fails the moment a new one appears that nobody has reviewed. The application's own database login cannot drop or change a table, so even a mistake could not destroy the data.
+The front door sends the headers browsers use to protect people, and sign-in can demand a second factor.
+Passwords and certificates are rotated, and never appear in a log or on a screen.
+And every script that connects does so with only the rights it needs, so a leaked key cannot do much.
+Help, wherever you are.
+When Ravi forgets how to do something, the documentation is inside the application and on the website: a How do I page for every task, printed guides, tutorials and videos.
+And every page, tab, field and button has its own help, a question mark away.
+That was a year at Protea, and everything EA Explorer does: free, open source, and yours to run. EA Explorer. Architecture you can trust, and decisions you can defend.

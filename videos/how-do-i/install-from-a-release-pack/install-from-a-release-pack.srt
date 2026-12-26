@@ -1,0 +1,139 @@
+1
+00:00:00,600 --> 00:00:03,120
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,120 --> 00:00:05,570
+needs to install from a release pack.
+
+3
+00:00:05,570 --> 00:00:06,830
+Why does it matter?
+
+4
+00:00:06,830 --> 00:00:10,870
+A machine with no internet cannot download EA Explorer or its
+
+5
+00:00:10,870 --> 00:00:11,330
+images.
+
+6
+00:00:12,330 --> 00:00:14,660
+A release pack brings everything with it,
+
+7
+00:00:14,660 --> 00:00:17,450
+so the installation is the same as anywhere else,
+
+8
+00:00:17,450 --> 00:00:18,640
+with nothing fetched.
+
+9
+00:00:18,640 --> 00:00:20,630
+In TOGAF terms: Outside the method:
+
+10
+00:00:20,630 --> 00:00:23,930
+this keeps the tool that holds the Architecture Repository
+
+11
+00:00:23,930 --> 00:00:24,380
+running.
+
+12
+00:00:24,380 --> 00:00:27,560
+Before starting: docker must already be installed on the
+
+13
+00:00:27,560 --> 00:00:30,860
+machine (Docker Desktop on Windows; Docker Engine with The
+
+14
+00:00:30,860 --> 00:00:33,020
+goal: EA Explorer runs on the machine,
+
+15
+00:00:33,020 --> 00:00:34,390
+installed from the pack.
+
+16
+00:00:34,390 --> 00:00:35,580
+Let's do it together.
+
+17
+00:00:36,980 --> 00:00:41,260
+First, we copy the release pack to the machine,
+
+18
+00:00:41,260 --> 00:00:44,900
+for example D:\packs\eax-release-19.5.0.
+
+19
+00:00:46,300 --> 00:00:52,460
+Next, windows, in PowerShell: powershell -ExecutionPolicy
+
+20
+00:00:52,460 --> 00:00:58,520
+Bypass -File D:\packs\eax-release-19.5.0\install.ps1 -To
+
+21
+00:00:58,520 --> 00:01:00,140
+C:\EA-Explorer.
+
+22
+00:01:01,540 --> 00:01:08,270
+Then, linux: bash /srv/packs/eax-release-19.5.0/install.sh
+
+23
+00:01:08,270 --> 00:01:11,630
+--to /opt/ea-explorer server.
+
+24
+00:01:13,030 --> 00:01:15,420
+Now, it checks every file of the pack,
+
+25
+00:01:15,420 --> 00:01:18,130
+copies the release's files into the folder,
+
+26
+00:01:18,130 --> 00:01:21,660
+loads every image into Docker, makes the settings (every
+
+27
+00:01:21,660 --> 00:01:24,870
+password strong and random) and starts EA Explorer.
+
+28
+00:01:26,270 --> 00:01:29,470
+And finally, we save the admin passwords it shows in your
+
+29
+00:01:29,470 --> 00:01:30,420
+password manager.
+
+30
+00:01:32,020 --> 00:01:32,350
+Done!
+
+31
+00:01:32,350 --> 00:01:36,050
+EA Explorer runs on the machine, installed from the pack.
+
+32
+00:01:36,050 --> 00:01:39,830
+Every field on this screen is explained on this task's own
+
+33
+00:01:39,830 --> 00:01:41,130
+page on the website.
+
+34
+00:01:41,130 --> 00:01:41,910
+EA Explorer.
+
+35
+00:01:41,910 --> 00:01:45,620
+Architecture you can trust, and decisions you can defend.

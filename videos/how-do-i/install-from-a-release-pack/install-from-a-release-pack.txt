@@ -1,0 +1,19 @@
+TITLE: How do I install from a release pack | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Install EA Explorer on a machine with no internet, from a release pack made elsewhere.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/install-from-a-release-pack.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to install from a release pack. Why does it matter? A machine with no internet cannot download EA Explorer or its images.
+A release pack brings everything with it, so the installation is the same as anywhere else, with nothing fetched. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Before starting: docker must already be installed on the machine (Docker Desktop on Windows; Docker Engine with The goal: EA Explorer runs on the machine, installed from the pack. Let's do it together.
+First, we copy the release pack to the machine, for example D:\packs\eax-release-19.5.0.
+Next, windows, in PowerShell: powershell -ExecutionPolicy Bypass -File D:\packs\eax-release-19.5.0\install.ps1 -To C:\EA-Explorer.
+Then, linux: bash /srv/packs/eax-release-19.5.0/install.sh --to /opt/ea-explorer server.
+Now, it checks every file of the pack, copies the release's files into the folder, loads every image into Docker, makes the settings (every password strong and random) and starts EA Explorer.
+And finally, we save the admin passwords it shows in your password manager.
+Done! EA Explorer runs on the machine, installed from the pack. Every field on this screen is explained on this task's own page on the website. EA Explorer. Architecture you can trust, and decisions you can defend.

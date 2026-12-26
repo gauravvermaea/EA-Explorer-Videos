@@ -1,0 +1,43 @@
+TITLE: Security you can prove | EA Explorer
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, security testing, SQL injection, DevSecOps
+
+DESCRIPTION:
+How EA Explorer tests its own security, every night
+
+When Protea's security team asked whether EA Explorer is safe, Lerato did not make a promise. She showed them the tests.
+
+Chapters:
+0:00 Introduction
+1:16 The right people, with the right access
+2:14 Ready for the bad day
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+When Protea's security team asked whether EA Explorer is safe, Lerato did not make a promise. She showed them the tests.
+Security that can be proved, not just promised.
+Protea's security team asked Lerato a fair question: how do we know EA Explorer is safe? Her answer is not a promise. It is a set of tests anyone can run and read.
+Every full test attacks the installation: it tries to inject SQL into every endpoint that takes a value, checks every security header, tries uploads that should be refused, and checks that one person cannot read another's data.
+Every query in the code has been reviewed and listed with why it is safe, and a test fails the moment a new one appears that nobody has reviewed. The application's own database login cannot drop or change a table, so even a mistake could not destroy the data.
+The front door sends the headers browsers use to protect people, and sign-in can demand a second factor.
+Passwords and certificates are rotated, and never appear in a log or on a screen.
+And every script that connects does so with only the rights it needs, so a leaked key cannot do much.
+The right people, with the right access.
+Lerato Mokoena runs EA Explorer for Protea. When a new architect joins on Monday, she does not create accounts by hand: people and their roles come from Protea's directory.
+Each directory group maps to a role, so access follows the organisation's own lists. When someone leaves the architecture team, they leave EA Explorer too.
+Multi-factor sign-in, allowed addresses, session length: Lerato set them once, for everyone.
+Scripts and other tools sign in as service accounts, each with only the rights it needs, never with a person's password.
+Someone can be a model administrator of the estate and only a stakeholder in a project, and sees exactly what each allows.
+And if sign-in itself is down, break-glass access lets Lerato in, with every use recorded.
+Ready for the bad day.
+Every night EA Explorer backs itself up. Lerato does not just trust that it works: the full test restores a backup and compares every table and every file.
+When Pieter deleted the wrong model last spring, she restored just that model, not the whole installation.
+A disaster recovery pack holds everything needed to rebuild Protea's installation somewhere else, and the drill proves the pack works before the day it is needed.
+Protea's second site stands by, paired with the first.
+And updates come only from the published releases, one release at a time, with a full backup taken first.
+Security that is tested every night, and a report anyone can read. EA Explorer: open-source enterprise architecture, ready when you are.

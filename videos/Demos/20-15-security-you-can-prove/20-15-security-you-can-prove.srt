@@ -1,0 +1,239 @@
+1
+00:00:00,600 --> 00:00:04,350
+When Protea's security team asked whether EA Explorer is safe,
+
+2
+00:00:04,350 --> 00:00:06,170
+Lerato did not make a promise.
+
+3
+00:00:06,170 --> 00:00:07,750
+She showed them the tests.
+
+4
+00:00:08,950 --> 00:00:11,600
+Security that can be proved, not just promised.
+
+5
+00:00:12,800 --> 00:00:16,180
+Protea's security team asked Lerato a fair question:
+
+6
+00:00:16,180 --> 00:00:18,450
+how do we know EA Explorer is safe?
+
+7
+00:00:18,450 --> 00:00:20,270
+Her answer is not a promise.
+
+8
+00:00:20,270 --> 00:00:23,190
+It is a set of tests anyone can run and read.
+
+9
+00:00:24,190 --> 00:00:26,700
+Every full test attacks the installation:
+
+10
+00:00:26,700 --> 00:00:30,500
+it tries to inject SQL into every endpoint that takes a value,
+
+11
+00:00:30,500 --> 00:00:34,060
+checks every security header, tries uploads that should be
+
+12
+00:00:34,060 --> 00:00:37,550
+refused, and checks that one person cannot read another's
+
+13
+00:00:37,550 --> 00:00:37,850
+data.
+
+14
+00:00:39,450 --> 00:00:43,130
+Every query in the code has been reviewed and listed with why
+
+15
+00:00:43,130 --> 00:00:46,860
+it is safe, and a test fails the moment a new one appears that
+
+16
+00:00:46,860 --> 00:00:48,070
+nobody has reviewed.
+
+17
+00:00:48,070 --> 00:00:51,690
+The application's own database login cannot drop or change a
+
+18
+00:00:51,690 --> 00:00:54,820
+table, so even a mistake could not destroy the data.
+
+19
+00:00:55,820 --> 00:00:59,080
+The front door sends the headers browsers use to protect
+
+20
+00:00:59,080 --> 00:01:01,810
+people, and sign-in can demand a second factor.
+
+21
+00:01:03,210 --> 00:01:05,510
+Passwords and certificates are rotated,
+
+22
+00:01:05,510 --> 00:01:07,920
+and never appear in a log or on a screen.
+
+23
+00:01:09,320 --> 00:01:12,740
+And every script that connects does so with only the rights it
+
+24
+00:01:12,740 --> 00:01:14,830
+needs, so a leaked key cannot do much.
+
+25
+00:01:16,430 --> 00:01:18,610
+The right people, with the right access.
+
+26
+00:01:19,610 --> 00:01:22,330
+Lerato Mokoena runs EA Explorer for Protea.
+
+27
+00:01:22,330 --> 00:01:24,660
+When a new architect joins on Monday,
+
+28
+00:01:24,660 --> 00:01:27,000
+she does not create accounts by hand:
+
+29
+00:01:27,000 --> 00:01:30,290
+people and their roles come from Protea's directory.
+
+30
+00:01:31,690 --> 00:01:33,950
+Each directory group maps to a role,
+
+31
+00:01:33,950 --> 00:01:36,900
+so access follows the organisation's own lists.
+
+32
+00:01:36,900 --> 00:01:39,540
+When someone leaves the architecture team,
+
+33
+00:01:39,540 --> 00:01:41,240
+they leave EA Explorer too.
+
+34
+00:01:42,640 --> 00:01:45,100
+Multi-factor sign-in, allowed addresses,
+
+35
+00:01:45,100 --> 00:01:48,230
+session length: Lerato set them once, for everyone.
+
+36
+00:01:49,630 --> 00:01:52,610
+Scripts and other tools sign in as service accounts,
+
+37
+00:01:52,610 --> 00:01:54,620
+each with only the rights it needs,
+
+38
+00:01:54,620 --> 00:01:56,390
+never with a person's password.
+
+39
+00:01:57,790 --> 00:02:01,410
+Someone can be a model administrator of the estate and only a
+
+40
+00:02:01,410 --> 00:02:04,980
+stakeholder in a project, and sees exactly what each allows.
+
+41
+00:02:06,380 --> 00:02:10,200
+And if sign-in itself is down, break-glass access lets Lerato
+
+42
+00:02:10,200 --> 00:02:11,950
+in, with every use recorded.
+
+43
+00:02:13,550 --> 00:02:14,890
+Ready for the bad day.
+
+44
+00:02:15,890 --> 00:02:18,400
+Every night EA Explorer backs itself up.
+
+45
+00:02:18,400 --> 00:02:20,980
+Lerato does not just trust that it works:
+
+46
+00:02:20,980 --> 00:02:24,740
+the full test restores a backup and compares every table and
+
+47
+00:02:24,740 --> 00:02:25,440
+every file.
+
+48
+00:02:26,840 --> 00:02:29,590
+When Pieter deleted the wrong model last spring,
+
+49
+00:02:29,590 --> 00:02:32,870
+she restored just that model, not the whole installation.
+
+50
+00:02:34,270 --> 00:02:37,640
+A disaster recovery pack holds everything needed to rebuild
+
+51
+00:02:37,640 --> 00:02:39,760
+Protea's installation somewhere else,
+
+52
+00:02:39,760 --> 00:02:42,960
+and the drill proves the pack works before the day it is
+
+53
+00:02:42,960 --> 00:02:43,360
+needed.
+
+54
+00:02:44,760 --> 00:02:47,850
+Protea's second site stands by, paired with the first.
+
+55
+00:02:49,250 --> 00:02:52,160
+And updates come only from the published releases,
+
+56
+00:02:52,160 --> 00:02:55,310
+one release at a time, with a full backup taken first.
+
+57
+00:02:56,910 --> 00:02:59,220
+Security that is tested every night,
+
+58
+00:02:59,220 --> 00:03:01,080
+and a report anyone can read.
+
+59
+00:03:01,080 --> 00:03:04,220
+EA Explorer: open-source enterprise architecture,
+
+60
+00:03:04,220 --> 00:03:05,440
+ready when you are.

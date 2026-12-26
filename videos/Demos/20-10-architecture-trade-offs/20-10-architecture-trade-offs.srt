@@ -1,0 +1,283 @@
+1
+00:00:00,600 --> 00:00:03,010
+Every architecture is a set of trade-offs.
+
+2
+00:00:03,010 --> 00:00:05,130
+This is the story of one of Protea's:
+
+3
+00:00:05,130 --> 00:00:08,510
+where claim documents should live after the move to the new
+
+4
+00:00:08,510 --> 00:00:11,490
+claims platform, and how Zanele made it in the open.
+
+5
+00:00:12,690 --> 00:00:14,460
+A trade-off, made in the open.
+
+6
+00:00:15,460 --> 00:00:18,930
+The move to the new claims platform raises a question nobody
+
+7
+00:00:18,930 --> 00:00:22,410
+can avoid: where should the claim documents live afterwards?
+
+8
+00:00:22,410 --> 00:00:25,480
+In the old system, in the cloud, in the new platform?
+
+9
+00:00:25,480 --> 00:00:27,330
+Every answer gives something up.
+
+10
+00:00:27,330 --> 00:00:29,180
+Zanele makes the trade-off here,
+
+11
+00:00:29,180 --> 00:00:31,440
+where everyone can see how it was made.
+
+12
+00:00:32,840 --> 00:00:35,810
+She starts with what matters, not with the options.
+
+13
+00:00:35,810 --> 00:00:37,730
+Six criteria, each with a weight,
+
+14
+00:00:37,730 --> 00:00:40,700
+and each traced to where it comes from: the vision,
+
+15
+00:00:40,700 --> 00:00:44,310
+a principle, a requirement, the sponsor's ask, a key question.
+
+16
+00:00:44,310 --> 00:00:47,340
+A criterion that comes from nowhere does not get in.
+
+17
+00:00:48,740 --> 00:00:50,740
+Then the options, three of them,
+
+18
+00:00:50,740 --> 00:00:54,300
+each with its pros and cons, and a score from one to five
+
+19
+00:00:54,300 --> 00:00:55,800
+against every criterion.
+
+20
+00:00:55,800 --> 00:00:59,490
+Ravi scores the cloud store; the records manager scores the
+
+21
+00:00:59,490 --> 00:01:01,300
+old system's retention rules.
+
+22
+00:01:02,700 --> 00:01:04,870
+The comparison is plain arithmetic:
+
+23
+00:01:04,870 --> 00:01:08,460
+each score times its weight, added up, the highest marked.
+
+24
+00:01:08,460 --> 00:01:12,230
+Finance downloads it to Excel and checks the sums themselves.
+
+25
+00:01:13,630 --> 00:01:15,890
+No single option wins on everything.
+
+26
+00:01:15,890 --> 00:01:19,770
+So Zanele takes two: the cloud store for where documents live,
+
+27
+00:01:19,770 --> 00:01:23,540
+the old system's retention rules for how long they are kept.
+
+28
+00:01:23,540 --> 00:01:27,240
+What the selection meets, partly meets and does not meet is
+
+29
+00:01:27,240 --> 00:01:30,370
+shown criterion by criterion, before anyone signs.
+
+30
+00:01:31,770 --> 00:01:33,240
+She sends it for sign-off.
+
+31
+00:01:33,240 --> 00:01:36,630
+It becomes an architecture decision record in the governance
+
+32
+00:01:36,630 --> 00:01:39,400
+log, on its way to the project's sign-off people,
+
+33
+00:01:39,400 --> 00:01:42,390
+and it waits there for the second signature it needs.
+
+34
+00:01:43,790 --> 00:01:47,330
+Each option also says which of the project's own items it
+
+35
+00:01:47,330 --> 00:01:50,070
+satisfies, partly satisfies or goes against:
+
+36
+00:01:50,070 --> 00:01:52,740
+the requirement for seven years' retention,
+
+37
+00:01:52,740 --> 00:01:55,660
+the principle of a single source for documents.
+
+38
+00:01:55,660 --> 00:01:58,520
+Nothing outside the project can be pointed at.
+
+39
+00:01:59,920 --> 00:02:02,990
+Before it is sent, the decision lists its warnings:
+
+40
+00:02:02,990 --> 00:02:05,520
+a criterion not met, a reason not written.
+
+41
+00:02:05,520 --> 00:02:09,250
+They do not stop Zanele, but she reads them before anyone else
+
+42
+00:02:09,250 --> 00:02:09,670
+has to.
+
+43
+00:02:11,270 --> 00:02:13,000
+Why it was decided that way.
+
+44
+00:02:14,200 --> 00:02:17,540
+A trade-off made in a meeting is forgotten by the next one.
+
+45
+00:02:17,540 --> 00:02:21,060
+A year from now, when someone asks why claim documents live in
+
+46
+00:02:21,060 --> 00:02:24,350
+the cloud, Protea will not need the people who were in the
+
+47
+00:02:24,350 --> 00:02:24,630
+room.
+
+48
+00:02:25,630 --> 00:02:28,050
+The criteria came from what people asked.
+
+49
+00:02:28,050 --> 00:02:31,460
+The head of claims asked how quickly an assessor can see a
+
+50
+00:02:31,460 --> 00:02:35,000
+claim's documents; that question became a criterion with the
+
+51
+00:02:35,000 --> 00:02:35,940
+heaviest weight.
+
+52
+00:02:37,340 --> 00:02:39,510
+Protea's principles shaped them too.
+
+53
+00:02:39,510 --> 00:02:42,940
+Keep records only as long as the law asks is a principle,
+
+54
+00:02:42,940 --> 00:02:46,250
+so the criterion traced to it carries its weight in the
+
+55
+00:02:46,250 --> 00:02:46,790
+argument.
+
+56
+00:02:48,190 --> 00:02:51,620
+The build-or-buy decision was made the same way months ago.
+
+57
+00:02:51,620 --> 00:02:54,990
+It is signed off and locked: its scores and reasons can no
+
+58
+00:02:54,990 --> 00:02:58,180
+longer be changed, and its decision record is accepted.
+
+59
+00:02:59,580 --> 00:03:02,410
+How brokers submit claims is still being weighed:
+
+60
+00:03:02,410 --> 00:03:04,780
+three options scored, nothing chosen yet.
+
+61
+00:03:04,780 --> 00:03:06,920
+Anyone can see where the thinking is.
+
+62
+00:03:08,320 --> 00:03:10,720
+And one has only its criteria so far:
+
+63
+00:03:10,720 --> 00:03:13,250
+one cloud or two for disaster recovery.
+
+64
+00:03:13,250 --> 00:03:16,690
+Agreeing what matters, before anyone has a favourite,
+
+65
+00:03:16,690 --> 00:03:19,030
+is the hardest and most useful part.
+
+66
+00:03:20,430 --> 00:03:23,650
+Naledi sees every decision record of every project in the
+
+67
+00:03:23,650 --> 00:03:26,860
+governance log, so the next project learns from this one.
+
+68
+00:03:28,460 --> 00:03:32,060
+A decision with its reasons, its scores and its signatures,
+
+69
+00:03:32,060 --> 00:03:34,380
+kept for the next person who asks why.
+
+70
+00:03:34,380 --> 00:03:38,040
+EA Explorer: your whole architecture practice, in one place.
+
+71
+00:03:38,040 --> 00:03:40,610
+Open source, and built for the whole team.

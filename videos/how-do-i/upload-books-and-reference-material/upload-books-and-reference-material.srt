@@ -1,0 +1,163 @@
+1
+00:00:00,600 --> 00:00:02,960
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,960 --> 00:00:05,570
+needs to upload TOGAF and ArchiMate books,
+
+3
+00:00:05,570 --> 00:00:07,380
+and other reference material.
+
+4
+00:00:07,380 --> 00:00:08,560
+Why does it matter?
+
+5
+00:00:08,560 --> 00:00:11,350
+Architects look for answers in the standards,
+
+6
+00:00:11,350 --> 00:00:15,020
+in the organisation's own guides and in the regulations and
+
+7
+00:00:15,020 --> 00:00:16,450
+papers they work under.
+
+8
+00:00:17,450 --> 00:00:21,000
+Kept in the Reference library, all of it is searched in one
+
+9
+00:00:21,000 --> 00:00:22,920
+place, inside the documents too:
+
+10
+00:00:22,920 --> 00:00:26,460
+a search for retention finds the page in the TOGAF Standard
+
+11
+00:00:26,460 --> 00:00:28,990
+and the clause in the regulation together.
+
+12
+00:00:28,990 --> 00:00:32,290
+In TOGAF terms: The Architecture Repository's Reference
+
+13
+00:00:32,290 --> 00:00:34,630
+Library and Standards Information Base:
+
+14
+00:00:34,630 --> 00:00:37,760
+the guidelines, templates, patterns and standards an
+
+15
+00:00:37,760 --> 00:00:39,740
+architecture practice works from.
+
+16
+00:00:39,740 --> 00:00:41,780
+Kagiso needs the Super Admin role.
+
+17
+00:00:41,780 --> 00:00:45,090
+The goal: the standards, your guides and your reference
+
+18
+00:00:45,090 --> 00:00:48,510
+material, found by search, with their folders as you keep
+
+19
+00:00:48,510 --> 00:00:48,810
+them.
+
+20
+00:00:48,810 --> 00:00:50,080
+Let's do it together.
+
+21
+00:00:51,480 --> 00:00:55,340
+First, we open Reference library (📚 in the menu of areas).
+
+22
+00:01:01,370 --> 00:01:05,490
+Next, we choose ⬆ TOGAF books, ⬆ ArchiMate books,
+
+23
+00:01:05,490 --> 00:01:08,760
+⬆ Guides or ⬆ Other reference material.
+
+24
+00:01:26,010 --> 00:01:27,910
+Then, we choose a zip and pick it,
+
+25
+00:01:27,910 --> 00:01:31,140
+or a folder and pick the folder: its sub-folders come too.
+
+26
+00:01:38,250 --> 00:01:42,230
+Now, we keep or change Into the folder (Standards/TOGAF,
+
+27
+00:01:42,230 --> 00:01:46,430
+Standards/ArchiMate, Organisation guides or Other reference
+
+28
+00:01:46,430 --> 00:01:47,140
+material).
+
+29
+00:01:50,840 --> 00:01:54,170
+After that, for the books, tick our licence allows AI
+
+30
+00:01:54,170 --> 00:01:57,380
+assistants to read these only if it does: unticked,
+
+31
+00:01:57,380 --> 00:01:58,770
+they are kept from AI.
+
+32
+00:02:02,450 --> 00:02:04,360
+And finally, we press Upload.
+
+33
+00:02:04,360 --> 00:02:08,180
+A big folder goes in parts by itself; the message says how
+
+34
+00:02:08,180 --> 00:02:11,150
+many files were added, updated and unchanged.
+
+35
+00:02:15,130 --> 00:02:16,100
+And there it is.
+
+36
+00:02:16,100 --> 00:02:19,440
+The standards, your guides and your reference material,
+
+37
+00:02:19,440 --> 00:02:22,660
+found by search, with their folders as you keep them.
+
+38
+00:02:22,660 --> 00:02:26,180
+Every field on this screen is explained on this task's own
+
+39
+00:02:26,180 --> 00:02:27,390
+page on the website.
+
+40
+00:02:27,390 --> 00:02:30,910
+EA Explorer: less copying between spreadsheets and slides,
+
+41
+00:02:30,910 --> 00:02:32,550
+and more real architecture.

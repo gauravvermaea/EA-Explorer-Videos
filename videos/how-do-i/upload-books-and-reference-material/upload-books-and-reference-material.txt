@@ -1,0 +1,20 @@
+TITLE: How do I upload TOGAF and ArchiMate books, and other reference material | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Industry models
+
+DESCRIPTION:
+Your licensed TOGAF and ArchiMate books, your guides or any reference material, as a zip or a whole folder.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/upload-books-and-reference-material.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to upload TOGAF and ArchiMate books, and other reference material. Why does it matter? Architects look for answers in the standards, in the organisation's own guides and in the regulations and papers they work under.
+Kept in the Reference library, all of it is searched in one place, inside the documents too: a search for retention finds the page in the TOGAF Standard and the clause in the regulation together. In TOGAF terms: The Architecture Repository's Reference Library and Standards Information Base: the guidelines, templates, patterns and standards an architecture practice works from. Kagiso needs the Super Admin role. The goal: the standards, your guides and your reference material, found by search, with their folders as you keep them. Let's do it together.
+First, we open Reference library (📚 in the menu of areas).
+Next, we choose ⬆ TOGAF books, ⬆ ArchiMate books, ⬆ Guides or ⬆ Other reference material.
+Then, we choose a zip and pick it, or a folder and pick the folder: its sub-folders come too.
+Now, we keep or change Into the folder (Standards/TOGAF, Standards/ArchiMate, Organisation guides or Other reference material).
+After that, for the books, tick our licence allows AI assistants to read these only if it does: unticked, they are kept from AI.
+And finally, we press Upload. A big folder goes in parts by itself; the message says how many files were added, updated and unchanged.
+And there it is. The standards, your guides and your reference material, found by search, with their folders as you keep them. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

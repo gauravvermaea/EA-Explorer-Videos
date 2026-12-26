@@ -1,0 +1,147 @@
+1
+00:00:00,600 --> 00:00:02,940
+Ravi, a solution architect at Protea,
+
+2
+00:00:02,940 --> 00:00:05,850
+needs to run a project as its Project Manager.
+
+3
+00:00:05,850 --> 00:00:07,050
+Why does it matter?
+
+4
+00:00:07,050 --> 00:00:09,710
+A project needs someone to keep it moving:
+
+5
+00:00:09,710 --> 00:00:12,750
+the plan and its milestones, the status reports,
+
+6
+00:00:12,750 --> 00:00:15,280
+the tasks, the people and the sign-offs.
+
+7
+00:00:16,280 --> 00:00:20,090
+The Project Manager role lets that person do all of it in EA
+
+8
+00:00:20,090 --> 00:00:24,040
+Explorer without being able to change the architecture itself,
+
+9
+00:00:24,040 --> 00:00:26,070
+which stays with the architects.
+
+10
+00:00:26,070 --> 00:00:29,630
+In TOGAF terms: Project management around the ADM (TOGAF
+
+11
+00:00:29,630 --> 00:00:32,560
+Series Guide: Project Management and the ADM).
+
+12
+00:00:32,560 --> 00:00:36,370
+Before starting: a Project Admin or Lead Architect gives you
+
+13
+00:00:36,370 --> 00:00:39,870
+the Project Manager role on the project (its About tab,
+
+14
+00:00:39,870 --> 00:00:40,890
+People, Change).
+
+15
+00:00:40,890 --> 00:00:44,760
+The goal: the project's plan, people and sign-off are kept up
+
+16
+00:00:44,760 --> 00:00:46,930
+to date by the person who runs it.
+
+17
+00:00:46,930 --> 00:00:48,260
+Let's do it together.
+
+18
+00:00:49,660 --> 00:00:52,710
+First, we open the project, Plan, Project plan:
+
+19
+00:00:52,710 --> 00:00:55,760
+set each phase's start and end, add milestones,
+
+20
+00:00:55,760 --> 00:00:57,190
+write a status report.
+
+21
+00:01:03,930 --> 00:01:07,500
+Next, on the project's phases, mark steps done, add a step,
+
+22
+00:01:07,500 --> 00:01:09,010
+or mark a phase complete.
+
+23
+00:01:10,410 --> 00:01:12,960
+Then, we press Tasks: add the tasks agreed,
+
+24
+00:01:12,960 --> 00:01:16,050
+with who and by when; move them on as they are done.
+
+25
+00:01:19,370 --> 00:01:21,700
+Now, we press About, People, Change:
+
+26
+00:01:21,700 --> 00:01:23,910
+add or take away Project Managers,
+
+27
+00:01:23,910 --> 00:01:26,690
+Architects and Stakeholders (not yourself).
+
+28
+00:01:45,270 --> 00:01:48,620
+And finally, we press Sign-off: ask for a deliverable's
+
+29
+00:01:48,620 --> 00:01:52,390
+sign-off, and record a decision given outside EA Explorer with
+
+30
+00:01:52,390 --> 00:01:53,180
+its evidence.
+
+31
+00:01:57,200 --> 00:01:57,510
+Done!
+
+32
+00:01:57,510 --> 00:02:01,330
+The project's plan, people and sign-off are kept up to date by
+
+33
+00:02:01,330 --> 00:02:02,740
+the person who runs it.
+
+34
+00:02:02,740 --> 00:02:06,310
+Every field on this screen is explained on this task's own
+
+35
+00:02:06,310 --> 00:02:07,550
+page on the website.
+
+36
+00:02:07,550 --> 00:02:11,240
+EA Explorer: your whole architecture practice, in one place.
+
+37
+00:02:11,240 --> 00:02:13,830
+Open source, and built for the whole team.

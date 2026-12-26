@@ -1,0 +1,47 @@
+TITLE: Trade-offs: from the question to the signature | EA Explorer
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, trade-offs, weighted scoring, architecture decision record
+
+DESCRIPTION:
+Four trade-offs in four states: open, weighed, waiting and signed
+
+A trade-off goes through four stages: its criteria agreed, its options weighed, a decision sent, and the decision signed. Protea's claims project has one at each stage. Let's walk through them.
+
+Chapters:
+0:00 Introduction
+0:13 Why it was decided that way
+1:31 A trade-off, made in the open
+3:29 Decisions that can be proved
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+A trade-off goes through four stages: its criteria agreed, its options weighed, a decision sent, and the decision signed. Protea's claims project has one at each stage. Let's walk through them.
+Why it was decided that way.
+A trade-off made in a meeting is forgotten by the next one. A year from now, when someone asks why claim documents live in the cloud, Protea will not need the people who were in the room.
+The criteria came from what people asked. The head of claims asked how quickly an assessor can see a claim's documents; that question became a criterion with the heaviest weight.
+Protea's principles shaped them too. Keep records only as long as the law asks is a principle, so the criterion traced to it carries its weight in the argument.
+The build-or-buy decision was made the same way months ago. It is signed off and locked: its scores and reasons can no longer be changed, and its decision record is accepted.
+How brokers submit claims is still being weighed: three options scored, nothing chosen yet. Anyone can see where the thinking is.
+And one has only its criteria so far: one cloud or two for disaster recovery. Agreeing what matters, before anyone has a favourite, is the hardest and most useful part.
+Naledi sees every decision record of every project in the governance log, so the next project learns from this one.
+A trade-off, made in the open.
+The move to the new claims platform raises a question nobody can avoid: where should the claim documents live afterwards? In the old system, in the cloud, in the new platform? Every answer gives something up. Zanele makes the trade-off here, where everyone can see how it was made.
+She starts with what matters, not with the options. Six criteria, each with a weight, and each traced to where it comes from: the vision, a principle, a requirement, the sponsor's ask, a key question. A criterion that comes from nowhere does not get in.
+Then the options, three of them, each with its pros and cons, and a score from one to five against every criterion. Ravi scores the cloud store; the records manager scores the old system's retention rules.
+The comparison is plain arithmetic: each score times its weight, added up, the highest marked. Finance downloads it to Excel and checks the sums themselves.
+No single option wins on everything. So Zanele takes two: the cloud store for where documents live, the old system's retention rules for how long they are kept. What the selection meets, partly meets and does not meet is shown criterion by criterion, before anyone signs.
+She sends it for sign-off. It becomes an architecture decision record in the governance log, on its way to the project's sign-off people, and it waits there for the second signature it needs.
+Each option also says which of the project's own items it satisfies, partly satisfies or goes against: the requirement for seven years' retention, the principle of a single source for documents. Nothing outside the project can be pointed at.
+Before it is sent, the decision lists its warnings: a criterion not met, a reason not written. They do not stop Zanele, but she reads them before anyone else has to.
+Decisions that can be proved.
+Protea's principles come from the architecture board. The project refines them for claims, and every decision is checked against them.
+The standards the new platform must meet, and how compliance will be reviewed.
+Everything that needs a decision lives in the governance log: decisions, risks, issues, dispensations, change requests, each with its owner and its history. When the new platform cannot meet a standard yet, it gets a dispensation with an end date, not a quiet exception.
+Sign-off is built in. The right people approve, with a quorum where it matters, and the evidence is kept with the approval.
+And the project report tells the whole story for anyone who missed it: what was asked, what was decided, what is signed, what is still open. Naledi reads it on Friday morning instead of holding a status meeting.
+From what matters, to what was chosen, to who signed it, all in one place. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

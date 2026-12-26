@@ -1,0 +1,37 @@
+TITLE: How EA Explorer is built | EA Explorer
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, software architecture, Docker, PostgreSQL
+
+DESCRIPTION:
+The product's own architecture, explained
+
+What is inside EA Explorer? Protea's security team asked, and this is the answer they got.
+
+Chapters:
+0:00 Introduction
+1:40 Running the installation
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+What is inside EA Explorer? Protea's security team asked, and this is the answer they got.
+How EA Explorer is built.
+When Protea's security team reviewed EA Explorer, they wanted to know what is inside it. The answer fits on a page: a set of containers, started together with one command, behind one front door.
+Here they are on Lerato's server: the web application, the API, the repository database, reports, documents, the drawing service, sign-in and the front door. Optional parts, such as virus scanning or reading text from scanned documents, run only where they are switched on.
+The data lives in PostgreSQL, split by purpose: the repository, the projects, the reports, the audit trail. Row-level security means a person only ever reads what they may, whatever is asking: a screen, a script or an AI.
+The API is written in Python. Every screen, script and AI assistant goes through it, and every call is checked for who is asking. Reports run on Apache Superset, over views made from the repository; documents on Mayan EDMS; sign-in on Keycloak.
+EA Explorer describes its own installation as architecture, on the estate page: its parts, where they run, and how they connect.
+The system page shows the versions, the database's migrations, and when each part started.
+It runs on a laptop, a server or a cloud, with no licence fees, and the code, the tests and the guides are all open source on GitHub.
+Running the installation.
+Lerato's morning starts with health: every part of EA Explorer, up or not, and why.
+Each part is a container, with its memory and its CPU. She switches optional ones on only where they are needed, such as virus scanning on the server.
+The job queue shows what runs in the background and what failed overnight.
+When something does fail, the logs of every part are searched in one place.
+And she watches what grows: memory, disk, the database, before it becomes a problem.
+When Protea's whole architecture team moves onto it, sizing tells her what the server needs.
+Built from open-source parts you can read, run and trust. That's EA Explorer: from the first question to the board's decision, all in one place.

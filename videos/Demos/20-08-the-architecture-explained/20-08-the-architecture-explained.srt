@@ -1,0 +1,183 @@
+1
+00:00:00,600 --> 00:00:02,330
+What is inside EA Explorer?
+
+2
+00:00:02,330 --> 00:00:06,300
+Protea's security team asked, and this is the answer they got.
+
+3
+00:00:07,500 --> 00:00:09,320
+How EA Explorer is built.
+
+4
+00:00:10,520 --> 00:00:13,510
+When Protea's security team reviewed EA Explorer,
+
+5
+00:00:13,510 --> 00:00:15,820
+they wanted to know what is inside it.
+
+6
+00:00:15,820 --> 00:00:18,690
+The answer fits on a page: a set of containers,
+
+7
+00:00:18,690 --> 00:00:22,160
+started together with one command, behind one front door.
+
+8
+00:00:23,160 --> 00:00:26,460
+Here they are on Lerato's server: the web application,
+
+9
+00:00:26,460 --> 00:00:29,690
+the API, the repository database, reports, documents,
+
+10
+00:00:29,690 --> 00:00:32,620
+the drawing service, sign-in and the front door.
+
+11
+00:00:32,620 --> 00:00:36,220
+Optional parts, such as virus scanning or reading text from
+
+12
+00:00:36,220 --> 00:00:39,580
+scanned documents, run only where they are switched on.
+
+13
+00:00:40,980 --> 00:00:44,210
+The data lives in PostgreSQL, split by purpose:
+
+14
+00:00:44,210 --> 00:00:48,270
+the repository, the projects, the reports, the audit trail.
+
+15
+00:00:48,270 --> 00:00:52,330
+Row-level security means a person only ever reads what they
+
+16
+00:00:52,330 --> 00:00:55,970
+may, whatever is asking: a screen, a script or an AI.
+
+17
+00:00:57,570 --> 00:00:59,500
+The API is written in Python.
+
+18
+00:00:59,500 --> 00:01:03,100
+Every screen, script and AI assistant goes through it,
+
+19
+00:01:03,100 --> 00:01:06,030
+and every call is checked for who is asking.
+
+20
+00:01:06,030 --> 00:01:09,760
+Reports run on Apache Superset, over views made from the
+
+21
+00:01:09,760 --> 00:01:13,560
+repository; documents on Mayan EDMS; sign-in on Keycloak.
+
+22
+00:01:14,560 --> 00:01:18,190
+EA Explorer describes its own installation as architecture,
+
+23
+00:01:18,190 --> 00:01:21,030
+on the estate page: its parts, where they run,
+
+24
+00:01:21,030 --> 00:01:22,320
+and how they connect.
+
+25
+00:01:23,720 --> 00:01:25,820
+The system page shows the versions,
+
+26
+00:01:25,820 --> 00:01:29,050
+the database's migrations, and when each part started.
+
+27
+00:01:30,650 --> 00:01:33,300
+It runs on a laptop, a server or a cloud,
+
+28
+00:01:33,300 --> 00:01:35,550
+with no licence fees, and the code,
+
+29
+00:01:35,550 --> 00:01:39,100
+the tests and the guides are all open source on GitHub.
+
+30
+00:01:40,300 --> 00:01:41,740
+Running the installation.
+
+31
+00:01:42,740 --> 00:01:45,060
+Lerato's morning starts with health:
+
+32
+00:01:45,060 --> 00:01:48,020
+every part of EA Explorer, up or not, and why.
+
+33
+00:01:49,420 --> 00:01:52,750
+Each part is a container, with its memory and its CPU.
+
+34
+00:01:52,750 --> 00:01:56,270
+She switches optional ones on only where they are needed,
+
+35
+00:01:56,270 --> 00:01:58,550
+such as virus scanning on the server.
+
+36
+00:01:59,950 --> 00:02:02,990
+The job queue shows what runs in the background and what
+
+37
+00:02:02,990 --> 00:02:03,920
+failed overnight.
+
+38
+00:02:05,320 --> 00:02:08,660
+When something does fail, the logs of every part are searched
+
+39
+00:02:08,660 --> 00:02:09,370
+in one place.
+
+40
+00:02:10,770 --> 00:02:14,110
+And she watches what grows: memory, disk, the database,
+
+41
+00:02:14,110 --> 00:02:15,810
+before it becomes a problem.
+
+42
+00:02:17,210 --> 00:02:20,180
+When Protea's whole architecture team moves onto it,
+
+43
+00:02:20,180 --> 00:02:22,400
+sizing tells her what the server needs.
+
+44
+00:02:24,000 --> 00:02:27,500
+Built from open-source parts you can read, run and trust.
+
+45
+00:02:27,500 --> 00:02:31,060
+That's EA Explorer: from the first question to the board's
+
+46
+00:02:31,060 --> 00:02:32,720
+decision, all in one place.

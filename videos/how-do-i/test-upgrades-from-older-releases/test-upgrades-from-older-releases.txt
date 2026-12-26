@@ -1,0 +1,18 @@
+TITLE: How do I test upgrades from older releases | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Prove that installations on older releases upgrade safely to this release, before it is published.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/test-upgrades-from-older-releases.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to test upgrades from older releases. Why does it matter? People do not all upgrade at once: some are one release behind, some several.
+The upgrade test proves that each of them reaches this release with their data whole, both straight and one release at a time, before anyone relies on it. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Before starting: it stops this installation while it runs (the old releases use the same ports) and starts it The goal: a report that says which releases were upgraded to which, and that every one passed. Let's do it together.
+First, we open System Admin, then Tools, then Self-test: the Upgrade test card shows both commands.
+Next, on the machine: eax test upgrade. It installs each of the last published releases from GitHub, makes content and fingerprints, upgrades it to this code (main) straight and one release at a time, and runs the smoke test and the checks after each step.
+Then, from a release you choose, all the way up: eax test upgrade --from 18.0.0 goes through every release after it, up to this code.
+And finally, it is part of eax test full too.
+And that's it. A report that says which releases were upgraded to which, and that every one passed. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

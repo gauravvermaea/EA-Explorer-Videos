@@ -1,0 +1,135 @@
+1
+00:00:00,600 --> 00:00:03,010
+Kagiso, Protea's system administrator,
+
+2
+00:00:03,010 --> 00:00:05,740
+needs to test upgrades from older releases.
+
+3
+00:00:05,740 --> 00:00:06,950
+Why does it matter?
+
+4
+00:00:06,950 --> 00:00:09,110
+People do not all upgrade at once:
+
+5
+00:00:09,110 --> 00:00:11,780
+some are one release behind, some several.
+
+6
+00:00:12,780 --> 00:00:16,510
+The upgrade test proves that each of them reaches this release
+
+7
+00:00:16,510 --> 00:00:19,940
+with their data whole, both straight and one release at a
+
+8
+00:00:19,940 --> 00:00:21,920
+time, before anyone relies on it.
+
+9
+00:00:21,920 --> 00:00:24,030
+In TOGAF terms: Outside the method:
+
+10
+00:00:24,030 --> 00:00:27,510
+this keeps the tool that holds the Architecture Repository
+
+11
+00:00:27,510 --> 00:00:27,990
+running.
+
+12
+00:00:27,990 --> 00:00:31,720
+Before starting: it stops this installation while it runs (the
+
+13
+00:00:31,720 --> 00:00:35,090
+old releases use the same ports) and starts it The goal:
+
+14
+00:00:35,090 --> 00:00:38,520
+a report that says which releases were upgraded to which,
+
+15
+00:00:38,520 --> 00:00:40,080
+and that every one passed.
+
+16
+00:00:40,080 --> 00:00:41,340
+Let's do it together.
+
+17
+00:00:42,740 --> 00:00:46,500
+First, we open System Admin, then Tools, then Self-test:
+
+18
+00:00:46,500 --> 00:00:49,310
+the Upgrade test card shows both commands.
+
+19
+00:00:56,960 --> 00:00:59,280
+Next, on the machine: eax test upgrade.
+
+20
+00:00:59,280 --> 00:01:02,850
+It installs each of the last published releases from GitHub,
+
+21
+00:01:02,850 --> 00:01:06,190
+makes content and fingerprints, upgrades it to this code
+
+22
+00:01:06,190 --> 00:01:08,690
+(main) straight and one release at a time,
+
+23
+00:01:08,690 --> 00:01:11,960
+and runs the smoke test and the checks after each step.
+
+24
+00:01:13,360 --> 00:01:16,700
+Then, from a release you choose, all the way up:
+
+25
+00:01:16,700 --> 00:01:20,670
+eax test upgrade --from 18.0.0 goes through every release
+
+26
+00:01:20,670 --> 00:01:22,480
+after it, up to this code.
+
+27
+00:01:23,880 --> 00:01:26,620
+And finally, it is part of eax test full too.
+
+28
+00:01:28,220 --> 00:01:29,080
+And that's it.
+
+29
+00:01:29,080 --> 00:01:32,570
+A report that says which releases were upgraded to which,
+
+30
+00:01:32,570 --> 00:01:34,170
+and that every one passed.
+
+31
+00:01:34,170 --> 00:01:37,720
+Every field on this screen is explained on this task's own
+
+32
+00:01:37,720 --> 00:01:38,950
+page on the website.
+
+33
+00:01:38,950 --> 00:01:41,950
+EA Explorer: open-source enterprise architecture,
+
+34
+00:01:41,950 --> 00:01:43,120
+ready when you are.

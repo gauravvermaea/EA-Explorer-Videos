@@ -1,0 +1,45 @@
+TITLE: Setting up an architecture practice | EA Explorer
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, EA capability, architecture practice, TOGAF Preliminary Phase
+
+DESCRIPTION:
+Protea's EA capability, set up as an architecture project
+
+Before Protea could run architecture projects, it needed an architecture practice. This is how Zanele set one up: as a project of its own, with the twelve questions every new practice has to answer.
+
+Chapters:
+0:00 Introduction
+0:13 Setting up Protea's architecture practice
+2:06 From answers to a working practice
+3:13 Every project set up the same way
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+Before Protea could run architecture projects, it needed an architecture practice. This is how Zanele set one up: as a project of its own, with the twelve questions every new practice has to answer.
+Setting up Protea's architecture practice.
+Before Protea could run architecture projects, it needed an architecture practice: what it is for, who is in it, how it decides, and how anyone would know it works. Naledi asked Zanele to set one up, and Zanele treated it as what it is: an architecture project of its own.
+Among the project templates is one for exactly this: Establish or evolve the EA capability. It comes with twelve key questions every new practice has to answer.
+Zanele starts the project from it. The wizard asks what the project is for, which models it uses and who is in it, and its Key questions step already holds the twelve, each marked as suggested. She can reword them, add her own, or take one out.
+A few weeks in, the project's home shows a warning: seven of the twelve suggested questions are not accepted yet. Nothing is blocked. It is a reminder, in the place Zanele looks every morning, of what the practice still has to settle.
+Which work will the practice support first? Portfolio, then projects, then strategy. How will the team be organised? IT-centric for the first year, reviewed next March. Naledi accepted both answers herself.
+Others are answered and waiting: how deep the work goes, how decisions are governed, how success is measured. One was sent back: four architects is a number, not an answer to how the skills gap will be filled.
+And three are still open: which parts of the capability exist today, what the repository will hold, and the order the practice will be built in. Those are the next workshops.
+A question can be reworded and it still counts as the suggestion it came from, so Zanele can say it in Protea's words without the reminder losing track.
+From answers to a working practice.
+The people who asked are the stakeholders: the CIO, the chief architect, the architecture board, the programme office. Each one's acceptance is what makes an answer count.
+Twelve principles, taken from the library and agreed by the board, guide every decision the practice will make.
+The board's way of working is recorded in the governance log: a meeting every second Tuesday, decision records, dispensations of six months at most.
+Where the practice stands is measured with a maturity assessment: level two today, level three by the end of next year, with governance and the repository the weakest parts.
+And the success measures become the project's KPIs, each with a baseline, a target and an owner: duplicates down from eleven to four, every investment over five million rand reviewed, the repository's quality above eighty percent.
+The project report tells the story of the practice's first year, for the board and for whoever leads the practice next.
+Every project set up the same way.
+Protea's architecture office wants every project to start and finish the same way, without paperwork for its own sake. Project admin has the wizards to do it: derive a project from another, review compliance, finish a project.
+Projects start from templates, nineteen kinds, each with its phases, steps and the key questions that kind of project should answer.
+The organisation's principles, which each project refines.
+And finishing a project freezes its models and keeps its story.
+A practice that knows what it is for, who is in it, and how it will know it works. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

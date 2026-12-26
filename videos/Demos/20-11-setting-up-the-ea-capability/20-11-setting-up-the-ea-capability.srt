@@ -1,0 +1,315 @@
+1
+00:00:00,600 --> 00:00:03,310
+Before Protea could run architecture projects,
+
+2
+00:00:03,310 --> 00:00:05,380
+it needed an architecture practice.
+
+3
+00:00:05,380 --> 00:00:08,620
+This is how Zanele set one up: as a project of its own,
+
+4
+00:00:08,620 --> 00:00:12,100
+with the twelve questions every new practice has to answer.
+
+5
+00:00:13,300 --> 00:00:15,670
+Setting up Protea's architecture practice.
+
+6
+00:00:16,870 --> 00:00:19,620
+Before Protea could run architecture projects,
+
+7
+00:00:19,620 --> 00:00:22,670
+it needed an architecture practice: what it is for,
+
+8
+00:00:22,670 --> 00:00:26,140
+who is in it, how it decides, and how anyone would know it
+
+9
+00:00:26,140 --> 00:00:26,500
+works.
+
+10
+00:00:26,500 --> 00:00:28,530
+Naledi asked Zanele to set one up,
+
+11
+00:00:28,530 --> 00:00:30,680
+and Zanele treated it as what it is:
+
+12
+00:00:30,680 --> 00:00:32,770
+an architecture project of its own.
+
+13
+00:00:33,770 --> 00:00:37,100
+Among the project templates is one for exactly this:
+
+14
+00:00:37,100 --> 00:00:39,540
+Establish or evolve the EA capability.
+
+15
+00:00:39,540 --> 00:00:43,390
+It comes with twelve key questions every new practice has to
+
+16
+00:00:43,390 --> 00:00:43,840
+answer.
+
+17
+00:00:45,240 --> 00:00:47,320
+Zanele starts the project from it.
+
+18
+00:00:47,320 --> 00:00:49,760
+The wizard asks what the project is for,
+
+19
+00:00:49,760 --> 00:00:52,080
+which models it uses and who is in it,
+
+20
+00:00:52,080 --> 00:00:55,250
+and its Key questions step already holds the twelve,
+
+21
+00:00:55,250 --> 00:00:56,780
+each marked as suggested.
+
+22
+00:00:56,780 --> 00:00:59,830
+She can reword them, add her own, or take one out.
+
+23
+00:01:01,230 --> 00:01:04,290
+A few weeks in, the project's home shows a warning:
+
+24
+00:01:04,290 --> 00:01:07,950
+seven of the twelve suggested questions are not accepted yet.
+
+25
+00:01:07,950 --> 00:01:09,090
+Nothing is blocked.
+
+26
+00:01:09,090 --> 00:01:12,570
+It is a reminder, in the place Zanele looks every morning,
+
+27
+00:01:12,570 --> 00:01:15,030
+of what the practice still has to settle.
+
+28
+00:01:16,430 --> 00:01:19,190
+Which work will the practice support first?
+
+29
+00:01:19,190 --> 00:01:21,750
+Portfolio, then projects, then strategy.
+
+30
+00:01:21,750 --> 00:01:23,730
+How will the team be organised?
+
+31
+00:01:23,730 --> 00:01:27,000
+IT-centric for the first year, reviewed next March.
+
+32
+00:01:27,000 --> 00:01:29,370
+Naledi accepted both answers herself.
+
+33
+00:01:30,770 --> 00:01:33,990
+Others are answered and waiting: how deep the work goes,
+
+34
+00:01:33,990 --> 00:01:36,970
+how decisions are governed, how success is measured.
+
+35
+00:01:36,970 --> 00:01:39,670
+One was sent back: four architects is a number,
+
+36
+00:01:39,670 --> 00:01:42,600
+not an answer to how the skills gap will be filled.
+
+37
+00:01:44,000 --> 00:01:47,540
+And three are still open: which parts of the capability exist
+
+38
+00:01:47,540 --> 00:01:49,690
+today, what the repository will hold,
+
+39
+00:01:49,690 --> 00:01:52,240
+and the order the practice will be built in.
+
+40
+00:01:52,240 --> 00:01:53,930
+Those are the next workshops.
+
+41
+00:01:55,330 --> 00:01:58,390
+A question can be reworded and it still counts as the
+
+42
+00:01:58,390 --> 00:02:01,690
+suggestion it came from, so Zanele can say it in Protea's
+
+43
+00:02:01,690 --> 00:02:04,000
+words without the reminder losing track.
+
+44
+00:02:05,600 --> 00:02:07,620
+From answers to a working practice.
+
+45
+00:02:08,620 --> 00:02:11,540
+The people who asked are the stakeholders: the CIO,
+
+46
+00:02:11,540 --> 00:02:14,050
+the chief architect, the architecture board,
+
+47
+00:02:14,050 --> 00:02:15,250
+the programme office.
+
+48
+00:02:15,250 --> 00:02:18,230
+Each one's acceptance is what makes an answer count.
+
+49
+00:02:19,630 --> 00:02:22,950
+Twelve principles, taken from the library and agreed by the
+
+50
+00:02:22,950 --> 00:02:25,820
+board, guide every decision the practice will make.
+
+51
+00:02:27,220 --> 00:02:30,890
+The board's way of working is recorded in the governance log:
+
+52
+00:02:30,890 --> 00:02:33,830
+a meeting every second Tuesday, decision records,
+
+53
+00:02:33,830 --> 00:02:36,000
+dispensations of six months at most.
+
+54
+00:02:37,400 --> 00:02:40,510
+Where the practice stands is measured with a maturity
+
+55
+00:02:40,510 --> 00:02:43,980
+assessment: level two today, level three by the end of next
+
+56
+00:02:43,980 --> 00:02:47,450
+year, with governance and the repository the weakest parts.
+
+57
+00:02:48,850 --> 00:02:52,090
+And the success measures become the project's KPIs,
+
+58
+00:02:52,090 --> 00:02:54,880
+each with a baseline, a target and an owner:
+
+59
+00:02:54,880 --> 00:02:57,170
+duplicates down from eleven to four,
+
+60
+00:02:57,170 --> 00:03:00,280
+every investment over five million rand reviewed,
+
+61
+00:03:00,280 --> 00:03:03,200
+the repository's quality above eighty percent.
+
+62
+00:03:04,600 --> 00:03:07,840
+The project report tells the story of the practice's first
+
+63
+00:03:07,840 --> 00:03:11,190
+year, for the board and for whoever leads the practice next.
+
+64
+00:03:12,790 --> 00:03:14,810
+Every project set up the same way.
+
+65
+00:03:15,810 --> 00:03:19,470
+Protea's architecture office wants every project to start and
+
+66
+00:03:19,470 --> 00:03:22,830
+finish the same way, without paperwork for its own sake.
+
+67
+00:03:22,830 --> 00:03:25,160
+Project admin has the wizards to do it:
+
+68
+00:03:25,160 --> 00:03:28,100
+derive a project from another, review compliance,
+
+69
+00:03:28,100 --> 00:03:29,120
+finish a project.
+
+70
+00:03:30,520 --> 00:03:33,190
+Projects start from templates, nineteen kinds,
+
+71
+00:03:33,190 --> 00:03:36,790
+each with its phases, steps and the key questions that kind of
+
+72
+00:03:36,790 --> 00:03:38,060
+project should answer.
+
+73
+00:03:39,460 --> 00:03:43,060
+The organisation's principles, which each project refines.
+
+74
+00:03:44,460 --> 00:03:47,630
+And finishing a project freezes its models and keeps its
+
+75
+00:03:47,630 --> 00:03:47,970
+story.
+
+76
+00:03:49,570 --> 00:03:52,630
+A practice that knows what it is for, who is in it,
+
+77
+00:03:52,630 --> 00:03:54,430
+and how it will know it works.
+
+78
+00:03:54,430 --> 00:03:57,900
+EA Explorer: less copying between spreadsheets and slides,
+
+79
+00:03:57,900 --> 00:03:59,520
+and more real architecture.

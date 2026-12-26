@@ -1,0 +1,167 @@
+1
+00:00:00,600 --> 00:00:02,990
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,990 --> 00:00:05,000
+needs to run the lifecycle test.
+
+3
+00:00:05,000 --> 00:00:06,190
+Why does it matter?
+
+4
+00:00:06,190 --> 00:00:09,770
+Backups, restores, disaster recovery and upgrades are the
+
+5
+00:00:09,770 --> 00:00:13,040
+parts you only find broken on the day you need them.
+
+6
+00:00:14,040 --> 00:00:17,840
+The lifecycle test goes through each of them the way a site
+
+7
+00:00:17,840 --> 00:00:21,840
+would, on an installation made from the deploy repository (its
+
+8
+00:00:21,840 --> 00:00:25,130
+images downloaded, nothing built), beside your own.
+
+9
+00:00:25,130 --> 00:00:27,380
+In TOGAF terms: Outside the method:
+
+10
+00:00:27,380 --> 00:00:31,120
+this keeps the tool that holds the Architecture Repository
+
+11
+00:00:31,120 --> 00:00:31,640
+running.
+
+12
+00:00:31,640 --> 00:00:35,500
+Kagiso needs the Super Admin or IT Admin role on the machine
+
+13
+00:00:35,500 --> 00:00:38,340
+itself, internet (it downloads the The goal:
+
+14
+00:00:38,340 --> 00:00:40,980
+a report that says, scenario by scenario,
+
+15
+00:00:40,980 --> 00:00:44,650
+that each way of losing and getting back your work works.
+
+16
+00:00:44,650 --> 00:00:46,010
+Let's do it together.
+
+17
+00:00:47,410 --> 00:00:50,020
+First, in the installation's folder:
+
+18
+00:00:50,020 --> 00:00:54,230
+eax test lifecycle (or eax test lifecycle --from 19.0.2 to
+
+19
+00:00:54,230 --> 00:00:56,260
+start from another release).
+
+20
+00:00:56,260 --> 00:00:58,650
+It is also part of eax test full.
+
+21
+00:01:00,050 --> 00:01:03,620
+Next, it installs the newest release beside yours with the
+
+22
+00:01:03,620 --> 00:01:07,370
+basic installer, makes content of every kind and counts every
+
+23
+00:01:07,370 --> 00:01:08,290
+table and file.
+
+24
+00:01:09,690 --> 00:01:11,790
+Then, it makes the way back first:
+
+25
+00:01:11,790 --> 00:01:15,510
+eax dr-pack and a backup, then upgrades that installation to
+
+26
+00:01:15,510 --> 00:01:16,310
+this release.
+
+27
+00:01:17,710 --> 00:01:21,140
+Now, it rolls back from the DR pack into a new folder (there
+
+28
+00:01:21,140 --> 00:01:24,570
+is no other rollback) and checks the version and the content
+
+29
+00:01:24,570 --> 00:01:25,710
+there are as before.
+
+30
+00:01:27,110 --> 00:01:30,590
+After that, on this release it restores the old release's
+
+31
+00:01:30,590 --> 00:01:33,270
+backup, makes a full backup and restores it,
+
+32
+00:01:33,270 --> 00:01:35,770
+runs the backup cases, runs the DR drill,
+
+33
+00:01:35,770 --> 00:01:38,150
+and tries an update that cannot happen.
+
+34
+00:01:39,550 --> 00:01:42,480
+And finally, everything it made is removed and your
+
+35
+00:01:42,480 --> 00:01:44,210
+installation is started again.
+
+36
+00:01:45,810 --> 00:01:47,050
+That's all it takes.
+
+37
+00:01:47,050 --> 00:01:49,610
+A report that says, scenario by scenario,
+
+38
+00:01:49,610 --> 00:01:53,150
+that each way of losing and getting back your work works.
+
+39
+00:01:53,150 --> 00:01:56,760
+Every field on this screen is explained on this task's own
+
+40
+00:01:56,760 --> 00:01:58,010
+page on the website.
+
+41
+00:01:58,010 --> 00:02:01,060
+EA Explorer: open-source enterprise architecture,
+
+42
+00:02:01,060 --> 00:02:02,240
+ready when you are.

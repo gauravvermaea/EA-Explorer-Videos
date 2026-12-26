@@ -1,0 +1,20 @@
+TITLE: How do I run the lifecycle test | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+Prove that backups, restores, DR and upgrades work end to end, on an installation made as a site makes it, with eax commands only.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/run-the-lifecycle-test.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to run the lifecycle test. Why does it matter? Backups, restores, disaster recovery and upgrades are the parts you only find broken on the day you need them.
+The lifecycle test goes through each of them the way a site would, on an installation made from the deploy repository (its images downloaded, nothing built), beside your own. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role on the machine itself, internet (it downloads the The goal: a report that says, scenario by scenario, that each way of losing and getting back your work works. Let's do it together.
+First, in the installation's folder: eax test lifecycle (or eax test lifecycle --from 19.0.2 to start from another release). It is also part of eax test full.
+Next, it installs the newest release beside yours with the basic installer, makes content of every kind and counts every table and file.
+Then, it makes the way back first: eax dr-pack and a backup, then upgrades that installation to this release.
+Now, it rolls back from the DR pack into a new folder (there is no other rollback) and checks the version and the content there are as before.
+After that, on this release it restores the old release's backup, makes a full backup and restores it, runs the backup cases, runs the DR drill, and tries an update that cannot happen.
+And finally, everything it made is removed and your installation is started again.
+That's all it takes. A report that says, scenario by scenario, that each way of losing and getting back your work works. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

@@ -1,0 +1,247 @@
+1
+00:00:00,600 --> 00:00:04,270
+Naledi, Protea's CIO, has five architecture projects under
+
+2
+00:00:04,270 --> 00:00:04,520
+way.
+
+3
+00:00:04,520 --> 00:00:07,120
+This is how she knows, without a meeting,
+
+4
+00:00:07,120 --> 00:00:08,510
+where each one stands.
+
+5
+00:00:09,710 --> 00:00:12,320
+Projects at every stage, side by side.
+
+6
+00:00:13,320 --> 00:00:16,420
+Naledi has five other architecture projects under way,
+
+7
+00:00:16,420 --> 00:00:18,310
+and each is at a different stage.
+
+8
+00:00:18,310 --> 00:00:21,640
+She wants to know, without a meeting, which ones need her.
+
+9
+00:00:23,040 --> 00:00:26,080
+Protea's motor claims intake started last week:
+
+10
+00:00:26,080 --> 00:00:28,140
+a kick-off status report, green,
+
+11
+00:00:28,140 --> 00:00:30,790
+and the vision milestone five weeks away.
+
+12
+00:00:30,790 --> 00:00:32,530
+Nothing to worry about yet.
+
+13
+00:00:33,930 --> 00:00:36,710
+Fynbos broker onboarding has its vision agreed:
+
+14
+00:00:36,710 --> 00:00:39,850
+the preliminary phase and the architecture vision are
+
+15
+00:00:39,850 --> 00:00:42,700
+complete, and business architecture starts next.
+
+16
+00:00:44,100 --> 00:00:46,610
+Karoo Re's finance systems are half way.
+
+17
+00:00:46,610 --> 00:00:49,560
+Business, data and applications are signed off,
+
+18
+00:00:49,560 --> 00:00:53,450
+but the status is amber: the technology architecture waits for
+
+19
+00:00:53,450 --> 00:00:56,280
+an infrastructure team on a data centre move.
+
+20
+00:00:56,280 --> 00:00:58,040
+That one needs a phone call.
+
+21
+00:00:59,440 --> 00:01:02,250
+Protea's policy platform is planning its move,
+
+22
+00:01:02,250 --> 00:01:04,750
+and its migration plan milestone is late.
+
+23
+00:01:04,750 --> 00:01:08,410
+Amber again, with the reason and the next step written down.
+
+24
+00:01:09,810 --> 00:01:13,050
+And Fynbos's HR systems consolidation is complete:
+
+25
+00:01:13,050 --> 00:01:16,020
+every phase done, the project marked complete,
+
+26
+00:01:16,020 --> 00:01:19,260
+its report the record of what was decided and why.
+
+27
+00:01:20,660 --> 00:01:24,210
+Each project's tasks are shared between its project manager,
+
+28
+00:01:24,210 --> 00:01:26,400
+its architect and its lead architect,
+
+29
+00:01:26,400 --> 00:01:28,060
+so Naledi knows who to call.
+
+30
+00:01:29,660 --> 00:01:33,350
+Lindiwe runs the project; the architects run the architecture.
+
+31
+00:01:34,350 --> 00:01:37,550
+Lindiwe Sithole is the claims transformation's project
+
+32
+00:01:37,550 --> 00:01:38,020
+manager.
+
+33
+00:01:38,020 --> 00:01:41,400
+She is not an architect, and she does not want to be one.
+
+34
+00:01:41,400 --> 00:01:44,420
+Her job is the plan, the people and the governance.
+
+35
+00:01:44,420 --> 00:01:46,800
+She reads every model, and changes none.
+
+36
+00:01:48,200 --> 00:01:50,670
+Every second Friday she updates the status:
+
+37
+00:01:50,670 --> 00:01:54,230
+this week amber, because the technology architecture waits for
+
+38
+00:01:54,230 --> 00:01:55,610
+the infrastructure team.
+
+39
+00:01:57,010 --> 00:02:00,270
+She keeps the stakeholders close, and the right ones informed.
+
+40
+00:02:01,670 --> 00:02:04,770
+She raises the risk that the infrastructure team is late,
+
+41
+00:02:04,770 --> 00:02:06,620
+and follows it until it is closed.
+
+42
+00:02:08,020 --> 00:02:11,500
+And when a new architect joins, she gives them the Architect
+
+43
+00:02:11,500 --> 00:02:12,670
+role on the project.
+
+44
+00:02:12,670 --> 00:02:14,870
+She can give or take only three roles,
+
+45
+00:02:14,870 --> 00:02:18,470
+Project Manager, Architect and Stakeholder, and never her own.
+
+46
+00:02:20,070 --> 00:02:21,670
+Keeping the project moving.
+
+47
+00:02:22,670 --> 00:02:25,090
+Lindiwe keeps the plan: the milestones,
+
+48
+00:02:25,090 --> 00:02:28,620
+the phases and their dates, and a status report every two
+
+49
+00:02:28,620 --> 00:02:31,770
+weeks, green, amber or red, with what happens next.
+
+50
+00:02:33,170 --> 00:02:36,620
+The content framework shows which deliverables the method asks
+
+51
+00:02:36,620 --> 00:02:38,740
+for and which the project already has,
+
+52
+00:02:38,740 --> 00:02:40,690
+so nothing is forgotten at the end.
+
+53
+00:02:42,090 --> 00:02:44,210
+The documents live with the project,
+
+54
+00:02:44,210 --> 00:02:46,560
+with their versions, checked out and in,
+
+55
+00:02:46,560 --> 00:02:49,200
+never as attachments lost in someone's inbox.
+
+56
+00:02:50,600 --> 00:02:53,280
+New documents start from Protea's own templates.
+
+57
+00:02:54,680 --> 00:02:57,800
+And whatever else the project needs to track has a sheet of
+
+58
+00:02:57,800 --> 00:02:58,220
+its own.
+
+59
+00:02:59,820 --> 00:03:01,900
+Every project's state in the open,
+
+60
+00:03:01,900 --> 00:03:03,850
+so the right ones get attention.
+
+61
+00:03:03,850 --> 00:03:06,840
+EA Explorer: open-source enterprise architecture,
+
+62
+00:03:06,840 --> 00:03:08,000
+ready when you are.

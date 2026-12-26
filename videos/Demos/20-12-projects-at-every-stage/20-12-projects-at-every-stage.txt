@@ -1,0 +1,43 @@
+TITLE: Projects at every stage | EA Explorer
+PLAYLIST: EA Explorer demos
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, demo, Demos, architecture projects, TOGAF ADM, portfolio
+
+DESCRIPTION:
+Five projects, from just started to complete, and which ones need you
+
+Naledi, Protea's CIO, has five architecture projects under way. This is how she knows, without a meeting, where each one stands.
+
+Chapters:
+0:00 Introduction
+1:30 Lindiwe runs the project; the architects run the architecture
+2:20 Keeping the project moving
+
+The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/
+EA Explorer is free and open source: https://github.com/gauravvermaea/EA-Explorer
+All the demos: the playlist EA Explorer demos.
+
+NARRATION:
+Naledi, Protea's CIO, has five architecture projects under way. This is how she knows, without a meeting, where each one stands.
+Projects at every stage, side by side.
+Naledi has five other architecture projects under way, and each is at a different stage. She wants to know, without a meeting, which ones need her.
+Protea's motor claims intake started last week: a kick-off status report, green, and the vision milestone five weeks away. Nothing to worry about yet.
+Fynbos broker onboarding has its vision agreed: the preliminary phase and the architecture vision are complete, and business architecture starts next.
+Karoo Re's finance systems are half way. Business, data and applications are signed off, but the status is amber: the technology architecture waits for an infrastructure team on a data centre move. That one needs a phone call.
+Protea's policy platform is planning its move, and its migration plan milestone is late. Amber again, with the reason and the next step written down.
+And Fynbos's HR systems consolidation is complete: every phase done, the project marked complete, its report the record of what was decided and why.
+Each project's tasks are shared between its project manager, its architect and its lead architect, so Naledi knows who to call.
+Lindiwe runs the project; the architects run the architecture.
+Lindiwe Sithole is the claims transformation's project manager. She is not an architect, and she does not want to be one. Her job is the plan, the people and the governance. She reads every model, and changes none.
+Every second Friday she updates the status: this week amber, because the technology architecture waits for the infrastructure team.
+She keeps the stakeholders close, and the right ones informed.
+She raises the risk that the infrastructure team is late, and follows it until it is closed.
+And when a new architect joins, she gives them the Architect role on the project. She can give or take only three roles, Project Manager, Architect and Stakeholder, and never her own.
+Keeping the project moving.
+Lindiwe keeps the plan: the milestones, the phases and their dates, and a status report every two weeks, green, amber or red, with what happens next.
+The content framework shows which deliverables the method asks for and which the project already has, so nothing is forgotten at the end.
+The documents live with the project, with their versions, checked out and in, never as attachments lost in someone's inbox.
+New documents start from Protea's own templates.
+And whatever else the project needs to track has a sheet of its own.
+Every project's state in the open, so the right ones get attention. EA Explorer: open-source enterprise architecture, ready when you are.

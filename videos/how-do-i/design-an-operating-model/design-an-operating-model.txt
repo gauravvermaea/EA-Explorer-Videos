@@ -16,4 +16,12 @@ Next, we change each area where it stands: ＋ add puts in as many items as you 
 Then, we press ＋ state to add the target state as a copy of the current one, and change what will be different.
 Now, we choose the current state in Compare with…: the differences show in orange and are listed as gaps.
 And finally, we tick the gaps to work on and press Make tasks of the chosen gaps; export the picture from Export….
+Let's look at a finished one: Protea's motor claims operation, as it runs today. The value promise sits in the middle: every motor claim settled fairly, and the customer kept informed.
+Around it, how the work really runs: what triggers it, a phone call, a broker, a form in the post; the lanes the claim travels through; what comes out, and to what service level: a car repaired in 21 days on average.
+At the top, who does the work: the call centre, the claims handlers, special investigations. And how it is governed: a daily huddle, a weekly claims committee, a monthly review with the head of claims.
+Below, the measures with today's value and the target: days to settle, 21 now, 10 by 2028. The risks and their controls. And along the foot, the suppliers, locations, information and systems it rests on.
+Now 2028: the target, made as a copy of today and changed. Claims come in through the app, simple ones are paid straight through, and the paper form is gone.
+Compared with today, every difference shows in orange and is listed as a gap: what is new, what changes and what goes.
+Each gap we choose becomes a task with an owner, so the move from today to 2028 is planned, not hoped for.
+The whole page exports as a PDF, a picture or PowerPoint for the steering committee, and a state can be kept as a template, so the next project starts from Protea's own way of drawing it.
 And that's it. Everyone sees on one page how the work runs now, how it will run, and what it takes to get there. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

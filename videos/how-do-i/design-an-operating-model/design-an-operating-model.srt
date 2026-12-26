@@ -1,147 +1,275 @@
 1
-00:00:00,600 --> 00:00:02,680
+00:00:00,600 --> 00:00:02,690
 Ravi, a solution architect at Protea,
 
 2
-00:00:02,680 --> 00:00:04,650
+00:00:02,690 --> 00:00:04,660
 needs to design an operating model.
 
 3
-00:00:04,650 --> 00:00:05,720
+00:00:04,660 --> 00:00:05,730
 Why does it matter?
 
 4
-00:00:05,720 --> 00:00:08,820
+00:00:05,730 --> 00:00:08,840
 An operating model shows how a part of the organisation
 
 5
-00:00:08,820 --> 00:00:11,690
+00:00:08,840 --> 00:00:11,710
 delivers its value promise: what triggers the work,
 
 6
-00:00:11,690 --> 00:00:14,900
+00:00:11,710 --> 00:00:14,930
 the flow lane by lane, what comes out and to what service
 
 7
-00:00:14,900 --> 00:00:17,880
+00:00:14,930 --> 00:00:17,920
 level, who does it, how it is governed and how often,
 
 8
-00:00:17,880 --> 00:00:20,250
+00:00:17,920 --> 00:00:20,290
 where issues escalate, how it is measured,
 
 9
-00:00:20,250 --> 00:00:23,060
+00:00:20,290 --> 00:00:23,110
 what could go wrong, and the suppliers, locations,
 
 10
-00:00:23,060 --> 00:00:25,090
+00:00:23,110 --> 00:00:25,140
 information and systems it rests on.
 
 11
-00:00:26,090 --> 00:00:29,520
+00:00:26,140 --> 00:00:29,570
 Drawing today and the target side by side shows exactly what
 
 12
-00:00:29,520 --> 00:00:30,320
+00:00:29,570 --> 00:00:30,370
 has to change.
 
 13
-00:00:30,320 --> 00:00:33,010
+00:00:30,370 --> 00:00:33,060
 In TOGAF terms: Phase B, Business Architecture,
 
 14
-00:00:33,010 --> 00:00:35,980
+00:00:33,060 --> 00:00:36,030
 and Phases E and F: the baseline and target business
 
 15
-00:00:35,980 --> 00:00:39,410
+00:00:36,030 --> 00:00:39,460
 operation, the gaps between them and the work to close them.
 
 16
-00:00:39,410 --> 00:00:42,560
+00:00:39,460 --> 00:00:42,610
 Ravi needs a role on the project (Architect or higher).
 
 17
-00:00:42,560 --> 00:00:45,870
+00:00:42,610 --> 00:00:45,920
 The goal: everyone sees on one page how the work runs now,
 
 18
-00:00:45,870 --> 00:00:48,620
+00:00:45,920 --> 00:00:48,670
 how it will run, and what it takes to get there.
 
 19
-00:00:48,620 --> 00:00:49,820
+00:00:48,670 --> 00:00:49,870
 Let's do it together.
 
 20
-00:00:51,220 --> 00:00:53,420
+00:00:51,270 --> 00:00:53,470
 First, we open the project, Business,
 
 21
-00:00:53,420 --> 00:00:57,050
+00:00:53,470 --> 00:00:57,100
 then Operating models, and press ＋ New operating model; start
 
 22
-00:00:57,050 --> 00:00:58,060
+00:00:57,100 --> 00:00:58,110
 from the starter.
 
 23
-00:01:03,790 --> 00:01:06,440
+00:01:04,900 --> 00:01:07,550
 Next, we change each area where it stands:
 
 24
-00:01:06,440 --> 00:01:10,160
+00:01:07,550 --> 00:01:11,270
 ＋ add puts in as many items as you need, and ✎ changes one.
 
 25
-00:01:11,840 --> 00:01:14,850
+00:01:13,470 --> 00:01:16,480
 Then, we press ＋ state to add the target state as a copy of
 
 26
-00:01:14,850 --> 00:01:17,460
+00:01:16,480 --> 00:01:19,090
 the current one, and change what will be different.
 
 27
-00:01:19,220 --> 00:01:22,070
+00:01:21,360 --> 00:01:24,210
 Now, we choose the current state in Compare with…:
 
 28
-00:01:22,070 --> 00:01:25,150
+00:01:24,210 --> 00:01:27,290
 the differences show in orange and are listed as gaps.
 
 29
-00:01:27,410 --> 00:01:30,980
+00:01:29,280 --> 00:01:32,850
 And finally, we tick the gaps to work on and press Make tasks
 
 30
-00:01:30,980 --> 00:01:34,030
+00:01:32,850 --> 00:01:35,900
 of the chosen gaps; export the picture from Export….
 
 31
-00:01:39,540 --> 00:01:40,380
-And that's it.
+00:01:40,840 --> 00:01:44,760
+Let's look at a finished one: Protea's motor claims operation,
 
 32
-00:01:40,380 --> 00:01:43,250
-Everyone sees on one page how the work runs now,
+00:01:44,760 --> 00:01:45,830
+as it runs today.
 
 33
-00:01:43,250 --> 00:01:46,120
-how it will run, and what it takes to get there.
+00:01:45,830 --> 00:01:48,170
+The value promise sits in the middle:
 
 34
-00:01:46,120 --> 00:01:49,590
-Every field on this screen is explained on this task's own
+00:01:48,170 --> 00:01:50,250
+every motor claim settled fairly,
 
 35
-00:01:49,590 --> 00:01:50,790
-page on the website.
+00:01:50,250 --> 00:01:52,210
+and the customer kept informed.
 
 36
-00:01:50,790 --> 00:01:54,260
-That's EA Explorer: from the first question to the board's
+00:01:54,430 --> 00:01:57,790
+Around it, how the work really runs: what triggers it,
 
 37
-00:01:54,260 --> 00:01:55,880
+00:01:57,790 --> 00:02:01,340
+a phone call, a broker, a form in the post; the lanes the
+
+38
+00:02:01,340 --> 00:02:03,710
+claim travels through; what comes out,
+
+39
+00:02:03,710 --> 00:02:07,130
+and to what service level: a car repaired in 21 days on
+
+40
+00:02:07,130 --> 00:02:07,630
+average.
+
+41
+00:02:09,030 --> 00:02:11,850
+At the top, who does the work: the call centre,
+
+42
+00:02:11,850 --> 00:02:14,490
+the claims handlers, special investigations.
+
+43
+00:02:14,490 --> 00:02:16,830
+And how it is governed: a daily huddle,
+
+44
+00:02:16,830 --> 00:02:20,440
+a weekly claims committee, a monthly review with the head of
+
+45
+00:02:20,440 --> 00:02:20,860
+claims.
+
+46
+00:02:22,260 --> 00:02:26,130
+Below, the measures with today's value and the target:
+
+47
+00:02:26,130 --> 00:02:28,640
+days to settle, 21 now, 10 by 2028.
+
+48
+00:02:28,640 --> 00:02:30,720
+The risks and their controls.
+
+49
+00:02:30,720 --> 00:02:33,940
+And along the foot, the suppliers, locations,
+
+50
+00:02:33,940 --> 00:02:36,520
+information and systems it rests on.
+
+51
+00:02:37,920 --> 00:02:41,710
+Now 2028: the target, made as a copy of today and changed.
+
+52
+00:02:41,710 --> 00:02:45,690
+Claims come in through the app, simple ones are paid straight
+
+53
+00:02:45,690 --> 00:02:48,040
+through, and the paper form is gone.
+
+54
+00:02:51,540 --> 00:02:55,120
+Compared with today, every difference shows in orange and is
+
+55
+00:02:55,120 --> 00:02:58,530
+listed as a gap: what is new, what changes and what goes.
+
+56
+00:03:01,510 --> 00:03:04,670
+Each gap we choose becomes a task with an owner,
+
+57
+00:03:04,670 --> 00:03:08,430
+so the move from today to 2028 is planned, not hoped for.
+
+58
+00:03:12,320 --> 00:03:14,200
+The whole page exports as a PDF,
+
+59
+00:03:14,200 --> 00:03:17,180
+a picture or PowerPoint for the steering committee,
+
+60
+00:03:17,180 --> 00:03:19,410
+and a state can be kept as a template,
+
+61
+00:03:19,410 --> 00:03:22,870
+so the next project starts from Protea's own way of drawing
+
+62
+00:03:22,870 --> 00:03:23,040
+it.
+
+63
+00:03:27,110 --> 00:03:27,950
+And that's it.
+
+64
+00:03:27,950 --> 00:03:30,820
+Everyone sees on one page how the work runs now,
+
+65
+00:03:30,820 --> 00:03:33,690
+how it will run, and what it takes to get there.
+
+66
+00:03:33,690 --> 00:03:37,160
+Every field on this screen is explained on this task's own
+
+67
+00:03:37,160 --> 00:03:38,360
+page on the website.
+
+68
+00:03:38,360 --> 00:03:41,830
+That's EA Explorer: from the first question to the board's
+
+69
+00:03:41,830 --> 00:03:43,450
 decision, all in one place.

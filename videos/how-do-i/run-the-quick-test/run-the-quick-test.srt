@@ -1,0 +1,99 @@
+1
+00:00:00,600 --> 00:00:02,980
+Kagiso, Protea's system administrator,
+
+2
+00:00:02,980 --> 00:00:04,740
+needs to run the quick test.
+
+3
+00:00:04,740 --> 00:00:05,930
+Why does it matter?
+
+4
+00:00:05,930 --> 00:00:09,830
+The full test takes hours and the smoke test only touches each
+
+5
+00:00:09,830 --> 00:00:10,450
+area once.
+
+6
+00:00:11,450 --> 00:00:14,780
+The quick test runs the API, the screens, the database,
+
+7
+00:00:14,780 --> 00:00:18,400
+the background jobs and the AI (MCP) suites with a 15-minute
+
+8
+00:00:18,400 --> 00:00:22,090
+limit, so a change can be checked properly in a coffee break.
+
+9
+00:00:22,090 --> 00:00:24,210
+In TOGAF terms: Outside the method:
+
+10
+00:00:24,210 --> 00:00:27,710
+this keeps the tool that holds the Architecture Repository
+
+11
+00:00:27,710 --> 00:00:28,200
+running.
+
+12
+00:00:28,200 --> 00:00:30,980
+Kagiso needs the Super Admin or IT Admin role.
+
+13
+00:00:30,980 --> 00:00:34,610
+The goal: you know the main parts work, in under 15 minutes.
+
+14
+00:00:34,610 --> 00:00:35,880
+Let's do it together.
+
+15
+00:00:37,280 --> 00:00:41,160
+First, we open System Admin, then Tools, then Self-test.
+
+16
+00:00:50,810 --> 00:00:52,920
+Next, on the Quick test card, start it.
+
+17
+00:01:02,340 --> 00:01:05,520
+And finally, it runs the API, UI, database,
+
+18
+00:01:05,520 --> 00:01:09,730
+jobs and MCP suites, stopped at 15 minutes whatever it is
+
+19
+00:01:09,730 --> 00:01:13,430
+doing, in its own test data; nothing real changes.
+
+20
+00:01:15,030 --> 00:01:15,330
+Done!
+
+21
+00:01:15,330 --> 00:01:18,370
+You know the main parts work, in under 15 minutes.
+
+22
+00:01:18,370 --> 00:01:21,900
+Every field on this screen is explained on this task's own
+
+23
+00:01:21,900 --> 00:01:23,120
+page on the website.
+
+24
+00:01:23,120 --> 00:01:26,640
+That's EA Explorer: from the first question to the board's
+
+25
+00:01:26,640 --> 00:01:28,280
+decision, all in one place.

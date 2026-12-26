@@ -1,0 +1,17 @@
+TITLE: How do I run the quick test | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Running it
+
+DESCRIPTION:
+More than the smoke test, far less than the full test: the main suites in under 15 minutes.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/run-the-quick-test.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Kagiso, Protea's system administrator, needs to run the quick test. Why does it matter? The full test takes hours and the smoke test only touches each area once.
+The quick test runs the API, the screens, the database, the background jobs and the AI (MCP) suites with a 15-minute limit, so a change can be checked properly in a coffee break. In TOGAF terms: Outside the method: this keeps the tool that holds the Architecture Repository running. Kagiso needs the Super Admin or IT Admin role. The goal: you know the main parts work, in under 15 minutes. Let's do it together.
+First, we open System Admin, then Tools, then Self-test.
+Next, on the Quick test card, start it.
+And finally, it runs the API, UI, database, jobs and MCP suites, stopped at 15 minutes whatever it is doing, in its own test data; nothing real changes.
+Done! You know the main parts work, in under 15 minutes. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

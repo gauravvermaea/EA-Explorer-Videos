@@ -36,16 +36,35 @@ def title_of(name: str) -> str:
 def items(folder: str) -> list[dict]:
     base = VIDEOS / folder if folder else VIDEOS
     out = []
+    if not base.is_dir():
+        return out
     for f in sorted(base.glob("*.mp4"), key=lambda p: p.name.lower()):
         out.append({"title": title_of(f.name), "mp4": f, "srt": None, "txt": None})
     if folder:
         for d in sorted((p for p in base.iterdir() if p.is_dir()), key=lambda p: p.name.lower()):
-            mp4 = next(iter(sorted(d.glob("*.mp4"))), None)
+            whole = d / (d.name + ".mp4")
+            srt, txt = d / (d.name + ".srt"), d / (d.name + ".txt")
+            subs = {"srt": srt if srt.exists() else None, "txt": txt if txt.exists() else None}
+            parts = parts_of(d)
+            if parts:  # a long video cut into parts for GitHub: one entry each, played one after the other
+                for i, part in enumerate(parts, 1):
+                    out.append({"title": f"{title_of(d.name)} (part {i} of {len(parts)})", "mp4": part,
+                                "next": parts[i] if i < len(parts) else None, **(subs if i == 1 else {"srt": None, "txt": None})})
+                continue
+            mp4 = whole if whole.exists() else next(iter(sorted(d.glob("*.mp4"))), None)
             if mp4:
-                srt, txt = d / (mp4.stem + ".srt"), d / (mp4.stem + ".txt")
-                out.append({"title": title_of(d.name), "mp4": mp4, "srt": srt if srt.exists() else None,
-                            "txt": txt if txt.exists() else None})
+                if mp4 != whole:
+                    srt, txt = d / (mp4.stem + ".srt"), d / (mp4.stem + ".txt")
+                    subs = {"srt": srt if srt.exists() else None, "txt": txt if txt.exists() else None}
+                out.append({"title": title_of(d.name), "mp4": mp4, **subs})
     return out
+
+
+def parts_of(d: Path) -> list[Path]:
+    """<name>-part1.mp4, <name>-part2.mp4, ... in order (part 10 after part 9); none unless there are two or more."""
+    found = [(int(m.group(1)), f) for f in d.glob(f"{d.name}-part*.mp4")
+             if (m := re.fullmatch(re.escape(d.name) + r"-part(\d+)\.mp4", f.name))]
+    return [f for _, f in sorted(found)] if len(found) >= 2 else []
 
 
 def href(p: Path) -> str:
@@ -54,7 +73,8 @@ def href(p: Path) -> str:
 
 def card(v: dict) -> str:
     extra = "".join(f' · <a href="{href(v[k])}" download>{label}</a>' for k, label in (("srt", "subtitles"), ("txt", "transcript")) if v[k])
-    return (f'<li data-title="{html.escape(v["title"].lower())}"><button type="button" data-src="{href(v["mp4"])}">'
+    nxt = f' data-next="{href(v["next"])}"' if v.get("next") else ""
+    return (f'<li data-title="{html.escape(v["title"].lower())}"><button type="button" data-src="{href(v["mp4"])}"{nxt}>'
             f'▶ {html.escape(v["title"])}</button><span class="links"><a href="{href(v["mp4"])}" download>download</a>{extra}</span></li>')
 
 
@@ -115,6 +135,7 @@ document.querySelectorAll("[role=tab]").forEach(tab=>tab.addEventListener("click
  document.querySelectorAll("[role=tabpanel]").forEach(p=>p.hidden=p.id!==tab.dataset.tab);q.value="";filter();}));
 function filter(){const s=q.value.trim().toLowerCase();document.querySelectorAll("[role=tabpanel]:not([hidden]) li").forEach(li=>li.hidden=!!s&&!li.dataset.title.includes(s));}
 q.addEventListener("input",filter);
+v.addEventListener("ended",()=>{const b=document.querySelector(".list li.on button");const n=b&&b.dataset.next&&document.querySelector('.list button[data-src="'+b.dataset.next+'"]');if(n)play(n);});
 const first=document.querySelector("[role=tabpanel]:not([hidden]) .list button");if(first){v.src=first.dataset.src;t.textContent=first.textContent.replace(/^\\u25b6\\s*/,"");first.parentElement.classList.add("on");}
 </script></body></html>
 """

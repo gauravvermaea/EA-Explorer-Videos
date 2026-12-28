@@ -16,12 +16,17 @@ HERE = Path(__file__).resolve().parent
 VIDEOS = HERE / "videos"
 
 TABS = [  # (tab, folder under videos/ or "" for the top level, what it is)
-    ("Start here", "", "The Story and the two-minute film: EA Explorer in a few minutes."),
+    ("Start here", "", "The 30-minute demo first, then The Story and the two-minute film."),
     ("Demos", "Demos", "The demos: EA Explorer told as stories at Protea Insurance, from the short product demo to each role."),
     ("Guides", "Guides", "The guides: each walks through one of the printed guides."),
     ("EA Explorer at work", "EA-Explorere-At-Work", "Short stories of people at work in EA Explorer, one for each role."),
     ("How do I", "how-do-i", "Short videos, one task each."),
+    ("Labs", "Labs", "The Lab: EA Explorer in your browser, in a GitHub codespace, with nothing to install."),
 ]
+# The 30-minute demo first in Start here (owner, 28 Dec 2026, 17:38: "The 30 min demo is uploaded to here -
+# https://youtu.be/N18JiQhTgUY ... the one we first need"): its file stays in Demos/ and is listed there too.
+FEATURED = ("Demos/20-01-product-demo-30-minutes", "EA Explorer: the 30-minute demo")
+DEMO_ON_YOUTUBE = "https://youtu.be/N18JiQhTgUY"
 
 
 def title_of(name: str) -> str:
@@ -39,7 +44,8 @@ def items(folder: str) -> list[dict]:
     if not base.is_dir():
         return out
     for f in sorted(base.glob("*.mp4"), key=lambda p: p.name.lower()):
-        out.append({"title": title_of(f.name), "mp4": f, "srt": None, "txt": None})
+        srt, txt = f.with_suffix(".srt"), f.with_suffix(".txt")
+        out.append({"title": title_of(f.name), "mp4": f, "srt": srt if srt.exists() else None, "txt": txt if txt.exists() else None})
     if folder:
         for d in sorted((p for p in base.iterdir() if p.is_dir()), key=lambda p: p.name.lower()):
             whole = d / (d.name + ".mp4")
@@ -78,10 +84,20 @@ def card(v: dict) -> str:
             f'▶ {html.escape(v["title"])}</button><span class="links"><a href="{href(v["mp4"])}" download>download</a>{extra}</span></li>')
 
 
+def featured() -> list[dict]:
+    """The 30-minute demo, when its file is here, for the top of Start here."""
+    d = VIDEOS / FEATURED[0]
+    mp4 = d / (d.name + ".mp4")
+    if not mp4.is_file():
+        return []
+    srt, txt = d / (d.name + ".srt"), d / (d.name + ".txt")
+    return [{"title": FEATURED[1], "mp4": mp4, "srt": srt if srt.exists() else None, "txt": txt if txt.exists() else None}]
+
+
 def page() -> str:
     tabs, panels = [], []
     for name, folder, words in TABS:
-        vs = items(folder)
+        vs = (featured() if not folder else []) + items(folder)
         if not vs:
             continue
         tid = re.sub(r"[^a-z]+", "-", name.lower()).strip("-")
@@ -90,7 +106,8 @@ def page() -> str:
                     f'{html.escape(name)} <span class="n">{len(vs)}</span></button>')
         panels.append(f'<section id="{tid}" role="tabpanel"{"" if len(panels) == 0 else " hidden"}><p class="quiet">{html.escape(words)}</p>'
                       f'<ul class="list">{"".join(card(v) for v in vs)}</ul></section>')
-    return PAGE.replace("{{tabs}}", "".join(tabs)).replace("{{panels}}", "".join(panels))
+    return (PAGE.replace("{{tabs}}", "".join(tabs)).replace("{{panels}}", "".join(panels))
+            .replace("{{demo}}", DEMO_ON_YOUTUBE).replace("{{demo_words}}", DEMO_ON_YOUTUBE[8:]))
 
 
 PAGE = """<!DOCTYPE html>
@@ -115,9 +132,10 @@ input[type=search]{margin:8px;padding:7px 10px;border:1px solid var(--line);bord
 @media(max-width:900px){main{grid-template-columns:1fr}.player{position:static}.side{max-height:none}}
 </style></head><body>
 <header><h1>EA Explorer videos</h1><p>Every video, played from these files: nothing is fetched from the internet.
-Also on YouTube: youtube.com/@ea-explorer-os.</p></header>
+Also on YouTube: youtube.com/@ea-explorer-os. New here? Start with <strong>the 30-minute demo</strong>
+(first in Start here; on YouTube: <a href="{{demo}}" target="_blank" rel="noopener">{{demo_words}}</a>).</p></header>
 <main>
-<div><div class="player"><video id="v" controls preload="metadata"></video></div>
+<div><div class="player"><video id="v" controls preload="auto" playsinline></video></div>
 <div class="now"><h2 id="t">Choose a video</h2></div></div>
 <aside class="side"><div role="tablist">{{tabs}}</div>
 <input type="search" id="q" placeholder="Find a video" aria-label="Find a video">
@@ -136,7 +154,7 @@ document.querySelectorAll("[role=tab]").forEach(tab=>tab.addEventListener("click
 function filter(){const s=q.value.trim().toLowerCase();document.querySelectorAll("[role=tabpanel]:not([hidden]) li").forEach(li=>li.hidden=!!s&&!li.dataset.title.includes(s));}
 q.addEventListener("input",filter);
 v.addEventListener("ended",()=>{const b=document.querySelector(".list li.on button");const n=b&&b.dataset.next&&document.querySelector('.list button[data-src="'+b.dataset.next+'"]');if(n)play(n);});
-const first=document.querySelector("[role=tabpanel]:not([hidden]) .list button");if(first){v.src=first.dataset.src;t.textContent=first.textContent.replace(/^\\u25b6\\s*/,"");first.parentElement.classList.add("on");}
+const first=document.querySelector("[role=tabpanel]:not([hidden]) .list button");if(first){v.src=first.dataset.src+"#t=0.5";t.textContent=first.textContent.replace(/^\\u25b6\\s*/,"");first.parentElement.classList.add("on");}
 </script></body></html>
 """
 

@@ -58,3 +58,24 @@ def test_names_escaped(tmp_path, monkeypatch):
     page = M.page()
     assert '<b>' not in page.split("{{panels}}")[0] or "&lt;b&gt;" in page
     assert 'x"<b>' not in page
+
+
+def test_the_30_minute_demo_first_in_start_here_and_the_labs_tab(tmp_path, monkeypatch):
+    """Owner, 28 Dec 2026, 17:38 and 17:40: the 30-minute demo first; "On the video site looks like everything is not
+    loaded": the Labs folder had no tab, and the player was black until pressed (the first frame now shows)."""
+    site(tmp_path, monkeypatch)
+    make(tmp_path / "videos", "The Story.mp4")
+    make(tmp_path / "videos" / "Demos" / "20-01-product-demo-30-minutes", "20-01-product-demo-30-minutes.mp4",
+         "20-01-product-demo-30-minutes.srt")
+    make(tmp_path / "videos" / "Labs", "lab.mp4", "lab.srt", "lab.txt")
+    page = M.page()
+    start = page.split('id="start-here"')[1].split("</section>")[0]
+    assert start.index("the 30-minute demo</button>") < start.index("▶ The Story")
+    assert 'data-tab="labs"' in page and "videos/Labs/lab.srt" in page and "videos/Labs/lab.txt" in page
+    assert "https://youtu.be/N18JiQhTgUY" in page and '#t=0.5' in page and "{{" not in page
+
+
+def test_no_featured_demo_when_its_file_is_missing(tmp_path, monkeypatch):
+    site(tmp_path, monkeypatch)
+    make(tmp_path / "videos", "The Story.mp4")
+    assert M.featured() == [] and "30-minute demo</button>" not in M.page()

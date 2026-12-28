@@ -5,6 +5,9 @@ your intranet, your document management system (DMS) or a shared drive.
 
 The same videos are on YouTube: [youtube.com/@ea-explorer-os](https://www.youtube.com/@ea-explorer-os).
 
+**New here? Start with the 30-minute demo**: on YouTube at [youtu.be/N18JiQhTgUY](https://youtu.be/N18JiQhTgUY), or as
+a file in `videos/Demos/20-01-product-demo-30-minutes/`, first in Start here on the page.
+
 | Folder | What is in it |
 | --- | --- |
 | `videos/` | *The Story* and the *Two Minute Video* |
@@ -12,6 +15,7 @@ The same videos are on YouTube: [youtube.com/@ea-explorer-os](https://www.youtub
 | `videos/Guides/` | The guides: overview, install, admin, developer, operator, DR, security and more |
 | `videos/EA-Explorere-At-Work/` | EA Explorer at work: a day at Protea Insurance, one video for each role, and more |
 | `videos/how-do-i/` | The short "How do I ...?" videos, one task each |
+| `videos/Labs/` | The Lab: opening EA Explorer in your browser, in a GitHub codespace |
 
 Each "How do I", "Demos" and "At work" video has its own folder with the `.mp4`, its subtitles (`.srt`) and its
 transcript (`.txt`).

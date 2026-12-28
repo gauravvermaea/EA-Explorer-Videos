@@ -16,15 +16,16 @@ HERE = Path(__file__).resolve().parent
 VIDEOS = HERE / "videos"
 
 TABS = [  # (tab, folder under videos/ or "" for the top level, what it is)
-    ("Start here", "", "The 30-minute demo first, then The Story and the two-minute film."),
+    ("Start here", "", "The Story, the two-minute film, then the 30-minute demo."),
     ("Demos", "Demos", "The demos: EA Explorer told as stories at Protea Insurance, from the short product demo to each role."),
     ("Guides", "Guides", "The guides: each walks through one of the printed guides."),
     ("EA Explorer at work", "EA-Explorere-At-Work", "Short stories of people at work in EA Explorer, one for each role."),
     ("How do I", "how-do-i", "Short videos, one task each."),
     ("Labs", "Labs", "The Lab: EA Explorer in your browser, in a GitHub codespace, with nothing to install."),
 ]
-# The 30-minute demo first in Start here (owner, 28 Dec 2026, 17:38: "The 30 min demo is uploaded to here -
-# https://youtu.be/N18JiQhTgUY ... the one we first need"): its file stays in Demos/ and is listed there too.
+# The 30-minute demo in Start here, after The Story and the two-minute film (owner, 28 Dec 2026, 17:38: "The 30 min demo
+# is uploaded to here - https://youtu.be/N18JiQhTgUY"; 18:35: "The demo was supposed to be after northwind"): its file
+# stays in Demos/ and is listed there too.
 FEATURED = ("Demos/20-01-product-demo-30-minutes", "EA Explorer: the 30-minute demo")
 DEMO_ON_YOUTUBE = "https://youtu.be/N18JiQhTgUY"
 
@@ -97,7 +98,7 @@ def featured() -> list[dict]:
 def page() -> str:
     tabs, panels = [], []
     for name, folder, words in TABS:
-        vs = (featured() if not folder else []) + items(folder)
+        vs = items(folder) + (featured() if not folder else [])
         if not vs:
             continue
         tid = re.sub(r"[^a-z]+", "-", name.lower()).strip("-")
@@ -132,8 +133,8 @@ input[type=search]{margin:8px;padding:7px 10px;border:1px solid var(--line);bord
 @media(max-width:900px){main{grid-template-columns:1fr}.player{position:static}.side{max-height:none}}
 </style></head><body>
 <header><h1>EA Explorer videos</h1><p>Every video, played from these files: nothing is fetched from the internet.
-Also on YouTube: youtube.com/@ea-explorer-os. New here? Start with <strong>the 30-minute demo</strong>
-(first in Start here; on YouTube: <a href="{{demo}}" target="_blank" rel="noopener">{{demo_words}}</a>).</p></header>
+Also on YouTube: youtube.com/@ea-explorer-os. New here? Watch <strong>the 30-minute demo</strong>
+(in Start here; on YouTube: <a href="{{demo}}" target="_blank" rel="noopener">{{demo_words}}</a>).</p></header>
 <main>
 <div><div class="player"><video id="v" controls preload="auto" playsinline></video></div>
 <div class="now"><h2 id="t">Choose a video</h2></div></div>

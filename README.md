@@ -6,7 +6,7 @@ your intranet, your document management system (DMS) or a shared drive.
 The same videos are on YouTube: [youtube.com/@ea-explorer-os](https://www.youtube.com/@ea-explorer-os).
 
 **New here? Start with the 30-minute demo**: on YouTube at [youtu.be/N18JiQhTgUY](https://youtu.be/N18JiQhTgUY), or as
-a file in `videos/Demos/20-01-product-demo-30-minutes/`, first in Start here on the page.
+a file in `videos/Demos/20-01-product-demo-30-minutes/`, in Start here on the page, after The Story.
 
 | Folder | What is in it |
 | --- | --- |

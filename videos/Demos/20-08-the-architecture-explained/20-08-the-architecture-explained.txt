@@ -9,7 +9,9 @@ What is inside EA Explorer? Protea's security team asked, and this is the answer
 
 Chapters:
 0:00 Introduction
-1:40 Running the installation
+0:14 How EA Explorer is built
+2:08 Running the installation
+(The times are worked out from the words until the video is filmed.)
 
 The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
 

@@ -9,9 +9,10 @@ Before Protea could run architecture projects, it needed an architecture practic
 
 Chapters:
 0:00 Introduction
-0:13 Setting up Protea's architecture practice
-2:06 From answers to a working practice
-3:13 Every project set up the same way
+0:20 Setting up Protea's architecture practice
+2:45 From answers to a working practice
+4:12 Every project set up the same way
+(The times are worked out from the words until the video is filmed.)
 
 The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
 

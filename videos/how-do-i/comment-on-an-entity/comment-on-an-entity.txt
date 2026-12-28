@@ -3,15 +3,15 @@ PLAYLIST: How do I
 TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Working with content
 
 DESCRIPTION:
-A comment others are told about; resolve it when done.
+There are no comments on entities: ask about one with a request, or note it on the entity.
 
 More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/comment-on-an-entity.html
 EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
 
 NARRATION:
-Ravi, a solution architect at Protea, needs to comment on an entity. Why does it matter? Comments keep conversations beside the thing they are about, instead of in email.
-Those following the entity are told, and the comment is resolved when dealt with, so open questions are visible. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. The goal: a question or note sits on the entity it is about. Let's do it together.
-First, we open the entity; Comment.
-Next, we write it; Comment. Those who follow it are told.
-And finally, we press Resolve it when it is dealt with.
-That's all it takes. A question or note sits on the entity it is about. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.
+Ravi, a solution architect at Protea, needs to comment on an entity. Why does it matter? A question about an entity should reach the person who can answer it, and be followed until it is.
+EA Explorer has no comments on entities: a request to that person does the job, and the entity's own fields keep what is decided. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. The goal: a question about an entity reaches the right person and is followed. Let's do it together.
+First, we open Home, then Requests, then New request: who, what (name the entity and paste its address) and by when; Send. See send a request to someone.
+Next, we follow it in Requests I sent.
+And finally, we keep the answer on the entity itself: its Description, or an attribute (✎ Edit on its page); it is your change until committed.
+That's all it takes. A question about an entity reaches the right person and is followed. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

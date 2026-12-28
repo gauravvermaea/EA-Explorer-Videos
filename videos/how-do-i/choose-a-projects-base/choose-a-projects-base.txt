@@ -3,15 +3,15 @@ PLAYLIST: How do I
 TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Projects
 
 DESCRIPTION:
-The models a project starts from, and the tag each is taken at.
+The base project it derives from, and taking or skipping what the base offers.
 
 More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/choose-a-projects-base.html
 EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
 
 NARRATION:
-Thabo, who runs Protea's architecture office, needs to choose a project's base. Why does it matter? The base is what the project builds on: the models and the tag each is taken at.
-Starting from a tagged moment means the baseline does not shift under the project while others keep changing the live model. In TOGAF terms: The baseline the ADM phases start from, taken at a fixed point. Thabo needs the Project Admin or Lead Architect role. The goal: the project starts from the right models at the right moment. Let's do it together.
-First, we open the project, Plan, then Base.
-Next, we pick each model and the tag it is taken at.
-And finally, we press Save.
-That's all it takes. The project starts from the right models at the right moment. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.
+Thabo, who runs Protea's architecture office, needs to choose a project's base. Why does it matter? The base is what the project derives from: the Organisation base, another base or a library project.
+A base's principles and standards bind the projects below it, and its steps and charter are where a project starts. When the base changes, what is new or changed is offered to the project to take or skip, so projects keep up without being overwritten. In TOGAF terms: The Architecture Capability and its framework, tailored once and inherited by each project. Thabo needs the Project Admin or Lead Architect role; changing the base itself is a Super Admin's. The goal: the project derives from the right base and has what the base holds. Let's do it together.
+First, we open the project, Plan, then Base: the chain of bases above the project.
+Next, under Offered from the base, Take or Skip each new or changed principle, standard and step (mandatory ones cannot be skipped), or Take everything.
+And finally, to derive from another base, a Super Admin chooses it in Derive from; Change (Super Admin).
+That's all it takes. The project derives from the right base and has what the base holds. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

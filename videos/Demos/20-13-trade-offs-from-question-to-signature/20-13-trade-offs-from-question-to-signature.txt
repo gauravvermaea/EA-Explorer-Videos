@@ -9,9 +9,10 @@ A trade-off goes through four stages: its criteria agreed, its options weighed, 
 
 Chapters:
 0:00 Introduction
-0:13 Why it was decided that way
-1:31 A trade-off, made in the open
-3:29 Decisions that can be proved
+0:19 Why it was decided that way
+2:05 A trade-off, made in the open
+4:34 Decisions that can be proved
+(The times are worked out from the words until the video is filmed.)
 
 The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
 

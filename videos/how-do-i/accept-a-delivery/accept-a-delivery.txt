@@ -1,0 +1,17 @@
+TITLE: How do I accept a delivery | EA Explorer
+PLAYLIST: How do I
+TAGS: EA Explorer, enterprise architecture, TOGAF, ArchiMate, open source, How do I, Bringing data in
+
+DESCRIPTION:
+Take in what another system sent; it is committed as your load.
+
+More: https://gauravvermaea.github.io/EA-Explorer/how-do-i/accept-a-delivery.html
+EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
+
+NARRATION:
+Pieter, who looks after Protea's architecture model, needs to accept a delivery. Why does it matter? A delivery is a file another system sent: the application inventory, the server list, the HR teams.
+It waits until a person has looked at it, because automated data can be wrong in ways a machine does not notice: a renamed column, a test file sent by mistake, half the rows missing. Accepting it is your statement that it is right. In TOGAF terms: Supports the content of phases B, C and D (baseline architectures), keeping the Architecture Landscape current from the systems that already know it. Pieter needs Committer, Model Sub Admin or Model Admin on the model. The goal: data another system sent becomes part of the model, under your name. Let's do it together.
+First, we open the model, Import and export, then Deliveries, and the delivery.
+Next, we check the new, changed, kept and problem rows.
+And finally, we press Accept.
+And there it is. Data another system sent becomes part of the model, under your name. Every field on this screen is explained on this task's own page on the website. EA Explorer: open-source enterprise architecture, ready when you are.

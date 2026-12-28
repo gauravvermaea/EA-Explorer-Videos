@@ -9,18 +9,19 @@ Welcome to EA Explorer, the open-source home for your whole architecture practic
 
 Chapters:
 0:00 Introduction
-0:17 Monday morning at Protea Insurance
-1:26 Knowing what Protea has, before anyone changes it
-3:07 Pictures that are never out of date
-4:20 Answers for the people who ask the questions
-5:41 Changing the model without breaking it for everyone else
-6:56 A change starts as a project
-8:18 The people who care, and what they need to know
-9:22 From today to tomorrow, difference by difference
-10:18 A trade-off, made in the open
-12:17 Decisions that can be proved
-13:31 Protea's own AI, working as the person who asks
-14:21 Help, wherever you are
+0:24 Monday morning at Protea Insurance
+1:57 Knowing what Protea has, before anyone changes it
+4:15 Pictures that are never out of date
+5:57 Answers for the people who ask the questions
+7:47 Changing the model without breaking it for everyone else
+9:34 A change starts as a project
+11:23 The people who care, and what they need to know
+12:55 From today to tomorrow, difference by difference
+14:14 A trade-off, made in the open
+16:43 Decisions that can be proved
+18:23 Protea's own AI, working as the person who asks
+19:31 Help, wherever you are
+(The times are worked out from the words until the video is filmed.)
 
 The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
 

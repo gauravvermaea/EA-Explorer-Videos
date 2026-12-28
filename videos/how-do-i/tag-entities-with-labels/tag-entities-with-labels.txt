@@ -10,8 +10,8 @@ EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
 
 NARRATION:
 Ravi, a solution architect at Protea, needs to label entities with tags. Why does it matter? Labels group entities in ways the metamodel does not: a programme, a risk theme, a workshop.
-They let you filter views and the grid by what matters this week. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: entities are grouped by your own labels. Let's do it together.
-First, we open the model, Tags.
-Next, we make a tag; add entities to it.
-And finally, we filter the grid and views by it.
+They let you find and filter entities by what matters this week. In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: entities are grouped by your own labels. Let's do it together.
+First, we open the model, Content, then Data entry, choose the entity type and open an entity's form (+ In a form for a new one, ✎ Edit on an entity's page).
+Next, we type the labels in Tags, separated by commas (for example cloud, critical); Save.
+And finally, for many entities at once, fill the Tags column of the Grid; then filter the grid by it.
 And there it is. Entities are grouped by your own labels. Every field on this screen is explained on this task's own page on the website. That's EA Explorer: from the first question to the board's decision, all in one place.

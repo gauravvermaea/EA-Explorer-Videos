@@ -9,8 +9,9 @@ Every architecture is a set of trade-offs. This is the story of one of Protea's:
 
 Chapters:
 0:00 Introduction
-0:13 A trade-off, made in the open
-2:11 Why it was decided that way
+0:21 A trade-off, made in the open
+2:50 Why it was decided that way
+(The times are worked out from the words until the video is filmed.)
 
 The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
 

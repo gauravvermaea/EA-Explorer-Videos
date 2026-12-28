@@ -11,7 +11,7 @@ EA Explorer is open source: https://github.com/gauravvermaea/EA-Explorer
 NARRATION:
 Ravi, a solution architect at Protea, needs to relate an entity to several others at once. Why does it matter? When an entity connects to many others in the same way (an application serving ten processes), relating them in one go saves repeating the same steps.
 In TOGAF terms: Phases B, C and D: recording the building blocks and relationships of the baseline and target architectures. Ravi needs a role on the model that may change content (Architect or higher). The goal: many relationships of one kind are added at once. Let's do it together.
-First, we open the entity; Relate to.
-Next, we pick the type, then tick the other entities.
-And finally, we press Save.
+First, we open the entity, its Relations tab; + Relationship.
+Next, we choose the relationship and the type at the other end; search for an entity by name or ID, click it and Add. The dialog stays open, listing what was added: choose the next one and Add again.
+And finally, we press Done when you have them all; each is your change until committed.
 And that's it. Many relationships of one kind are added at once. Every field on this screen is explained on this task's own page on the website. EA Explorer: less copying between spreadsheets and slides, and more real architecture.

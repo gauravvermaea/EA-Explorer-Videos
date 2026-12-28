@@ -9,15 +9,16 @@ This story is for project managers. Lindiwe runs Protea's claims transformation:
 
 Chapters:
 0:00 Introduction
-0:15 Monday morning at Protea Insurance
-1:38 Lindiwe runs the project; the architects run the architecture
-2:29 A change starts as a project
-3:50 The people who care, and what they need to know
-4:55 Keeping the project moving
-5:35 Decisions that can be proved
-6:49 Projects at every stage, side by side
-8:09 Asking for help, and asking people what they know
-8:39 Help, wherever you are
+0:19 Monday morning at Protea Insurance
+2:16 Lindiwe runs the project; the architects run the architecture
+3:25 A change starts as a project
+5:15 The people who care, and what they need to know
+6:47 Keeping the project moving
+7:45 Decisions that can be proved
+9:25 Projects at every stage, side by side
+11:05 Asking for help, and asking people what they know
+11:53 Help, wherever you are
+(The times are worked out from the words until the video is filmed.)
 
 The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
 

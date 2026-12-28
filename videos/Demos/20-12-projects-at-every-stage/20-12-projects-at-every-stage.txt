@@ -9,8 +9,10 @@ Naledi, Protea's CIO, has five architecture projects under way. This is how she 
 
 Chapters:
 0:00 Introduction
-1:30 Lindiwe runs the project; the architects run the architecture
-2:20 Keeping the project moving
+0:16 Projects at every stage, side by side
+1:55 Lindiwe runs the project; the architects run the architecture
+3:05 Keeping the project moving
+(The times are worked out from the words until the video is filmed.)
 
 The people in it: Naledi Dube (CIO), Zanele Khumalo (Lead Architect), Ravi Pillay (Solution Architect), Lindiwe Sithole (Project Manager), Pieter van Wyk (Model Administrator), Lerato Mokoena (Administrator), Kabelo Nkosi (Integration Developer). Protea Insurance and its people are made up: the sample data every installation can load.
 
